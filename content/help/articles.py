@@ -53,7 +53,8 @@ ARTICLES = [
     {
         "slug": "add-a-new-service-user",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "user-plus",
         "screens": ["service-user-new", "service-user-record"],
         "title": "Add a new service user",
@@ -255,7 +256,8 @@ ARTICLES = [
     {
         "slug": "schedule-a-visit",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "calendar",
         "screens": ["visits", "visit-new", "rota"],
         "title": "Set up the rota: schedule a visit",
@@ -290,7 +292,8 @@ ARTICLES = [
     {
         "slug": "read-the-rota",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "grid",
         "screens": ["rota"],
         "title": "Read the rota: colours, marks, Unallocated and travel",
@@ -337,7 +340,8 @@ ARTICLES = [
     {
         "slug": "the-visit-card",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "clipboard",
         "screens": ["visit-card", "visits", "rota"],
         "title": "Use the visit card: times, carers, cancelling and history",
@@ -455,7 +459,8 @@ ARTICLES = [
     {
         "slug": "runs-and-areas",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "route",
         "screens": ["runs-and-areas"],
         "title": "Set up runs, pairs and areas",
@@ -492,7 +497,8 @@ ARTICLES = [
     {
         "slug": "cover-a-sick-carer",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "user-switch",
         "screens": ["needs-cover", "visit-card", "rota"],
         "title": "Find cover: visits that need a carer",
@@ -604,7 +610,8 @@ ARTICLES = [
     {
         "slug": "approve-a-leave-request",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "sun",
         "screens": ["leave-requests"],
         "title": "Approve or decline a leave request",
@@ -710,7 +717,8 @@ ARTICLES = [
     {
         "slug": "check-timesheets",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "clock",
         "screens": ["timesheets", "time-checks", "payroll"],
         "title": "From timesheets to time checks to payroll",
@@ -825,7 +833,8 @@ ARTICLES = [
     {
         "slug": "check-and-send-invoices",
         "role": "office",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "receipt",
         "screens": ["invoices"],
         "title": "Check, send and chase invoices",
@@ -1273,7 +1282,8 @@ ARTICLES = [
     {
         "slug": "your-first-week",
         "role": "owner",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "flag",
         "screens": ["today", "getting-started"],
         "title": "Your first week with HomecareOS",
@@ -1310,7 +1320,8 @@ ARTICLES = [
     {
         "slug": "team-and-access",
         "role": "owner",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "shield",
         "screens": ["team-and-access"],
         "title": "Team and access: roles, sign-in security and the audit log",
@@ -1344,7 +1355,8 @@ ARTICLES = [
     {
         "slug": "invite-family-to-the-portal",
         "role": "owner",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "users",
         "screens": ["service-user-people"],
         "title": "Invite a family member to the portal",
@@ -1446,7 +1458,8 @@ ARTICLES = [
     {
         "slug": "report-a-problem",
         "role": "owner",
-        "status": "rolling",
+        "status": "live",
+        "updated": "2026-12-01",
         "icon": "message",
         "screens": ["report-problem"],
         "title": "Report a problem to us",

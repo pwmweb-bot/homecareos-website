@@ -244,7 +244,10 @@ def landing():
             {cards}
           </div>
         </section>""")
-    legend = "".join(f'<li>{badge(k)} <span>{esc(v[1])}</span></li>' for k, v in STATUS.items())
+    used = {a["status"] for a in ARTICLES}
+    if any(a.get("soon") for a in ARTICLES):
+        used.add("soon")
+    legend = "".join(f'<li>{badge(k)} <span>{esc(v[1])}</span></li>' for k, v in STATUS.items() if k in used)
     out.append(f"""  <main id="main-content" tabindex="-1">
     <header class="page-header help-header">
       <div class="container">
@@ -282,7 +285,6 @@ def landing():
         <section class="help-legend" aria-labelledby="legend-heading">
           <h2 id="legend-heading">What the labels mean</h2>
           <ul>{legend}</ul>
-          <p>The new HomecareOS design is being switched on agency by agency. If your screens look different from a guide, call us and we will walk you through it.</p>
         </section>
         {STILL_STUCK}
       </div>
