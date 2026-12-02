@@ -234,7 +234,7 @@ Nourish bought CarePlanner in October 2023, according to [Nourish's announcement
 
 ## Carebeans (QCS)
 
-Carebeans is now part of QCS, and its apps carry the QCS name.
+Carebeans is now part of QCS, and its apps carry the QCS name. Thinking of moving on? See [switching from Carebeans](/switch-from-carebeans.html).
 
 - **Office login:** [app.qcs.co.uk/account/login](https://app.qcs.co.uk/account/login), linked from the [QCS domiciliary care software page](https://www.qcs.co.uk/carebeans-products-and-services/domiciliary-care-software/).
 - **Carer apps:** QCS Care on the [App Store](https://apps.apple.com/gb/app/qcs-care/id1555709421) and [Google Play](https://play.google.com/store/apps/details?id=com.eplancare.care). Rotas are in QCS Roster on the [App Store](https://apps.apple.com/gb/app/qcs-roster/id1576302980).
