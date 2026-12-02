@@ -8,7 +8,7 @@ category: Compliance
 standfirst: Every home care package rests on a risk assessment, and so does most of what CQC looks at under Regulation 12. This guide sets out what the regulations and national guidance ask for, and how to keep the assessment useful once care has started.
 breadcrumb: Risk assessment
 image: /images/photos/home-care-assessment.webp
-image_alt: A woman in a wheelchair at her kitchen table having her blood pressure taken by a man, while a younger woman stands beside them holding a medicine pot
+image_alt: A woman in a wheelchair having her blood pressure taken at her kitchen table, with a carer and a relative beside her.
 image_caption: NICE NG21 says the risk plan should be completed with the person, as part of planning their home care.
 related:
   - title: Lone Working in Home Care: HSE Guide for Agencies
