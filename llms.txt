@@ -62,6 +62,7 @@ Coming soon, not yet available: employee perks and earned wage access for carers
 
 ## Feature pages
 
+- [Domiciliary care software](https://www.homecareos.co.uk/domiciliary-care-software.html)
 - [Scheduling and rota](https://www.homecareos.co.uk/features-scheduling.html)
 - [Route planning and mapping](https://www.homecareos.co.uk/features-route-planning.html)
 - [Cover Finder and rota tools](https://www.homecareos.co.uk/features-ai-rota.html)
@@ -110,6 +111,9 @@ Coming soon, not yet available: employee perks and earned wage access for carers
 - [vs TagCare](https://www.homecareos.co.uk/compare-tagcare.html)
 - [vs QuikPlan](https://www.homecareos.co.uk/compare-quikplan.html)
 - [vs OnePlan](https://www.homecareos.co.uk/compare-oneplan.html)
+- [vs Care Daily](https://www.homecareos.co.uk/compare-caredaily.html)
+- [Brevy Care alternatives](https://www.homecareos.co.uk/compare-brevy.html)
+- [Switching from Carebeans](https://www.homecareos.co.uk/switch-from-carebeans.html)
 - [Birdie alternatives](https://www.homecareos.co.uk/blog/birdie-alternatives-uk-home-care-software.html)
 
 ## Founder and expert commentary

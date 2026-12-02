@@ -90,6 +90,16 @@
   ],
   "redirects": [
     {
+      "source": "/login",
+      "destination": "/blog/home-care-app-login-portals.html#homecareos-login",
+      "permanent": false
+    },
+    {
+      "source": "/sign-in",
+      "destination": "/blog/home-care-app-login-portals.html#homecareos-login",
+      "permanent": false
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
