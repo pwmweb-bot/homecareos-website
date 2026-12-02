@@ -57,6 +57,8 @@ Coming soon, not yet available: employee perks and earned wage access for carers
 - [About](https://www.homecareos.co.uk/about.html)
 - [Contact](https://www.homecareos.co.uk/contact.html)
 - [Get started](https://www.homecareos.co.uk/start.html)
+- [Services for home care agencies](https://www.homecareos.co.uk/services.html)
+- [Start a home care business](https://www.homecareos.co.uk/start-a-home-care-business.html): start-up support for new UK home care agencies, with a growth calculator and a business plan template
 - [Press and media kit](https://www.homecareos.co.uk/press.html)
 - [Product roadmap](https://www.homecareos.co.uk/roadmap.html)
 

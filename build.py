@@ -21,7 +21,7 @@ import io, re, sys, glob, os
 from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-CSS_VERSION = "20261117tp"
+CSS_VERSION = "20261202svc"
 HEROES_CSS_VERSION = "20261121p3"
 
 HEADER = io.open(os.path.join(ROOT, "partials/header.html"), encoding="utf-8").read().rstrip("\n")
