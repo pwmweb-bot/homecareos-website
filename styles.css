@@ -5811,6 +5811,7 @@ h2[data-reveal],
     gap: 0;
   }
   .nav-dropdown-mega.nav-dropdown.open .nav-dropdown-menu { max-height: 2000px; }
+  .nav-dropdown-long.nav-dropdown.open .nav-dropdown-menu { max-height: 640px; }
   .nav-mega-group h4 { padding: 12px 16px 2px; margin: 0; }
   .nav-mega-footer { border-top: none; margin-top: 4px; padding-top: 4px; }
 }
