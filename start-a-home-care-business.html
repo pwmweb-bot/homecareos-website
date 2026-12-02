@@ -285,6 +285,8 @@
     .sab-plan-list{columns:2;column-gap:28px;margin:18px 0 22px;padding:0;list-style:none}
     .sab-plan-list li{break-inside:avoid;padding:6px 0 6px 26px;position:relative;line-height:1.45}
     .sab-plan-list li::before{content:"";position:absolute;left:0;top:10px;width:14px;height:14px;border-radius:4px;background:#3E6B5C}
+    .sab-plan-example-link{margin:0 0 20px;font-size:1.02rem;line-height:1.55}
+    .sab-plan-example-link a{font-weight:700;color:#3E6B5C;text-decoration:underline;text-underline-offset:3px}
     .sab-btns{display:flex;flex-wrap:wrap;gap:12px}
 
     /* Linked business flow */
@@ -869,6 +871,7 @@
               <li>Financial plan and start-up costs</li>
               <li>Risks and contingency</li>
             </ul>
+            <p class="sab-plan-example-link"><a href="/guides/home-care-business-plan-example.pdf" target="_blank" rel="noopener">See a filled-in example</a> for Fernhollow Home Care, a fictional agency. Figures are illustrative; replace them with your own.</p>
             <form id="sab-plan-form" class="sab-plan-form" action="https://app.homecareos.co.uk/api/contact" method="POST" novalidate aria-label="Request the home care business plan template">
               <p class="sab-plan-form-intro">Leave your details and we will open the Word and PDF downloads. We will also be in touch if we can help you fill the plan in.</p>
               <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
@@ -912,6 +915,7 @@
               <div class="sab-btns">
                 <a id="sab-plan-docx" class="btn btn-primary btn-lg" download>Download the Word template</a>
                 <a id="sab-plan-pdf" class="btn btn-outline btn-lg" target="_blank" rel="noopener">View the PDF</a>
+                <a class="btn btn-outline btn-lg" href="/guides/home-care-business-plan-example.pdf" target="_blank" rel="noopener">See a filled-in example</a>
               </div>
               <p class="sab-footnote" style="margin-top:14px">Want help filling it in? <a href="/booking.html">Book a 15-minute demo</a> and we will walk through it with you.</p>
             </div>
