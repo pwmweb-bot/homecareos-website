@@ -8,7 +8,7 @@ category: Compliance
 standfirst: Every CQC-registered provider in England must make sure its staff have learning disability and autism training suitable for their role. Since September 2025 a statutory code says what that training has to look like. This guide is for registered managers working out what it means for carers and the office.
 breadcrumb: Oliver McGowan training
 image: /images/photos/carer-activities-elderly-couple.webp
-image_alt: A carer in a blue tunic leans over to help an older woman in a wheelchair with a card-making activity, while an older man reads at the same table
+image_alt: A carer in a blue tunic helping an older woman in a wheelchair with a card-making activity.
 image_caption: The duty is not limited to specialist services. Any of the people your carers visit, or the relatives they meet, may have a learning disability or be autistic.
 related:
   - title: The Care Certificate for home care agencies
