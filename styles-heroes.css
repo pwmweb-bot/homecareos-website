@@ -1293,7 +1293,7 @@ body.look-heroes .feature-extra-shots .shot:only-child,
 body.look-heroes .feature-extra-shots .shot.shot-wide { grid-column: 1 / -1; }
 body.look-heroes .feature-hero-copy h2 { max-width: 18ch; }
 
-/* Free-banner reused as add-on banner on recruitment */
+/* Add-on banner on recruitment (class name kept for existing markup) */
 body.look-heroes .free-banner,
 body.look-heroes .addon-banner {
   background: var(--accent-soft);
@@ -1316,7 +1316,7 @@ body.look-heroes .addon-banner h2 { color: var(--ink); }
 body.look-heroes .lp-hero,
 body.look-heroes .lp-section { background: var(--bg); color: var(--ink-2); }
 body.look-heroes .lp-hero h1 { color: var(--ink); }
-body.look-heroes .lp-free-badge,
+body.look-heroes .lp-included-badge,
 body.look-heroes .lp-badge {
   background: var(--accent-soft);
   color: var(--accent);

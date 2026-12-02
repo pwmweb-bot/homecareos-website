@@ -35,7 +35,7 @@ faqs:
   - q: Is a right to work check part of CQC's Schedule 3 list?
     a: Not by name. Schedule 3 asks for proof of identity with a recent photograph, a DBS certificate where required, conduct in previous care work, employment history, qualifications and health information. The right to work check is a separate legal duty under immigration law, enforced by the Home Office. Most agencies keep both in the same staff file.
 cta_title: Collect right to work details before the first visit
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: HomecareOS recruitment portal
 cta_secondary_href: /features-recruitment.html
 ---
@@ -160,7 +160,7 @@ See how those stages work in our [care recruitment software](/features-recruitme
 
 HomecareOS does not carry out the Home Office check for you. You still view the share code result or check the original documents yourself, and record the date. What changes is that the details arrive in one place, and you are not chasing them on the morning of the first visit.
 
-The portal is £49 a month. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
+The portal is priced per carer. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 
