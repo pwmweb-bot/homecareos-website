@@ -24,12 +24,12 @@
     hoursPerSU: 10,      // average care hours per service user per week
     rate: 25,            // illustrative charge per care hour (user-editable; HCA Minimum Price 2026-27 is £34.42)
     pay: 12.71,          // carer hourly pay (National Living Wage from 1 April 2026)
-    travel: 40,          // paid travel and waiting time, % of care hours
+    travel: 20,          // paid travel and waiting, % of care hours (lean start-up; HCA model is ~40%)
     oncost: 33,          // holiday pay, employer NI, pension, sick pay, training time, % of carer pay
-    milesPerHour: 5.3,   // miles driven per care hour
+    milesPerHour: 3,     // miles driven per care hour (lean start-up; HCA model is ~5.3)
     mileRate: 0.55,      // £ per mile (HMRC approved rate from 6 April 2026)
     carerHours: 25,      // care hours per carer per week
-    rmOn: true,
+    rmOn: false,        // founder is the registered manager and takes profit as drawings
     rmSalary: 38000,
     coordSalary: 27000,
     coordEvery: 250,     // one coordinator for every N care hours a week
