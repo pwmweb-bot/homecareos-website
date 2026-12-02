@@ -100,7 +100,8 @@
 </script>
 <script src="/js/book-demo.js?v=20261020" defer></script>
   <script src="/js/reveal.js?v=20260507" defer></script>
-  <script src="/js/start-business-calculator.js?v=20261202" defer></script>
+  <script src="/js/start-business-calculator.js?v=20261202b" defer></script>
+  <script src="/js/start-business-plan.js?v=20261202b" defer></script>
   <style>
     /* Start a home care business page (sab-). Brand: sage #3E6B5C, navy #16323D, amber #E8A14A, cream #F4F0EA, sand #E9E3D9 */
     .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
@@ -108,7 +109,7 @@
     .sab-hero{background:var(--bg,#F4F0EA);padding:clamp(28px,5vw,64px) 0 clamp(40px,6vw,80px)}
     .sab-hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
     .sab-eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#3E6B5C;margin-bottom:14px}
-    .sab-hero h1{font-size:clamp(2.2rem,4.2vw,3.4rem);line-height:1.04;letter-spacing:-.02em;margin:0 0 18px;color:#16323D}
+    body.look-heroes .sab-hero h1,.sab-hero h1{font-size:clamp(2.05rem,3.55vw,3.15rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 18px;color:#16323D;max-width:none}
     .sab-hero h1 em{font-style:normal;color:#3E6B5C}
     .sab-lead{font-size:clamp(1.05rem,1.4vw,1.2rem);line-height:1.6;max-width:60ch;color:#2c3a40;margin:0 0 22px}
     .sab-hero .cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start!important;margin:0!important}
@@ -271,6 +272,17 @@
     .sab-faq .faq-list{max-width:none}
     .sab-cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 
+
+    .sab-plan-form{position:relative;margin-top:6px}
+    .sab-plan-form-intro{margin:0 0 14px;font-size:.97rem;line-height:1.55}
+    .sab-plan-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+    .sab-plan-form .form-group{margin:0 0 12px}
+    .sab-optional{font-weight:500;color:#6b665c;font-size:.85em}
+    .sab-plan-downloads[hidden]{display:none!important}
+    .sab-plan-downloads .sab-plan-thanks{margin:0 0 14px;line-height:1.55}
+    body.is-plan-unlocked .sab-plan-form,body.is-plan-unlocked .sab-plan-pre{display:none}
+    @media (max-width:640px){.sab-plan-fields{grid-template-columns:1fr}}
+
     @media (max-width:1100px){
       .sab-package,.sab-steps,.sab-flow,.sab-nations{grid-template-columns:repeat(2,minmax(0,1fr))}
       .sab-flow li:nth-child(2n)::after{display:none}
@@ -405,8 +417,8 @@
         <div class="sab-hero-grid">
           <div>
             <span class="sab-eyebrow">Setting up a care agency in the UK</span>
-            <h1>Start your own home care business, <em>linked up from day one</em></h1>
-            <p class="sab-lead">Starting a home care business means registering with your regulator, recruiting carers, winning your first packages and getting paid on time, often all at once. HomecareOS sets up your agency with you: a website, a phone number, policy templates and a business plan, on one platform that automates the work from recruitment to invoicing.</p>
+            <h1>Start your own home care business,<br> <em>linked up from day one</em></h1>
+            <p class="sab-lead">Starting a home care business means registering with your regulator, recruiting carers, winning your first packages and getting paid on time, often all at once. HomecareOS sets up your agency with you. A website and a phone number are included in the start-up bundle, along with policy templates and a complimentary business plan, on one platform that automates the work from recruitment to invoicing.</p>
             <ul class="sab-chips" aria-label="What the start-up package covers">
               <li>Agency website</li>
               <li>Phone number</li>
@@ -444,20 +456,21 @@
         <div class="sab-head" data-reveal>
           <span class="label">Care agency start-up package</span>
           <h2 id="sab-package-heading">Everything a new care agency needs to open its doors</h2>
-          <p>Setting up a domiciliary care agency is more than software. We set up the pieces around it too, so families, commissioners and carers can find you, call you and trust you from the first week.</p>
+          <p>Setting up a domiciliary care agency is more than software. The start-up bundle includes a website and a phone number, and we set up the pieces around the platform too, so families, commissioners and carers can find you, call you and trust you from the first week.</p>
         </div>
         <div class="sab-package">
           <article class="sab-card" data-reveal>
             <span class="sab-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/><circle cx="6" cy="6.5" r=".5"/></svg></span>
+            <span class="sab-tag">Included in the start-up bundle</span>
             <h3>A website for your agency</h3>
-            <p>A professional home care website with your domain, hosting and care-sector copy, built to help families and commissioners find you and to bring in carer applications.</p>
+            <p>A professional home care website with your domain, hosting and care-sector copy, included in the start-up bundle. Built to help families and commissioners find you and to bring in carer applications.</p>
             <a class="sab-more" href="/services.html">Web, IT and creative services</a>
           </article>
           <article class="sab-card" data-reveal data-reveal-delay="100">
             <span class="sab-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></span>
-            <span class="sab-tag">Live</span>
+            <span class="sab-tag">Included in the start-up bundle</span>
             <h3>A phone number your team answers anywhere</h3>
-            <p>A UK number answered in the browser, with a greeting that routes callers, out-of-hours divert to your on-call mobile, and calls logged beside the rota.</p>
+            <p>A UK number, included in the start-up bundle, answered in the browser, with a greeting that routes callers, out-of-hours divert to your on-call mobile, and calls logged beside the rota. The phone system is live.</p>
             <p><span class="sab-tag soon">Coming soon</span> Caller matching and call recording.</p>
             <a class="sab-more" href="/features-communications.html">The phone system</a>
           </article>
@@ -514,7 +527,7 @@
             </fieldset>
             <fieldset>
               <legend>Charges and carer pay</legend>
-              <div class="sab-fields"><div class="sab-field"><label for="sab-rate">Your charge per care hour</label><div class="sab-input"><span aria-hidden="true">&pound;</span><input type="number" inputmode="decimal" id="sab-rate" name="sab-rate" value="34.42" min="0" step="0.01" aria-describedby="sab-rate-hint"></div><small id="sab-rate-hint">Set your own rate. Default: Homecare Association Minimum Price for England 2026&ndash;27. Private rates are often higher and many council rates lower.</small></div><div class="sab-field"><label for="sab-pay">Carer pay per hour</label><div class="sab-input"><span aria-hidden="true">&pound;</span><input type="number" inputmode="decimal" id="sab-pay" name="sab-pay" value="12.71" min="0" step="0.01" aria-describedby="sab-pay-hint"></div><small id="sab-pay-hint">National Living Wage from April 2026. Many agencies pay more to recruit.</small></div><div class="sab-field"><label for="sab-travel">Paid travel and waiting time</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-travel" name="sab-travel" value="40" min="0" step="1" aria-describedby="sab-travel-hint"><span aria-hidden="true">% of care hours</span></div><small id="sab-travel-hint">Time between visits you pay for.</small></div><div class="sab-field"><label for="sab-oncost">Carer on-costs</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-oncost" name="sab-oncost" value="33" min="0" step="1" aria-describedby="sab-oncost-hint"><span aria-hidden="true">% of pay</span></div><small id="sab-oncost-hint">Holiday pay, employer NI, pension, sick pay and training time.</small></div><div class="sab-field"><label for="sab-miles">Miles driven per care hour</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-miles" name="sab-miles" value="5.3" min="0" step="0.1"><span aria-hidden="true">miles</span></div></div><div class="sab-field"><label for="sab-mile-rate">Mileage allowance</label><div class="sab-input"><span aria-hidden="true">&pound;</span><input type="number" inputmode="decimal" id="sab-mile-rate" name="sab-mile-rate" value="0.55" min="0" step="0.01" aria-describedby="sab-mile-rate-hint"><span aria-hidden="true">per mile</span></div><small id="sab-mile-rate-hint">HMRC approved rate from 6 April 2026.</small></div><div class="sab-field"><label for="sab-carer-hours">Care hours per carer each week</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-carer-hours" name="sab-carer-hours" value="25" min="0" step="1" aria-describedby="sab-carer-hours-hint"><span aria-hidden="true">hrs</span></div><small id="sab-carer-hours-hint">Average visit hours each carer covers.</small></div></div>
+              <div class="sab-fields"><div class="sab-field"><label for="sab-rate">Your charge per care hour</label><div class="sab-input"><span aria-hidden="true">&pound;</span><input type="number" inputmode="decimal" id="sab-rate" name="sab-rate" value="25" min="0" step="0.01" aria-describedby="sab-rate-hint"></div><small id="sab-rate-hint">Set your own rate. Default: &pound;25 an hour, as an illustrative starting point. The Homecare Association Minimum Price for England 2026&ndash;27 is &pound;34.42. Private rates are often higher and many council rates lower.</small></div><div class="sab-field"><label for="sab-pay">Carer pay per hour</label><div class="sab-input"><span aria-hidden="true">&pound;</span><input type="number" inputmode="decimal" id="sab-pay" name="sab-pay" value="12.71" min="0" step="0.01" aria-describedby="sab-pay-hint"></div><small id="sab-pay-hint">National Living Wage from April 2026. Many agencies pay more to recruit.</small></div><div class="sab-field"><label for="sab-travel">Paid travel and waiting time</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-travel" name="sab-travel" value="40" min="0" step="1" aria-describedby="sab-travel-hint"><span aria-hidden="true">% of care hours</span></div><small id="sab-travel-hint">Time between visits you pay for.</small></div><div class="sab-field"><label for="sab-oncost">Carer on-costs</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-oncost" name="sab-oncost" value="33" min="0" step="1" aria-describedby="sab-oncost-hint"><span aria-hidden="true">% of pay</span></div><small id="sab-oncost-hint">Holiday pay, employer NI, pension, sick pay and training time.</small></div><div class="sab-field"><label for="sab-miles">Miles driven per care hour</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-miles" name="sab-miles" value="5.3" min="0" step="0.1"><span aria-hidden="true">miles</span></div></div><div class="sab-field"><label for="sab-mile-rate">Mileage allowance</label><div class="sab-input"><span aria-hidden="true">&pound;</span><input type="number" inputmode="decimal" id="sab-mile-rate" name="sab-mile-rate" value="0.55" min="0" step="0.01" aria-describedby="sab-mile-rate-hint"><span aria-hidden="true">per mile</span></div><small id="sab-mile-rate-hint">HMRC approved rate from 6 April 2026.</small></div><div class="sab-field"><label for="sab-carer-hours">Care hours per carer each week</label><div class="sab-input"><input type="number" inputmode="decimal" id="sab-carer-hours" name="sab-carer-hours" value="25" min="0" step="1" aria-describedby="sab-carer-hours-hint"><span aria-hidden="true">hrs</span></div><small id="sab-carer-hours-hint">Average visit hours each carer covers.</small></div></div>
             </fieldset>
             <details>
               <summary>Office and admin team</summary>
@@ -622,7 +635,7 @@
         <div class="sab-disclaimer" role="note">
           <strong>Rough, illustrative estimates only.</strong> These figures come from the numbers you enter and a set of conservative defaults. They are not financial advice and not a forecast for your area. They leave out tax, cash timing such as council payment terms, start-up spend before your first month, and enhanced rates for evenings, weekends and bank holidays. Carers needed is visit hours only; allow extra for sickness and holiday cover. Check every figure with your accountant before you rely on it.
         </div>
-        <p class="sab-sources">Default sources: carer pay is the <a href="https://www.gov.uk/national-minimum-wage-rates" rel="nofollow noopener" target="_blank">National Living Wage from April 2026</a>; the charge rate, paid travel and waiting time, on-costs, miles per care hour and per-hour overheads follow the <a href="https://www.homecareassociation.org.uk/about-us/research-and-reports.html" rel="nofollow noopener" target="_blank">Homecare Association&rsquo;s Minimum Price for Homecare 2026&ndash;27</a>; mileage is the <a href="https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances" rel="nofollow noopener" target="_blank">HMRC approved mileage rate</a>; the CQC fee is the community social care formula on <a href="https://www.cqc.org.uk/guidance-regulation/fees" rel="nofollow noopener" target="_blank">CQC&rsquo;s fees pages</a>. Salaries, team thresholds, care hours per person and fixed monthly costs are our illustrative assumptions; replace them with local figures.</p>
+        <p class="sab-sources">Default sources: the charge rate starts at &pound;25 an hour as an illustrative default you can change. The <a href="https://www.homecareassociation.org.uk/about-us/research-and-reports.html" rel="nofollow noopener" target="_blank">Homecare Association&rsquo;s Minimum Price for Homecare 2026&ndash;27</a> is &pound;34.42 an hour in England, which many councils still fall short of. Carer pay is the <a href="https://www.gov.uk/national-minimum-wage-rates" rel="nofollow noopener" target="_blank">National Living Wage from April 2026</a>; paid travel and waiting time, on-costs, miles per care hour and per-hour overheads follow the same Homecare Association breakdown; mileage is the <a href="https://www.gov.uk/government/publications/rates-and-allowances-travel-mileage-and-fuel-allowances/travel-mileage-and-fuel-rates-and-allowances" rel="nofollow noopener" target="_blank">HMRC approved mileage rate</a>; the CQC fee is the community social care formula on <a href="https://www.cqc.org.uk/guidance-regulation/fees" rel="nofollow noopener" target="_blank">CQC&rsquo;s fees pages</a>. Salaries, team thresholds, care hours per person and fixed monthly costs are our illustrative assumptions; replace them with local figures.</p>
       </div>
     </section>
 
@@ -645,11 +658,53 @@
               <li>Financial plan and start-up costs</li>
               <li>Risks and contingency</li>
             </ul>
-            <div class="sab-btns">
-              <a href="/guides/home-care-business-plan-template.docx" class="btn btn-primary btn-lg" download>Download the Word template</a>
-              <a href="/guides/home-care-business-plan-template.pdf" class="btn btn-outline btn-lg" target="_blank" rel="noopener">View the PDF</a>
+            <form id="sab-plan-form" class="sab-plan-form" action="https://app.homecareos.co.uk/api/contact" method="POST" novalidate aria-label="Request the home care business plan template">
+              <p class="sab-plan-form-intro">Leave your details and we will open the Word and PDF downloads. We will also be in touch if we can help you fill the plan in.</p>
+              <div aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">
+                <label for="sab-plan-hp">Do not fill this in</label>
+                <input type="text" id="sab-plan-hp" name="_website" tabindex="-1" autocomplete="off">
+              </div>
+              <div class="sab-plan-fields">
+                <div class="form-group">
+                  <label for="sab-plan-name" class="form-label">Full name <span aria-hidden="true" style="color:var(--accent)">*</span></label>
+                  <input type="text" id="sab-plan-name" name="name" class="form-input" placeholder="e.g. Jane Smith" required autocomplete="name" aria-required="true">
+                </div>
+                <div class="form-group">
+                  <label for="sab-plan-email" class="form-label">Email address <span aria-hidden="true" style="color:var(--accent)">*</span></label>
+                  <input type="email" id="sab-plan-email" name="email" class="form-input" placeholder="e.g. jane@agency.co.uk" required autocomplete="email" aria-required="true">
+                </div>
+                <div class="form-group">
+                  <label for="sab-plan-phone" class="form-label">Phone number <span aria-hidden="true" style="color:var(--accent)">*</span></label>
+                  <input type="tel" id="sab-plan-phone" name="phone" class="form-input" placeholder="e.g. 07700 900000" required autocomplete="tel" aria-required="true">
+                </div>
+                <div class="form-group">
+                  <label for="sab-plan-stage" class="form-label">Where are you with the agency? <span aria-hidden="true" style="color:var(--accent)">*</span></label>
+                  <select id="sab-plan-stage" name="stage" class="form-select" required aria-required="true">
+                    <option value="" disabled selected>Please select</option>
+                    <option value="exploring">Just exploring the idea</option>
+                    <option value="planning">Writing my business plan</option>
+                    <option value="applying">Applying to register</option>
+                    <option value="registered">Registered, not yet trading</option>
+                    <option value="trading">Already trading</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="sab-plan-message" class="form-label">Anything we should know <span class="sab-optional">(optional)</span></label>
+                <textarea id="sab-plan-message" name="message" class="form-textarea" rows="3" placeholder="For example, the area you plan to cover, or a question about the plan"></textarea>
+              </div>
+              <div id="sab-plan-status" role="status" aria-live="polite" style="display:none;margin-bottom:14px;padding:14px 16px;border-radius:10px;font-size:0.9375rem;line-height:1.5"></div>
+              <button type="submit" id="sab-plan-submit" class="btn btn-primary">Send details and get the template</button>
+            </form>
+            <div id="sab-plan-downloads" class="sab-plan-downloads" hidden>
+              <p class="sab-plan-thanks"><strong>Thank you.</strong> Your downloads are ready. This is a template to adapt to your own agency, not financial, legal or regulatory advice.</p>
+              <div class="sab-btns">
+                <a id="sab-plan-docx" class="btn btn-primary btn-lg" download>Download the Word template</a>
+                <a id="sab-plan-pdf" class="btn btn-outline btn-lg" target="_blank" rel="noopener">View the PDF</a>
+              </div>
+              <p class="sab-footnote" style="margin-top:14px">Want help filling it in? <a href="/booking.html">Book a 15-minute demo</a> and we will walk through it with you.</p>
             </div>
-            <p class="sab-footnote" style="margin-top:14px">A template to adapt to your own agency, not financial, legal or regulatory advice. Want help filling it in? <a href="/booking.html">Book a 15-minute demo</a> and we will walk through it with you.</p>
+            <p class="sab-footnote sab-plan-pre" style="margin-top:14px">A template to adapt to your own agency, not financial, legal or regulatory advice.</p>
           </div>
           <div class="sab-plan-visual" data-reveal data-reveal-delay="100">
             <img src="/images/photos/business-plan-template-cover.webp" alt="Cover page of the HomecareOS home care business plan template, listing its ten sections from executive summary to risks and contingency" width="920" height="1302" loading="lazy" decoding="async">

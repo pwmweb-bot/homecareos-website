@@ -22,7 +22,7 @@
     churn: 2,            // % of service users whose care ends each month
     months: 24,
     hoursPerSU: 10,      // average care hours per service user per week
-    rate: 34.42,         // charge per care hour (Homecare Association Minimum Price, England 2026-27)
+    rate: 25,            // illustrative charge per care hour (user-editable; HCA Minimum Price 2026-27 is £34.42)
     pay: 12.71,          // carer hourly pay (National Living Wage from 1 April 2026)
     travel: 40,          // paid travel and waiting time, % of care hours
     oncost: 33,          // holiday pay, employer NI, pension, sick pay, training time, % of carer pay
