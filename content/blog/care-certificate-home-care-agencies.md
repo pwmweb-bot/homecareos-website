@@ -35,7 +35,7 @@ faqs:
   - q: Is this the same as the Level 2 Adult Social Care Certificate?
     a: No. The Level 2 certificate is an Ofqual-regulated qualification. Skills for Care says it is expected to take a new learner around six to eight months. The Care Certificate standards are the separate, non-accredited induction framework.
 cta_title: See training and supervision on a carer record
-cta_text: Book a short demo, or get started from £49 per month.
+cta_text: Book a 15-minute demo.
 cta_secondary: Staff management
 cta_secondary_href: /features-staff-management.html
 ---
@@ -145,7 +145,7 @@ The Care Certificate is the English framework. A service registered in another n
 
 In Wales, Social Care Wales' page for a [domiciliary care support worker](https://socialcare.wales/qualifications-funding/qualification-framework/job-roles/domiciliary-support-services-adults/domiciliary-care-support-worker-services-for-adults) says every employer is responsible for giving new workers a suitable induction using the All Wales Induction Framework for Health and Social Care. The framework sets out the knowledge and skills new workers need in the first six months. Workers may be new to the role, the organisation or the sector.
 
-In Scotland, NHS Education for Scotland and the Scottish Social Services Council publish the [National Induction Framework for adult social care](https://www.nes.scot.nhs.uk/our-work/a-new-national-induction-framework-for-adult-social-care/). It launched on 14 May 2025. It is a free programme of learning for workers taking up a new support worker or practitioner role, with a record on the SSSC MyLearning app. The same page says employers remain responsible for staff having the right knowledge, skills and training.
+In Scotland, NHS Education for Scotland and the Scottish Social Services Council publish the [National Induction Framework for adult social care](https://www.nes.scot.nhs.uk/our-work/a-new-national-induction-framework-for-adult-social-care/). It launched on 14 May 2025. It is a programme of learning with no fee for workers taking up a new support worker or practitioner role, with a record on the SSSC MyLearning app. The same page says employers remain responsible for staff having the right knowledge, skills and training.
 
 In Northern Ireland, the Social Care Council's [induction programme for social care practitioners](https://learningzone.niscc.info/learning-resources/induction-programme-for-social-care-workers/) sets out what a new worker needs to know to do the job safely and effectively within the first six months.
 

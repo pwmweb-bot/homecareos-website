@@ -96,7 +96,7 @@ The same checklist lists the policies and contracts needed for Standards Met. Th
 - a business continuity plan for data and cyber security
 - contracts covering third parties that process data for you and the secure disposal of personal data, a staff confidentiality clause, and a privileged access agreement for IT administrators
 
-Digital Care Hub publishes free templates for these. Write them for how your agency actually works, then make sure staff have read them.
+Digital Care Hub publishes templates at no charge for these. Write them for how your agency actually works, then make sure staff have read them.
 
 ## The questions home care agencies find hardest
 
@@ -112,7 +112,7 @@ The National Data Guardian standards limit access to the people who need it for 
 
 ### Training
 
-Staff need data security training, and the toolkit asks about it. Digital Care Hub offers free e-learning for care workers and data protection leads. Record it alongside the rest of each carer's training, as covered in our [mandatory training guide](/blog/mandatory-training-care-workers.html).
+Staff need data security training, and the toolkit asks about it. Digital Care Hub offers e-learning at no charge for care workers and data protection leads. Record it alongside the rest of each carer's training, as covered in our [mandatory training guide](/blog/mandatory-training-care-workers.html).
 
 ### When the system is down
 
@@ -159,7 +159,7 @@ None of that completes the DSPT for you. It gives you evidence for several of it
 - [CQC: assessing and inspecting digital record systems](https://www.cqc.org.uk/guidance-providers/adult-social-care/digital-record-systems-adult-social-care-services/assessing-inspecting), for CQC's expectation that providers complete the DSPT or equivalent annually.
 - [CQC: principles for digital social care records](https://www.cqc.org.uk/guidance-providers/adult-social-care/digital-record-systems-adult-social-care-services/principles-support-good-outcomes-people), for mixed records, breach and cyber-attack plans and contingency.
 - [CQC: check the way you handle personal information](https://www.cqc.org.uk/guidance-providers/all-services/check-way-you-handle-personal-information-meets-right-standards-0), for the National Data Guardian standards and who must register.
-- [Digital Care Hub: Data Security and Protection Toolkit](https://www.digitalcarehub.co.uk/dspt/), for the free Better Security, Better Care support.
+- [Digital Care Hub: Data Security and Protection Toolkit](https://www.digitalcarehub.co.uk/dspt/), for the Better Security, Better Care support, available at no charge.
 - [Digital Care Hub: answer DSPT questions](https://www.digitalcarehub.co.uk/dspt/answer-dspt-questions/), for the 45 and 26 mandatory questions.
 - [Digital Care Hub: policies and procedures questions](https://www.digitalcarehub.co.uk/dspt/answer-dspt-questions/policies-and-procedures/), for the wording and tool tip of question 10.2.1.
 - [Digital Care Hub: before you start](https://www.digitalcarehub.co.uk/dspt/before-you-start/), for registration needs and the list of required policies and contracts.

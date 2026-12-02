@@ -31,7 +31,7 @@ faqs:
   - q: What should we test in a trial?
     a: Write a plan with a goal and a review date, change it, and check the previous wording is still there. Record a refused medicine and a late visit. Then open the same plan on a phone with no signal.
 cta_title: Look at a care plan on the carer app
-cta_text: Book a short demo, or get started from £49 per month and import one plan. Starts at £49 per month.
+cta_text: Book a short demo, or book a 15-minute demo and import one plan. Book a 15-minute demo.
 cta_secondary: Care records
 cta_secondary_href: /features-care-records.html
 ---
@@ -72,7 +72,7 @@ Use one real person, with their permission or with details you have invented for
 - A medication entry that cannot be quietly overwritten. Refused, missed and not available are different events. Our [guide to eMAR in home care](/blog/emar-software-home-care-uk-guide.html) goes through that record in more detail.
 - An export of the whole record, in a format you can open without the supplier.
 
-The Department of Health and Social Care says that, when you are making the case for digital records, one benefit reported for this kind of system is time: digital social care records can free up over 20 minutes per care worker per shift by making handovers faster. That figure is theirs, from the [guidance published on 29 September 2026](https://www.gov.uk/guidance/digital-social-care-records-choosing-and-implementing-solutions). It is not a result measured in HomecareOS, and it will not appear on its own if the handover is still a paper sheet photographed at the end of the run.
+The Department of Health and Social Care says that, when you are making the case for digital records, one benefit reported for this kind of system is time: digital social care records can save over 20 minutes per care worker per shift by making handovers faster. That figure is theirs, from the [guidance published on 29 September 2026](https://www.gov.uk/guidance/digital-social-care-records-choosing-and-implementing-solutions). It is not a result measured in HomecareOS, and it will not appear on its own if the handover is still a paper sheet photographed at the end of the run.
 
 ## The assured solutions list, and what it does not decide
 

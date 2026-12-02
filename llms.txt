@@ -10,9 +10,9 @@
 
 ## Pricing model
 
-HomecareOS starts at £49 per month. Pricing is per active carer per month. An active carer is someone rostered for at least one visit in the billing month. Office staff, meaning coordinators, managers and owners, are never counted or charged, which differs from the per-user pricing most competitors use. Service users are unmetered.
+HomecareOS is priced per carer. Pricing is per active carer per month. An active carer is someone rostered for at least one visit in the billing month. Office staff, meaning coordinators, managers and owners, are never counted or charged, which differs from the per-user pricing most competitors use. Service users are unmetered.
 
-Telephone support and training is an optional add-on at £39 per month. The recruitment portal is a paid optional extra. The VoIP phone system is included in Pro; call minutes and text messages are bought in bundles. Annual billing saves 20%.
+Telephone support and training is an optional add-on. The recruitment portal is a paid optional extra. The VoIP phone system is included in Pro; call minutes and text messages are bought in bundles. 
 
 Full detail: https://www.homecareos.co.uk/pricing.html
 
@@ -98,17 +98,17 @@ Coming soon, not yet available: employee perks and earned wage access for carers
 - [Compare all](https://www.homecareos.co.uk/compare.html)
 - [vs Birdie](https://www.homecareos.co.uk/compare-birdie.html)
 - [vs CarePlanner](https://www.homecareos.co.uk/compare-careplanner.html)
-- [vs Access Care Planning](https://www.homecareos.co.uk/compare-access.html)
+- [vs Access Care Planning](https://www.homecareos.co.uk/blog/home-care-software-uk-guide.html)
 - [vs Log my Care](https://www.homecareos.co.uk/compare-logmycare.html)
 - [vs Nourish](https://www.homecareos.co.uk/compare-nourish.html)
-- [vs CareLineLive](https://www.homecareos.co.uk/compare-carelinelive.html)
+- [vs CareLineLive](https://www.homecareos.co.uk/blog/home-care-software-uk-guide.html)
 - [vs Person Centred Software](https://www.homecareos.co.uk/compare-pcs.html)
 - [vs everyLIFE PASS](https://www.homecareos.co.uk/compare-everylife.html)
-- [vs Unique IQ](https://www.homecareos.co.uk/compare-uniqueiq.html)
+- [vs Unique IQ](https://www.homecareos.co.uk/compare.html)
 - [vs Care Control](https://www.homecareos.co.uk/compare-carecontrol.html)
 - [vs CareCallAI](https://www.homecareos.co.uk/compare-carecallai.html)
-- [vs OneTouch Health](https://www.homecareos.co.uk/compare-onetouch.html)
-- [vs TagCare](https://www.homecareos.co.uk/compare-tagcare.html)
+- [vs OneTouch / OnePlan](https://www.homecareos.co.uk/compare-oneplan.html)
+- [vs other providers](https://www.homecareos.co.uk/compare.html)
 - [vs QuikPlan](https://www.homecareos.co.uk/compare-quikplan.html)
 - [vs OnePlan](https://www.homecareos.co.uk/compare-oneplan.html)
 - [vs Care Daily](https://www.homecareos.co.uk/compare-caredaily.html)

@@ -35,7 +35,7 @@ faqs:
   - q: Should the referring carer be one of the applicant's referees?
     a: Generally no. Schedule 3 asks for satisfactory evidence of conduct in previous health or social care work and why it ended. That needs to come from previous employers, not from a friend who works for you now.
 cta_title: Give every referred friend the same clear process
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -141,7 +141,7 @@ A referred friend is only as good as the process they go into. If they are sent 
 
 Our guide to [applicant tracking for home care agencies](/blog/applicant-tracking-home-care-agencies.html) explains why this beats a spreadsheet, and [onboarding new carers](/blog/onboarding-new-carers-home-care.html) covers what happens after the offer.
 
-The HomecareOS recruitment portal is **£49 a month**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **priced per carer**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

@@ -37,7 +37,7 @@ faqs:
   - q: Where can I get help using the pathway in my agency?
     a: Skills for Care has a Care Workforce Pathway section with resources for employers and managers, and is running a direct support programme for care providers starting in January 2027. Check the Skills for Care website for eligibility and how to apply.
 cta_title: Recruit for the pathway's values from the first click
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -165,7 +165,7 @@ The pathway starts with recruiting people who share the values. The [HomecareOS 
 - You track them through seven stages: application, documents, references, DBS, interview, offer and onboarding.
 - When you hire, the applicant becomes a carer record, ready for you to add to the rota.
 
-The recruitment portal is £49 a month. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
+The recruitment portal is priced per carer. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

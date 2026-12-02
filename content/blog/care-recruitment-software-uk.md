@@ -78,7 +78,7 @@ Listed by type, not ranked. Each summary is based on the supplier's public pages
 
 ### HomecareOS recruitment portal
 
-**Type:** recruitment inside a home care management system. **Published price:** £49 a month.
+**Type:** recruitment inside a home care management system. **Published price:** priced per carer.
 
 HomecareOS is our own care management system for UK home care agencies, so treat this entry with that in mind. Here is what the recruitment portal does today:
 
@@ -119,7 +119,7 @@ Carionex's [care recruitment software page](https://www.carionex.co.uk/solutions
 
 **Type:** care-focused applicant tracking system. **Published price:** from £79 plus VAT a month on its care page.
 
-[CVMinder ATS for care](https://cvminder.co.uk/care/) is an applicant tracking system for UK care providers recruiting for themselves. Its pages describe posting to free and paid job sites, flexible online application forms including work history and gap explanations, screening tools, built-in candidate communication, an employment reference audit trail and an auditable onboarding checklist.
+[CVMinder ATS for care](https://cvminder.co.uk/care/) is an applicant tracking system for UK care providers recruiting for themselves. Its pages describe posting to no-fee and paid job sites, flexible online application forms including work history and gap explanations, screening tools, built-in candidate communication, an employment reference audit trail and an auditable onboarding checklist.
 
 **Best for:** agencies whose main problem is attracting and sorting applicants from job boards, and that want an affordable dedicated ATS.
 
@@ -135,7 +135,7 @@ CareVeya's [safer recruitment page](https://www.careveya.co.uk/safer-recruitment
 
 **Type:** larger applicant tracking system with a care offer.
 
-Jobtrain's [applicant tracking system for care](https://jobtrain.co.uk/home/applicant-tracking-system-uk/care-applicant-tracking-system/) describes a branded careers site, free advertising channels including Indeed and Google for Jobs, a job board marketplace, video interviewing, bulk recruitment tools, self-service onboarding and compliance, and right to work and DBS checks run from inside the platform. It also integrates with Care Friends.
+Jobtrain's [applicant tracking system for care](https://jobtrain.co.uk/home/applicant-tracking-system-uk/care-applicant-tracking-system/) describes a branded careers site, no-fee advertising channels including Indeed and Google for Jobs, a job board marketplace, video interviewing, bulk recruitment tools, self-service onboarding and compliance, and right to work and DBS checks run from inside the platform. It also integrates with Care Friends.
 
 **Best for:** care groups with a dedicated recruitment team and high hiring volumes.
 

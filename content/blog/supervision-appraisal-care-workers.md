@@ -91,7 +91,7 @@ For a home care agency, a practical agenda that covers all three might be:
 - wellbeing, workload, travel and anything making the job harder
 - agreed actions, with who does what and by when.
 
-Skills for Care publishes a free [supervision recording template](https://www.skillsforcare.org.uk/resources/documents/Support-for-leaders-and-managers/Support-for-Registered-managers/Webinars/Leading-your-service/Effective-supervision-supervision-recording-template.pdf) built around questions the supervisee answers, such as their biggest achievement since the last session, the challenges they have faced, the learning they have done and what they want to achieve next. It ends with feedback from the supervisor, agreed actions and two signatures.
+Skills for Care publishes a [supervision recording template] at no charge(https://www.skillsforcare.org.uk/resources/documents/Support-for-leaders-and-managers/Support-for-Registered-managers/Webinars/Leading-your-service/Effective-supervision-supervision-recording-template.pdf) built around questions the supervisee answers, such as their biggest achievement since the last session, the challenges they have faced, the learning they have done and what they want to achieve next. It ends with feedback from the supervisor, agreed actions and two signatures.
 
 ## Who can supervise
 
