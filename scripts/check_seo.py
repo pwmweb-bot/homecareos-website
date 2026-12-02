@@ -47,6 +47,7 @@ NEW_POSTS = [
     "blog/onboarding-new-carers-home-care.html",
     "blog/care-worker-referral-scheme.html",
     "blog/homecareos-update-care-plan-template-november-2026.html",
+    "blog/speed-up-care-worker-recruitment.html",
 ]
 # Help centre pages (scripts/build_help.py). Checked like new posts: in the
 # sitemap, and every link resolves.
