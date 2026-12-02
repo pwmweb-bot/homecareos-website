@@ -29,12 +29,14 @@
     milesPerHour: 3,     // miles driven per care hour (lean start-up; HCA model is ~5.3)
     mileRate: 0.55,      // £ per mile (HMRC approved rate from 6 April 2026)
     carerHours: 25,      // care hours per carer per week
-    rmOn: false,        // founder is the registered manager and takes profit as drawings
+    rmOn: false,         // founder is the registered manager and takes profit as drawings
     rmSalary: 38000,
+    coordOn: false,      // founder covers coordinating unless ticked
     coordSalary: 27000,
-    coordEvery: 250,     // one coordinator for every N care hours a week
+    coordEvery: 250,     // one coordinator for every N care hours a week, when coordOn
+    adminOn: false,      // founder covers admin unless ticked
     adminSalary: 25000,
-    adminEvery: 500,     // one administrator for every N care hours a week
+    adminEvery: 500,     // one administrator for every N care hours a week, when adminOn
     rent: 750,           // office rent, rates and utilities, per month
     insurance: 200,
     professional: 250,   // accountancy, legal and professional
@@ -70,8 +72,8 @@
       var grossMargin = revenue - careStaff;
 
       var managers = p.rmOn ? 1 : 0;
-      var coordinators = p.coordEvery > 0 ? Math.floor(weeklyHours / p.coordEvery + 1e-9) : 0;
-      var admins = p.adminEvery > 0 ? Math.floor(weeklyHours / p.adminEvery + 1e-9) : 0;
+      var coordinators = (p.coordOn && p.coordEvery > 0) ? Math.floor(weeklyHours / p.coordEvery + 1e-9) : 0;
+      var admins = (p.adminOn && p.adminEvery > 0) ? Math.floor(weeklyHours / p.adminEvery + 1e-9) : 0;
       var managerCost = managers * employerCost(p.rmSalary) / 12;
       var coordCost = coordinators * employerCost(p.coordSalary) / 12;
       var adminCost = admins * employerCost(p.adminSalary) / 12;
@@ -130,7 +132,7 @@
       rent: 'sab-rent', insurance: 'sab-insurance', professional: 'sab-prof', marketing: 'sab-marketing', otherFixed: 'sab-other',
       software: 'sab-software', recruitment: 'sab-recruit', training: 'sab-training', ppe: 'sab-ppe'
     };
-    var checks = { rmOn: 'sab-rm-on', cqcFee: 'sab-cqc' };
+    var checks = { rmOn: 'sab-rm-on', coordOn: 'sab-coord-on', adminOn: 'sab-admin-on', cqcFee: 'sab-cqc' };
     var monthSlider = $('sab-month');
     var lastResult = null;
 
