@@ -110,8 +110,13 @@
       current = Math.max(0, Math.min(slides.length - 1, current));
       var dotIndex = Math.min(current, dots.length - 1);
       dots.forEach(function (d, i) { d.setAttribute('aria-current', i === dotIndex ? 'true' : 'false'); });
-      if (prev) prev.disabled = track.scrollLeft < 4;
-      if (next) next.disabled = maxScroll - track.scrollLeft < 4;
+      var allVisible = maxScroll < 4;
+      root.classList.toggle('is-all-visible', allVisible);
+      if (allVisible) root.setAttribute('aria-roledescription', 'group');
+      else root.setAttribute('aria-roledescription', 'carousel');
+      if (prev) { prev.disabled = allVisible || track.scrollLeft < 4; prev.hidden = allVisible; }
+      if (next) { next.disabled = allVisible || maxScroll - track.scrollLeft < 4; next.hidden = allVisible; }
+      if (dotsBox) dotsBox.hidden = allVisible;
       slides.forEach(function (sl, i) { sl.setAttribute('aria-label', 'Screen ' + (i + 1) + ' of ' + slides.length); });
     }
     var raf = 0;
