@@ -88,6 +88,25 @@
 {"@context":"https://schema.org","@type":"WebPage","name":"UK Care Recruitment Software & ATS | HomecareOS","description":"UK care recruitment software with applicant tracking. DBS, references and right-to-work checks move through one automated HomecareOS pipeline.","provider":{"@type":"Organization","name":"HomecareOS","url":"https://www.homecareos.co.uk"}}
 </script>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/features-recruitment.html#recruitment-video",
+  "name": "Care Recruitment Software & ATS for UK Home Care Agencies | HomecareOS",
+  "description": "Stop juggling Outlook, WhatsApp and spreadsheets to hire carers. With the HomecareOS Care Recruitment Portal, you send one invite and candidates complete their application form, documents, references, DBS details, right-to-work checks, availability and onboarding steps in one place. Real-time alerts tell your office as each step comes in, from first invite to interview, offer and hire.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/video/recruitment-portal/recruitment-portal-hero-poster.jpg",
+  "uploadDate": "2026-11-27T08:03:56+00:00",
+  "duration": "PT1M27S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/IASoxf7VT0w",
+  "contentUrl": "https://www.youtube.com/watch?v=IASoxf7VT0w",
+  "transcript": "You send the invite from HomecareOS. Candidates get an email, set a password and complete each section themselves: the application form, documents, references, DBS information, availability and declarations. As they go, you are alerted. When every open step is done, they are ready for review. The pipeline shows where everyone has got to, from application through to onboarding. You book the interview and they are emailed the details. After it, the outcome and your notes sit on the same file. Then you make the offer: the role, the rate and the contract. From the first invite to the day they are hired, everyone is kept in the know, and everything is stored in one place.",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {"@type": "Organization", "name": "HomecareOS", "url": "https://www.homecareos.co.uk"}
+}
+</script>
+
 <!-- BreadcrumbList schema -->
 <script type="application/ld+json">
 {
@@ -148,10 +167,16 @@
     .rh-dialog::backdrop{background:rgba(10,22,28,.9)}
     @supports (backdrop-filter:blur(8px)){.rh-dialog::backdrop{backdrop-filter:blur(8px)}}
     .rh-dialog-frame{position:relative;border-radius:14px;overflow:hidden;background:#0a161c;box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
-    .rh-narrated{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0a161c}
+    .rh-embed iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#0a161c url(/video/recruitment-portal/recruitment-portal-hero-poster.jpg) center/cover no-repeat}
+    .rh-summary{margin:14px 0 0;font-size:.9rem;line-height:1.55;color:var(--ink-soft,#4a5a62)}
+    .rh-summary a{color:var(--accent,#1D9E75);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
     .rh-dialog-close{position:absolute;top:12px;right:12px;z-index:2;min-height:40px;padding:8px 14px;border:1px solid rgba(255,255,255,.35);border-radius:999px;background:rgba(29,26,22,.78);color:#fff;font:600 13px/1 inherit;cursor:pointer}
     .rh-dialog-close:hover{background:rgba(29,26,22,.95)}
     .rh-dialog-close:focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .rh-dialog{margin:auto}
+    .rh-dialog-frame{overflow:visible;background:transparent;box-shadow:none}
+    .rh-dialog-close{position:static;display:block;margin:0 0 10px auto}
+    .rh-embed{border-radius:14px;overflow:hidden;background:#0a161c;box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
     @media(max-width:700px){.rh-watch{max-width:calc(100% - 24px);font-size:13.5px;padding:10px 16px}}
     @media(prefers-reduced-motion:reduce){.rh-loop{display:none}.rh-still{opacity:1}}
   </style>
@@ -295,6 +320,7 @@
                   Watch the film (with sound)
                 </button>
               </div>
+              <p class="rh-summary">In this 90-second film, you send one invite and candidates complete their application form, documents, references, DBS information, availability and declarations in one portal, while your office is alerted at every step, from first invite to interview, offer and hire. <a href="https://www.youtube.com/watch?v=IASoxf7VT0w" target="_blank" rel="noopener">Watch on YouTube</a></p>
             </div>
           </div>
         </div>
@@ -782,10 +808,7 @@
   <dialog class="rh-dialog" data-rh-dialog aria-label="HomecareOS recruitment portal, narrated">
     <div class="rh-dialog-frame">
       <button type="button" class="rh-dialog-close" data-rh-close aria-label="Close the film">Close</button>
-      <video class="rh-narrated" controls playsinline preload="metadata" poster="/video/recruitment-portal/recruitment-portal-hero-poster.jpg" width="1920" height="1080">
-        <source src="/video/recruitment-portal/homecareos-recruitment-portal-hero.mp4" type="video/mp4">
-        <track kind="captions" srclang="en-GB" label="English (British)" src="/video/recruitment-portal/recruitment-portal-hero.vtt">
-      </video>
+      <div class="rh-embed" data-rh-embed></div>
     </div>
   </dialog>
   <script>
@@ -796,7 +819,20 @@
       var loop = root.querySelector('.rh-loop');
       var still = root.querySelector('.rh-still');
       var watch = root.querySelector('[data-rh-watch]');
-      var narrated = dialog.querySelector('.rh-narrated');
+      var embed = dialog.querySelector('[data-rh-embed]');
+      // The YouTube player is only requested when the film is opened, from the
+      // privacy-enhanced youtube-nocookie.com host, and removed again on close.
+      function mountPlayer(){
+        if (!embed || embed.firstChild) return;
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/IASoxf7VT0w?autoplay=1&rel=0&playsinline=1&cc_load_policy=1';
+        f.title = 'HomecareOS Care Recruitment Portal (1 minute 27 seconds)';
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        f.setAttribute('allowfullscreen','');
+        f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+        embed.appendChild(f);
+      }
+      function unmountPlayer(){ if (embed) embed.textContent = ''; }
       var closeBtn = dialog.querySelector('[data-rh-close]');
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
       function applyMotion(){
@@ -816,7 +852,7 @@
       applyMotion();
       if (reduce.addEventListener) reduce.addEventListener('change', applyMotion);
       function closeFilm(){
-        if (narrated) narrated.pause();
+        unmountPlayer();
         if (dialog.open) dialog.close();
         applyMotion();
         if (watch) watch.focus();
@@ -825,15 +861,11 @@
         if (loop && !loop.paused) loop.pause();
         if (typeof dialog.showModal === 'function') dialog.showModal();
         else dialog.setAttribute('open','');
-        if (narrated){
-          try { narrated.currentTime = 0; } catch (e) {}
-          var p = narrated.play();
-          if (p && p.catch) p.catch(function(){});
-        }
+        mountPlayer();
       }
       if (watch) watch.addEventListener('click', openFilm);
       if (closeBtn) closeBtn.addEventListener('click', closeFilm);
-      dialog.addEventListener('close', function(){ if (narrated) narrated.pause(); applyMotion(); });
+      dialog.addEventListener('close', function(){ unmountPlayer(); applyMotion(); });
       dialog.addEventListener('click', function(e){ if (e.target === dialog) closeFilm(); });
     })();
   </script>

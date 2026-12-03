@@ -83,8 +83,8 @@
     /* Click-to-play hero video. Facade pattern: the poster stays a plain image
        so it remains the LCP element with fetchpriority, and the video element is only
        created on click, so no video bytes load until someone asks for them.
-       Self-hosted deliberately: the site CSP allows frame-src for Calendly only,
-       while media-src falls back to default-src 'self'. */
+       The film is hosted on YouTube and loaded from youtube-nocookie.com only after
+       the visitor presses play (frame-src allows that host). */
     .hero-video{position:relative;line-height:0}
     .hero-video img,.hero-video video{width:100%;height:auto;display:block}
     .hero-video video{background:#000}
@@ -110,6 +110,9 @@
     @supports (backdrop-filter:blur(6px)){.video-lightbox{backdrop-filter:blur(8px)}}
     .video-lightbox-frame{position:relative;width:100%;max-width:1180px;transform:scale(.97);transition:transform .22s ease}
     .video-lightbox.is-open .video-lightbox-frame{transform:scale(1)}
+    .video-lightbox iframe{display:block;width:100%;max-height:82vh;aspect-ratio:16/9;border:0;border-radius:10px;background:#000 url(/images/homecareos-great-reset-poster.jpg) center/cover no-repeat;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+    .hero-film-summary{margin:14px 0 0;font-size:.85rem;line-height:1.5;color:var(--ink-soft,#4a5a62)}
+    .hero-film-summary a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
     .video-lightbox video{display:block;width:100%;max-height:82vh;aspect-ratio:16/9;border-radius:10px;background:#000;box-shadow:0 30px 90px rgba(0,0,0,.6)}
     .video-lightbox-close{position:absolute;top:-46px;right:0;display:flex;align-items:center;gap:7px;padding:7px 13px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;transition:background .2s ease}
     .video-lightbox-close:hover{background:rgba(255,255,255,.2)}
@@ -277,12 +280,14 @@
     {
       "@type": "VideoObject",
       "@id": "https://www.homecareos.co.uk/#great-reset-video",
-      "name": "HomecareOS: This is your great reset",
-      "description": "A two-minute film about Sam, a UK registered manager, and the Monday morning everything finally sat in one place. HomecareOS is home care software for UK domiciliary agencies.",
+      "name": "HomecareOS — The Great Reset | All-in-One UK Domiciliary Care Software",
+      "description": "Four systems. Four passwords. A phone that keeps you chained to the desk. Meet Sam, a UK registered manager, and see what happens when rotas, care plans, family updates, recruitment, the office phone system and CQC-ready records finally live in one joined-up home care platform. We migrate your data for you, so most agencies are up and running within seven days.",
       "thumbnailUrl": "https://www.homecareos.co.uk/images/homecareos-great-reset-poster.jpg",
-      "uploadDate": "2026-11-20T09:00:00+00:00",
+      "uploadDate": "2026-11-27T07:40:50+00:00",
       "duration": "PT2M11S",
-      "contentUrl": "https://www.homecareos.co.uk/video/homecareos-great-reset.mp4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ZGKpkPC5bjo",
+      "contentUrl": "https://www.youtube.com/watch?v=ZGKpkPC5bjo",
+      "transcript": "Is your tech stack slowing you down? This is Sam, a registered manager. Four systems, four passwords and a phone that keeps her chained to her desk. Something had to give. Switching scared her most, but it did not need to: we move your data for you, and most agencies are up and running within seven days of sending it. Then one Monday, everything was simply in one place. When a carer calls in sick at dawn, the cover is found before the kettle has boiled. Carers arrive knowing who they are going to see. Families feel close. When the inspector calls, every record is where it should be. This is your great reset. HomecareOS.",
       "isFamilyFriendly": true,
       "inLanguage": "en-GB",
       "publisher": {"@id": "https://www.homecareos.co.uk/#organization"},
@@ -624,6 +629,7 @@
                 </div>
               </div>
             </div>
+            <p class="hero-film-summary">In this 2-minute film, Sam, a UK registered manager, goes from four systems and four passwords to one place for rotas, care plans, family updates, recruitment, the office phone line and inspection-ready records. We migrate your data for you, and most agencies are up and running within seven days of sending it. <a href="https://www.youtube.com/watch?v=ZGKpkPC5bjo" target="_blank" rel="noopener">Watch on YouTube</a></p>
           </div>
         </div>
       </div>
@@ -1999,22 +2005,16 @@
     /* Hero video lightbox.
        The full film is not fetched until the visitor presses play: the hero
        keeps the muted loop (or the poster image if motion is reduced) and
-       the narrated <video> is created on click, centred on a dimmed backdrop.
-       Self-hosted on purpose. The site CSP allows frame-src for Calendly only,
-       while media-src falls back to default-src 'self', so an embed would be
-       blocked but our own file plays. preload=none so the 2-minute file
-       stays off the critical path. */
+       the YouTube player is created on click, centred on a dimmed backdrop.
+       The film is hosted on YouTube. No YouTube script or iframe is requested
+       until the visitor presses play, and then it loads from the
+       privacy-enhanced youtube-nocookie.com host (allowed in the CSP frame-src). */
     (function () {
       var wrap = document.getElementById('heroVideo');
       var btn = wrap && document.getElementById('heroVideoPlay');
       if (!wrap || !btn) return;
 
-      /* MP4 only. The official louder 720p share encode is already 19 MB;
-         a VP9 WebM of similar quality would add another large file without
-         shrinking what most browsers download. */
-      var SOURCE = { src: '/video/homecareos-great-reset.mp4', type: 'video/mp4' };
-      var CAPTIONS = '/video/homecareos-great-reset.vtt';
-      var POSTER = '/images/homecareos-great-reset-poster.jpg';
+      var VIDEO_ID = 'ZGKpkPC5bjo';
       var box = null;
       var loopWasPaused = true;
 
@@ -2024,9 +2024,7 @@
 
       function close() {
         if (!box) return;
-        var v = box.querySelector('video');
-        if (v) { v.pause(); v.removeAttribute('src'); v.load(); }
-        box.remove();
+        box.remove(); // removing the iframe stops playback
         box = null;
         document.body.classList.remove('has-lightbox');
         document.removeEventListener('keydown', onKey);
@@ -2042,7 +2040,7 @@
         if (e.key === 'Escape') { close(); return; }
         if (e.key !== 'Tab' || !box) return;
         // Keep focus inside the lightbox while it is open.
-        var f = box.querySelectorAll('button, video');
+        var f = box.querySelectorAll('button, iframe');
         if (!f.length) return;
         var first = f[0], last = f[f.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -2066,33 +2064,23 @@
         closeBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg> Close';
         closeBtn.addEventListener('click', close);
 
-        var v = document.createElement('video');
-        v.setAttribute('controls', '');
-        v.setAttribute('playsinline', '');
-        v.setAttribute('preload', 'none');
-        v.setAttribute('autoplay', '');
-        v.setAttribute('poster', POSTER);
-        var src = document.createElement('source');
-        src.src = SOURCE.src;
-        src.type = SOURCE.type;
-        v.appendChild(src);
-        var track = document.createElement('track');
-        track.kind = 'captions';
-        track.srclang = 'en-GB';
-        track.label = 'English (British)';
-        track.src = CAPTIONS;
-        v.appendChild(track);
+        var v = document.createElement('iframe');
+        v.src = 'https://www.youtube-nocookie.com/embed/' + VIDEO_ID + '?autoplay=1&rel=0&playsinline=1&cc_load_policy=1';
+        v.title = 'HomecareOS: The Great Reset (2 minutes)';
+        v.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        v.setAttribute('allowfullscreen', '');
+        v.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
 
         var note = document.createElement('p');
         note.className = 'video-lightbox-note';
-        note.textContent = 'Press Escape to close.';
+        note.textContent = 'Use the Close button, or click outside the film, to close.';
 
         frame.appendChild(closeBtn);
         frame.appendChild(v);
         frame.appendChild(note);
         box.appendChild(frame);
 
-        // Click the backdrop, but not the video, to close.
+        // Click the backdrop, but not the film, to close.
         box.addEventListener('click', function (e) { if (e.target === box) close(); });
 
         var loop = heroLoop();
@@ -2105,8 +2093,6 @@
         requestAnimationFrame(function () { box.classList.add('is-open'); });
 
         closeBtn.focus();
-        var played = v.play();
-        if (played && played.catch) played.catch(function () { /* controls are there */ });
       });
     })();
   </script>
