@@ -1,33 +1,61 @@
-/* Click-to-load YouTube films (youtube-nocookie) and the carer app slider.
-   Nothing from YouTube is requested until a play button is pressed. */
+/* Click-to-load films: play a local MP4 with native controls when
+   data-film-src is set. Fall back to a modest YouTube nocookie embed.
+   Nothing is fetched until the play bar (or poster) is pressed. */
 (function () {
   'use strict';
   var YT = 'https://www.youtube-nocookie.com/embed/';
+  var YT_QS = '?autoplay=1&controls=1&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3';
 
   function mountFilm(frame) {
-    var btn = frame.querySelector('.film-play');
-    if (!btn || frame.classList.contains('is-playing')) return;
+    if (!frame || frame.classList.contains('is-playing')) return;
+    var src = frame.getAttribute('data-film-src');
     var id = frame.getAttribute('data-film');
     var title = frame.getAttribute('data-film-title') || 'HomecareOS film';
+    var stage = frame.querySelector('.film-stage') || frame;
+    var poster = frame.querySelector('.film-poster, img');
+    if (src) {
+      var v = document.createElement('video');
+      v.setAttribute('controls', '');
+      v.setAttribute('playsinline', '');
+      v.setAttribute('controlslist', 'nodownload');
+      v.preload = 'metadata';
+      v.title = title;
+      if (poster && poster.getAttribute('src')) v.poster = poster.getAttribute('src');
+      v.src = src;
+      stage.appendChild(v);
+      frame.classList.add('is-playing');
+      var play = v.play();
+      if (play && play.catch) play.catch(function () {});
+      v.focus();
+      return;
+    }
+    if (!id) return;
     var iframe = document.createElement('iframe');
-    iframe.src = YT + encodeURIComponent(id) + '?autoplay=1&rel=0&playsinline=1&cc_load_policy=1';
+    iframe.src = YT + encodeURIComponent(id) + YT_QS;
     iframe.title = title;
     iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     iframe.setAttribute('allowfullscreen', '');
     iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
-    var img = btn.querySelector('img');
-    if (img) iframe.style.backgroundImage = 'url("' + img.getAttribute('src') + '")';
-    frame.appendChild(iframe);
+    if (poster && poster.getAttribute('src')) {
+      iframe.style.backgroundImage = 'url("' + poster.getAttribute('src') + '")';
+      iframe.style.backgroundSize = 'cover';
+      iframe.style.backgroundPosition = 'center';
+    }
+    stage.appendChild(iframe);
     frame.classList.add('is-playing');
-    btn.hidden = true;
     iframe.focus();
   }
 
   document.addEventListener('click', function (e) {
-    var btn = e.target.closest ? e.target.closest('.film-play') : null;
-    if (!btn) return;
-    var frame = btn.closest('[data-film]');
-    if (frame) { e.preventDefault(); mountFilm(frame); }
+    var bar = e.target.closest ? e.target.closest('.film-playbar') : null;
+    var stage = e.target.closest ? e.target.closest('.film-stage') : null;
+    var frame = null;
+    if (bar) frame = bar.closest('[data-film]');
+    else if (stage && !stage.closest('.is-playing')) frame = stage.closest('[data-film]');
+    if (frame && !frame.classList.contains('is-playing')) {
+      e.preventDefault();
+      mountFilm(frame);
+    }
   });
 
   /* ---------- slider ---------- */
@@ -43,7 +71,11 @@
     var pages = 0;
 
     function step() { return slides.length > 1 ? slides[1].offsetLeft - slides[0].offsetLeft : track.clientWidth; }
-    function perView() { var st = step() || 1; var gap = st - slides[0].offsetWidth; return Math.max(1, Math.round((track.clientWidth + gap) / st)); }
+    function perView() {
+      var st = step() || 1;
+      var gap = st - slides[0].offsetWidth;
+      return Math.max(1, Math.round((track.clientWidth + gap) / st));
+    }
     function buildDots() {
       if (!dotsBox) return;
       var n = Math.max(1, slides.length - perView() + 1);
@@ -65,7 +97,6 @@
         })(i);
       }
     }
-
     function goTo(i) {
       i = Math.max(0, Math.min(slides.length - 1, i));
       track.scrollTo({ left: slides[i].offsetLeft - slides[0].offsetLeft, behavior: 'smooth' });
