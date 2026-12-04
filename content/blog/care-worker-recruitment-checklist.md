@@ -119,7 +119,7 @@ In HomecareOS:
 - The agency tracks them through **seven stages**: application, documents, references, DBS, interview, offer, onboarding.
 - On hire, conversion creates a carer record **ready to be added to the rota**. It is **not** added automatically.
 
-The HomecareOS recruitment portal starts at **priced per carer**. Open the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), see [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is an optional add-on. The price is on the recruitment pages. Open the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), see [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 
