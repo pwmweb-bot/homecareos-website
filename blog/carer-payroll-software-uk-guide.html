@@ -43,8 +43,8 @@
   <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
-  <link rel="stylesheet" href="/styles.css?v=20261117nav2">
-  <link rel="stylesheet" href="/styles-heroes.css?v=20261116nav"><noscript></noscript>
+  <link rel="stylesheet" href="/styles.css?v=20261202svc">
+  <link rel="stylesheet" href="/styles-heroes.css?v=20261121p3"><noscript></noscript>
 
 <!-- hcos:gtag -->
 <script>
@@ -250,6 +250,7 @@
             </div>
             <div class="nav-mega-footer">
               <a href="/features.html" role="menuitem">All features</a>
+              <a href="/domiciliary-care-software.html" role="menuitem">Domiciliary care software</a>
               <a href="/personas.html" role="menuitem">Who it's for</a>
               <a href="/services.html" role="menuitem">Services</a>
               <a href="/integrations.html" role="menuitem">Integrations</a>
@@ -258,12 +259,27 @@
             </div>
           </div>
         </div>
+        <div class="nav-dropdown nav-dropdown-long">
+          <button class="nav-dropdown-toggle" role="menuitem" aria-expanded="false" aria-haspopup="true">Services <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown-menu" role="menu" style="min-width:270px">
+            <a href="/services.html" role="menuitem">All services</a>
+            <a href="/start-a-home-care-business.html" role="menuitem">Start a home care business</a>
+            <a href="/services.html#web-it-creative" role="menuitem">Agency websites</a>
+            <a href="/features-communications.html" role="menuitem">Phone system</a>
+            <a href="/features-recruitment.html" role="menuitem">Recruitment portal</a>
+            <a href="/features-policies.html" role="menuitem">Policy templates</a>
+            <a href="/features-cqc-registration.html" role="menuitem">Registration support</a>
+            <a href="/migration.html" role="menuitem">Switching and migration</a>
+            <a href="/features-training.html" role="menuitem">Training and support</a>
+          </div>
+        </div>
         <a href="/pricing.html" role="menuitem">Pricing</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle" role="menuitem" aria-expanded="false" aria-haspopup="true">Resources <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <div class="nav-dropdown-menu" role="menu" style="min-width:250px">
             <a href="/neighbourhood-home-care-commissioning.html" role="menuitem">Neighbourhood commissioning guide</a>
             <a href="/home-care-software-buyers-guide.html" role="menuitem">Software buyer's guide</a>
+            <a href="/start-a-home-care-business.html" role="menuitem">Start a home care business</a>
             <a href="/blog.html" role="menuitem">Blog</a>
             <a href="/help.html" role="menuitem">Help centre</a>
           </div>
@@ -295,7 +311,7 @@
         </nav>
         <span class="label" data-reveal>Finance &middot; 9 min read</span>
         <h1 data-reveal>Carer Payroll Software for UK Home Care Agencies: A Complete Guide</h1>
-        <p data-reveal data-reveal-delay="100">Payroll is where home care agencies quietly bleed money and goodwill. Visits overrun, travel goes unpaid, mileage arrives late, and a carer who spots a shortfall on payday starts looking at job adverts. This guide explains why care payroll is genuinely harder than payroll in almost any other sector, what carer payroll software must do about it, and how a pay waterfall turns messy real-world visit data into accurate, payroll-ready runs. See <a href="/features-carer-payroll.html">how payroll and minimum wage checks work in HomecareOS</a>.</p>
+        <p data-reveal data-reveal-delay="100">Payroll is where home care agencies quietly bleed money and goodwill. Visits overrun, travel goes unpaid, mileage arrives late, and a carer who spots a shortfall on payday starts looking at job adverts. This guide explains why care payroll is genuinely harder than payroll in almost any other sector, what carer payroll software must do about it, and how a pay waterfall turns messy real-world visit data into accurate, payroll-ready runs. See <a href="/features-carer-payroll.html">home care payroll software with minimum wage checks</a> in HomecareOS.</p>
         <div class="post-meta" data-reveal data-reveal-delay="150" style="display:flex;align-items:center;gap:16px;margin-top:24px;color:var(--gray-600);font-size:0.95rem">
           <span><strong style="color:var(--text)">By Philip Martin</strong> &middot; Founder, HomecareOS</span>
           <span aria-hidden="true">&middot;</span>
@@ -364,7 +380,7 @@
           <h2>Common payroll errors home care agencies make</h2>
 
           <figure class="lottie-figure" data-reveal>
-            <div class="lottie-stage" style="max-width:640px"><div data-lottie="/lottie/homecareos-timemodel.json" style="aspect-ratio:640/240" role="img" aria-label="A single visit shown with four separate time values, planned, actual, paid and charged. Each is set independently, so what the carer is paid for and what the funder is charged for never have to derive from one another."></div></div>
+            <div class="lottie-stage" style="max-width:640px"><div data-lottie="/lottie/homecareos-timemodel.json" style="aspect-ratio:640/240" role="img" aria-label="One home care visit with four time values: planned, actual, paid and charged, each set independently."></div></div>
             <figcaption>One visit carries four independent times, so paying a carer for 50 minutes while charging the council 45 is a setting rather than an error.</figcaption>
           </figure>
           <p>The same failure modes come up in agency after agency:</p>
@@ -381,7 +397,7 @@
         <section data-reveal>
           <h2>Where HomecareOS fits, and where it stops</h2>
           <p>HomecareOS handles the part of payroll that generic tools can't: getting the numbers right. Timesheets are derived from carers' actual clock-in and clock-out times. The pay waterfall applies visit overrides, pay grades and base rates automatically, with bank holiday rate overrides and holiday pay accrual calculated as the period builds. Mileage claims come in from the carer's mobile app, are approved with route verification via Mapbox, and flow straight into the pay run. Carers see their projected gross pay, hours, rates and mileage in the app as they work. At the end of the period you generate a pay run and export payroll-ready data, alongside visit-based invoicing that runs off the same schedule on the billing side. The full picture is on our <a href="/features-finance.html">finance and billing features page</a>.</p>
-          <p>And here is where we're straight with you: <strong>HomecareOS prepares payroll, it doesn't file it.</strong> It is not payroll bureau software and it does not submit RTI to HMRC, issue payslips or manage tax codes. Those jobs belong to whoever operates PAYE for you, whether that's your accountant, a bureau or a payroll package, and HomecareOS hands them clean, itemised, payroll-ready exports instead of a shoebox of timesheets. In practice that division of labour is exactly what most agencies want: the hard, care-specific part (which minutes, at which rate, with which mileage) solved at source, and the statutory processing left with the professionals already doing it. Payroll exports are included on every plan, starting at £49 per month, with the office team unmetered; details are on the <a href="/pricing.html">pricing page</a>, and our piece on <a href="/blog/per-carer-pricing-home-care-software.html">per-carer pricing</a> explains why we meter it that way.</p>
+          <p>And here is where we're straight with you: <strong>HomecareOS prepares payroll, it doesn't file it.</strong> It is not payroll bureau software and it does not submit RTI to HMRC, issue payslips or manage tax codes. Those jobs belong to whoever operates PAYE for you, whether that's your accountant, a bureau or a payroll package, and HomecareOS hands them clean, itemised, payroll-ready exports instead of a shoebox of timesheets. In practice that division of labour is exactly what most agencies want: the hard, care-specific part (which minutes, at which rate, with which mileage) solved at source, and the statutory processing left with the professionals already doing it. Payroll exports are included on every plan, priced per carer, with the office team unmetered; details are on the <a href="/pricing.html">pricing page</a>, and our piece on <a href="/blog/per-carer-pricing-home-care-software.html">per-carer pricing</a> explains why we meter it that way.</p>
         </section>
 
         <section data-reveal>
@@ -407,11 +423,11 @@
         <aside data-reveal style="margin-top:64px;padding:24px;border-radius:12px;background:var(--surface,#f8fafc);border:1px solid var(--gray-200,#e5e7eb)">
           <div style="display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap">
             <div style="flex:0 0 auto">
-              <img src="/images/brand/mark.svg" alt="" width="64" height="64" style="background:var(--primary);padding:12px;border-radius:50%" loading="lazy" decoding="async">
+              <img src="/images/brand/mark.svg" alt="" width="64" height="64" style="background:var(--primary);padding:12px;border-radius:50%" loading="lazy" decoding="async" aria-hidden="true">
             </div>
             <div style="flex:1;min-width:240px">
               <h3 style="margin:0 0 8px;font-size:1.1rem">About the author</h3>
-              <p style="margin:0 0 8px"><strong>Philip Martin</strong> is the founder of HomecareOS and managing director of PsycheMeta Ltd. He has spent the last decade working with UK home care agencies on operational software, medication safety, compliance and retention before building HomecareOS, a platform built for home care, not care homes, with pricing that starts at £49 per month and transparent per-carer pricing as they grow.</p>
+              <p style="margin:0 0 8px"><strong>Philip Martin</strong> is the founder of HomecareOS and managing director of PsycheMeta Ltd. He has spent the last decade working with UK home care agencies on operational software, medication safety, compliance and retention before building HomecareOS, a platform built for home care, not care homes, with transparent per-carer pricing as they grow.</p>
               <p style="margin:0;font-size:0.9rem"><a href="/about.html">More about HomecareOS</a> &middot; <a href="/team.html">Team</a> &middot; <a href="https://www.linkedin.com/company/homecareos" rel="noopener">LinkedIn</a></p>
             </div>
           </div>
@@ -452,7 +468,7 @@
         <section class="cta-section" style="margin-top:64px;border-radius:12px" aria-label="Call to action" data-reveal>
           <div class="container">
             <h2>See your pay rates running inside HomecareOS</h2>
-            <p>The fastest way to judge a payroll module is to feed it your own rates. Set up HomecareOS in about 10 minutes, add your pay grades and rate bands, and watch a week of visits turn into a payroll-ready run. It starts at £49 per month, with the office team unmetered.</p>
+            <p>The fastest way to judge a payroll module is to feed it your own rates. Set up HomecareOS in about 10 minutes, add your pay grades and rate bands, and watch a week of visits turn into a payroll-ready run. It is priced per carer, with the office team unmetered.</p>
             <div class="cta-actions">
               <a href="/booking.html" class="btn btn-primary btn-lg">Book a 15-minute demo</a>
               <a href="https://app.homecareos.co.uk" class="btn btn-lg btn-ghost">Get started</a>
@@ -499,7 +515,9 @@
           <h3>Product</h3>
           <ul class="footer-links">
             <li><a href="/services.html">Services</a></li>
+            <li><a href="/start-a-home-care-business.html">Start a home care business</a></li>
             <li><a href="/features.html">Features</a></li>
+            <li><a href="/domiciliary-care-software.html">Domiciliary care software</a></li>
             <li><a href="/pricing.html">Pricing</a></li><li><a href="/compare.html">Compare</a></li>
             <li><a href="/migration.html">Switching / Migration</a></li>
             <li><a href="/switch-home-care-software.html">Outgrown your software?</a></li>
@@ -525,6 +543,7 @@
             <li><a href="/help.html">Help centre</a></li>
             <li><a href="https://app.homecareos.co.uk">Agency login</a></li>
             <li><a href="https://app.homecareos.co.uk/family/login">Family login</a></li>
+            <li><a href="/blog/home-care-app-login-portals.html#homecareos-login">Where to sign in</a></li>
             <li><a href="/contact.html">Contact</a></li>
             <li><a href="tel:01905674704">01905 674704</a></li>
             <li><a href="mailto:hello@homecareos.co.uk">hello@homecareos.co.uk</a></li>

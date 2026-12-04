@@ -31,7 +31,7 @@ faqs:
   - q: Can a carer start before the certificate arrives?
     a: Only under the Adult First service, and only under supervision, and only if DBS replies that no match exists on the adults' barred list. That reply is not a clear criminal record check. If the reply says the registered body must wait, you wait for the certificate.
 cta_title: Keep the check next to the person
-cta_text: Book a short demo, or get started from £49 per month.
+cta_text: Book a 15-minute demo.
 cta_secondary: Staff management
 cta_secondary_href: /features-staff-management.html
 ---
@@ -92,7 +92,7 @@ The reply is one of two sentences. "No match exists for this person on the curre
 
 There is no official expiry date on a criminal record check. DBS says the information was accurate at the time of issue, and that you use the date of issue to decide whether to ask for a newer one. In some sectors a fresh check is required periodically. DBS does not set that period for home care.
 
-The [Update Service](https://www.gov.uk/dbs-update-service) lets the worker keep a standard or enhanced certificate subscribed, and lets an employer run a free status check online. It is not available for a basic check. The worker has to join within 30 days of the certificate being issued. A reprint does not start that window again. The [employer guide](https://www.gov.uk/government/publications/dbs-update-service-employer-guide/dbs-update-service-employer-guide), updated on 5 October 2026, says the subscription is £15 a year and free for volunteers. An employer can pay, with the worker's permission. Paying does not give you the right to manage the subscription. It belongs to the worker.
+The [Update Service](https://www.gov.uk/dbs-update-service) lets the worker keep a standard or enhanced certificate subscribed, and lets an employer run a status check online at no charge. It is not available for a basic check. The worker has to join within 30 days of the certificate being issued. A reprint does not start that window again. The [employer guide](https://www.gov.uk/government/publications/dbs-update-service-employer-guide/dbs-update-service-employer-guide), updated on 5 October 2026, says the subscription is £15 a year and free for volunteers. An employer can pay, with the worker's permission. Paying does not give you the right to manage the subscription. It belongs to the worker.
 
 A status check is not continuous monitoring. DBS searches weekly for new conviction information and for a new barred list entry, and every nine months for non-conviction information, which the police then decide whether to disclose. DBS will not tell you if the status changes. You have to look, with the worker's consent. The guide says there is no prescribed frequency. You set a risk-based schedule and you keep to it. A certificate in a drawer, subscribed and never checked, does not tell you anything new.
 

@@ -35,8 +35,8 @@
   <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
-  <link rel="stylesheet" href="/styles.css?v=20261117nav2">
-  <link rel="stylesheet" href="/styles-heroes.css?v=20261116nav">
+  <link rel="stylesheet" href="/styles.css?v=20261202svc">
+  <link rel="stylesheet" href="/styles-heroes.css?v=20261121p3">
 <!-- hcos:gtag -->
 <script>
   // Consent Mode v2. Defaults stay denied until cookie-consent.js updates them.
@@ -190,6 +190,7 @@
             </div>
             <div class="nav-mega-footer">
               <a href="/features.html" role="menuitem">All features</a>
+              <a href="/domiciliary-care-software.html" role="menuitem">Domiciliary care software</a>
               <a href="/personas.html" role="menuitem">Who it's for</a>
               <a href="/services.html" role="menuitem">Services</a>
               <a href="/integrations.html" role="menuitem">Integrations</a>
@@ -198,12 +199,27 @@
             </div>
           </div>
         </div>
+        <div class="nav-dropdown nav-dropdown-long">
+          <button class="nav-dropdown-toggle" role="menuitem" aria-expanded="false" aria-haspopup="true">Services <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="nav-dropdown-menu" role="menu" style="min-width:270px">
+            <a href="/services.html" role="menuitem">All services</a>
+            <a href="/start-a-home-care-business.html" role="menuitem">Start a home care business</a>
+            <a href="/services.html#web-it-creative" role="menuitem">Agency websites</a>
+            <a href="/features-communications.html" role="menuitem">Phone system</a>
+            <a href="/features-recruitment.html" role="menuitem">Recruitment portal</a>
+            <a href="/features-policies.html" role="menuitem">Policy templates</a>
+            <a href="/features-cqc-registration.html" role="menuitem">Registration support</a>
+            <a href="/migration.html" role="menuitem">Switching and migration</a>
+            <a href="/features-training.html" role="menuitem">Training and support</a>
+          </div>
+        </div>
         <a href="/pricing.html" role="menuitem">Pricing</a>
         <div class="nav-dropdown">
           <button class="nav-dropdown-toggle" role="menuitem" aria-expanded="false" aria-haspopup="true">Resources <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           <div class="nav-dropdown-menu" role="menu" style="min-width:250px">
             <a href="/neighbourhood-home-care-commissioning.html" role="menuitem">Neighbourhood commissioning guide</a>
             <a href="/home-care-software-buyers-guide.html" role="menuitem">Software buyer's guide</a>
+            <a href="/start-a-home-care-business.html" role="menuitem">Start a home care business</a>
             <a href="/blog.html" role="menuitem">Blog</a>
             <a href="/help.html" role="menuitem">Help centre</a>
           </div>
@@ -313,7 +329,7 @@
             <button type="button" role="tab" id="sw-tab-health" aria-controls="sw-panel-health" aria-selected="false">Health</button>
           </div>
           <figure class="sw-shot sw-screen" id="sw-panel-overview" role="tabpanel" aria-labelledby="sw-tab-overview">
-            <img src="/images/photos/care-plan-overview.webp" alt="Care plan overview in the new HomecareOS for demo person Albert Hughes, with About me, what matters to him, and a plan at a glance" width="1400" height="840" loading="lazy" decoding="async">
+            <img src="/images/photos/care-plan-overview.webp" alt="Care plan overview in HomecareOS for demo person Albert Hughes, with About me and a plan at a glance." width="1400" height="840" loading="lazy" decoding="async">
             <figcaption>The new HomecareOS design, shown with demo data.</figcaption>
           </figure>
           <figure class="sw-shot sw-screen" id="sw-panel-about" role="tabpanel" aria-labelledby="sw-tab-about">
@@ -420,7 +436,7 @@
           <h2 id="sw-phone-heading">The phone is in HomecareOS. It is live.</h2>
           <p>A UK number your coordinators answer in the browser, at the office or at the kitchen table. Menus send callers to the right team. Set your office hours once and, outside them, the line switches itself to the on-call mobile you have set. An unanswered call comes back as a voicemail that is transcribed and waiting in the morning. Every call is logged in the same system as the rota and the care records: number, time, direction and duration.</p>
         </div>
-        <div class="lottie-stage" data-reveal style="max-width:760px;margin:0 auto 8px"><div id="sw-voip" data-lottie="/lottie/homecareos-voip-flow.json" style="aspect-ratio:38/17" role="img" aria-label="A call arrives, reaches a menu, and is answered. Out of hours the same call diverts to the on-call mobile, and an unanswered call becomes a transcribed voicemail."></div></div>
+        <div class="lottie-stage" data-reveal style="max-width:760px;margin:0 auto 8px"><div id="sw-voip" data-lottie="/lottie/homecareos-voip-flow.json" style="aspect-ratio:38/17" role="img" aria-label="A call going through a menu to be answered, then diverting out of hours to a transcribed voicemail."></div></div>
         <p class="lottie-cap" data-reveal>The number, the menus, the out-of-hours divert, the voicemail transcript and the call log are live. Included in Pro. Call minutes and text messages are bought in bundles.</p>
         <ul class="sw-soon" data-reveal aria-label="Phone features that are not live yet">
           <li><span class="coming-soon-badge">Coming soon</span> Call recording</li>
@@ -483,7 +499,7 @@
         <div class="card-grid card-grid-2">
           <article class="card testimonial-card trustpilot-card" data-reveal>
             <div class="trustpilot-card-rating">
-              <img src="/images/trustpilot/stars-5.svg" alt="" width="120" height="22">
+              <img src="/images/trustpilot/stars-5.svg" alt="" width="120" height="22" aria-hidden="true">
               <span class="visually-hidden">5 out of 5 stars on Trustpilot</span>
             </div>
             <h3 class="trustpilot-card-title">
@@ -499,7 +515,7 @@
           </article>
           <article class="card testimonial-card trustpilot-card" data-reveal>
             <div class="trustpilot-card-rating">
-              <img src="/images/trustpilot/stars-5.svg" alt="" width="120" height="22">
+              <img src="/images/trustpilot/stars-5.svg" alt="" width="120" height="22" aria-hidden="true">
               <span class="visually-hidden">5 out of 5 stars on Trustpilot</span>
             </div>
             <h3 class="trustpilot-card-title">
@@ -611,7 +627,9 @@
           <h3>Product</h3>
           <ul class="footer-links">
             <li><a href="/services.html">Services</a></li>
+            <li><a href="/start-a-home-care-business.html">Start a home care business</a></li>
             <li><a href="/features.html">Features</a></li>
+            <li><a href="/domiciliary-care-software.html">Domiciliary care software</a></li>
             <li><a href="/pricing.html">Pricing</a></li><li><a href="/compare.html">Compare</a></li>
             <li><a href="/migration.html">Switching / Migration</a></li>
             <li><a href="/switch-home-care-software.html">Outgrown your software?</a></li>
@@ -637,6 +655,7 @@
             <li><a href="/help.html">Help centre</a></li>
             <li><a href="https://app.homecareos.co.uk">Agency login</a></li>
             <li><a href="https://app.homecareos.co.uk/family/login">Family login</a></li>
+            <li><a href="/blog/home-care-app-login-portals.html#homecareos-login">Where to sign in</a></li>
             <li><a href="/contact.html">Contact</a></li>
             <li><a href="tel:01905674704">01905 674704</a></li>
             <li><a href="mailto:hello@homecareos.co.uk">hello@homecareos.co.uk</a></li>

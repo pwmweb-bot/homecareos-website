@@ -10,9 +10,9 @@
 
 ## Pricing model
 
-HomecareOS starts at £49 per month. Pricing is per active carer per month. An active carer is someone rostered for at least one visit in the billing month. Office staff, meaning coordinators, managers and owners, are never counted or charged, which differs from the per-user pricing most competitors use. Service users are unmetered.
+HomecareOS is priced per carer. Pricing is per active carer per month. An active carer is someone rostered for at least one visit in the billing month. Office staff, meaning coordinators, managers and owners, are never counted or charged, which differs from the per-user pricing most competitors use. Service users are unmetered.
 
-Telephone support and training is an optional add-on at £39 per month. The recruitment portal is a paid optional extra. The VoIP phone system is included in Pro; call minutes and text messages are bought in bundles. Annual billing saves 20%.
+Telephone support and training is an optional add-on. The recruitment portal is a paid optional extra. The VoIP phone system is included in Pro; call minutes and text messages are bought in bundles. 
 
 Full detail: https://www.homecareos.co.uk/pricing.html
 
@@ -57,11 +57,14 @@ Coming soon, not yet available: employee perks and earned wage access for carers
 - [About](https://www.homecareos.co.uk/about.html)
 - [Contact](https://www.homecareos.co.uk/contact.html)
 - [Get started](https://www.homecareos.co.uk/start.html)
+- [Services for home care agencies](https://www.homecareos.co.uk/services.html)
+- [Start a home care business](https://www.homecareos.co.uk/start-a-home-care-business.html): sales page for new UK home care agencies, with MBA-backed support from founder Philip Martin. You can sign up while pre-registered, work on registration (checklist, evidence pack, statement of purpose, policies, recruiting a registered manager and first carers, and training), then practise in a sandbox once the application is submitted, and go live by entering your regulator number. The checklist, pack and sandbox unlock are live today; a tighter pre-registration workspace is being redesigned. Included in the start-up bundle: a website, phone number and branding pack (logo, letterheads, email signature, business cards and a brand guide); a registration checklist and evidence pack for CQC, CIW, the Care Inspectorate and RQIA (exported as a PDF), a statement of purpose template for each nation and a service user guide; a recruitment portal (applications, references, right to work and DBS tracking, job adverts); and the tools to run from day one (training matrix, Care Certificate and induction tracking, website enquiry, complaint and compliment forms into Referrals, forms and e-signing, the carer app with call monitoring, eMAR, the family portal, invoicing, timesheets and payroll). A growth calculator, a business plan template, and a filled-in example plan for a fictional agency (Fernhollow Home Care) are also included. The example is at https://www.homecareos.co.uk/guides/home-care-business-plan-example.pdf. Policy, statement of purpose and service user guide documents are templates to adapt. The main call to action is a 15-minute demo with the founder, or call 01905 674704.
 - [Press and media kit](https://www.homecareos.co.uk/press.html)
 - [Product roadmap](https://www.homecareos.co.uk/roadmap.html)
 
 ## Feature pages
 
+- [Domiciliary care software](https://www.homecareos.co.uk/domiciliary-care-software.html)
 - [Scheduling and rota](https://www.homecareos.co.uk/features-scheduling.html)
 - [Route planning and mapping](https://www.homecareos.co.uk/features-route-planning.html)
 - [Cover Finder and rota tools](https://www.homecareos.co.uk/features-ai-rota.html)
@@ -97,24 +100,29 @@ Coming soon, not yet available: employee perks and earned wage access for carers
 - [Compare all](https://www.homecareos.co.uk/compare.html)
 - [vs Birdie](https://www.homecareos.co.uk/compare-birdie.html)
 - [vs CarePlanner](https://www.homecareos.co.uk/compare-careplanner.html)
-- [vs Access Care Planning](https://www.homecareos.co.uk/compare-access.html)
+- [vs Access Care Planning](https://www.homecareos.co.uk/blog/home-care-software-uk-guide.html)
 - [vs Log my Care](https://www.homecareos.co.uk/compare-logmycare.html)
 - [vs Nourish](https://www.homecareos.co.uk/compare-nourish.html)
-- [vs CareLineLive](https://www.homecareos.co.uk/compare-carelinelive.html)
+- [vs CareLineLive](https://www.homecareos.co.uk/carelinelive-alternatives.html)
 - [vs Person Centred Software](https://www.homecareos.co.uk/compare-pcs.html)
 - [vs everyLIFE PASS](https://www.homecareos.co.uk/compare-everylife.html)
-- [vs Unique IQ](https://www.homecareos.co.uk/compare-uniqueiq.html)
+- [vs Unique IQ](https://www.homecareos.co.uk/compare.html)
 - [vs Care Control](https://www.homecareos.co.uk/compare-carecontrol.html)
 - [vs CareCallAI](https://www.homecareos.co.uk/compare-carecallai.html)
-- [vs OneTouch Health](https://www.homecareos.co.uk/compare-onetouch.html)
-- [vs TagCare](https://www.homecareos.co.uk/compare-tagcare.html)
+- [vs OneTouch / OnePlan](https://www.homecareos.co.uk/compare-oneplan.html)
+- [vs other providers](https://www.homecareos.co.uk/compare.html)
 - [vs QuikPlan](https://www.homecareos.co.uk/compare-quikplan.html)
 - [vs OnePlan](https://www.homecareos.co.uk/compare-oneplan.html)
+- [vs Care Daily](https://www.homecareos.co.uk/compare-caredaily.html)
+- [Brevy Care alternatives](https://www.homecareos.co.uk/compare-brevy.html)
+- [Switching from Carebeans](https://www.homecareos.co.uk/switch-from-carebeans.html)
 - [Birdie alternatives](https://www.homecareos.co.uk/blog/birdie-alternatives-uk-home-care-software.html)
+- [Log my Care alternatives](https://www.homecareos.co.uk/log-my-care-alternatives.html)
+- [CareLineLive alternatives](https://www.homecareos.co.uk/carelinelive-alternatives.html)
 
 ## Founder and expert commentary
 
-Philip Martin is the founder of HomecareOS and an independent care-sector business advisor. He has more than 13 years in home care software and holds an MBA from Wrexham University, where his dissertation was on building a sustainable future for home care. He maintains a public evidence library of 49 verified papers and writes the Future of Care essay series. He is available for comment on home care funding and provider sustainability, the care workforce and retention, the analogue telephone switch-off and telecare, four-nation regulation, and AI in care scheduling. Press contact: hello@homecareos.co.uk or 01905 674704. See https://www.homecareos.co.uk/press.html
+Philip Martin is the founder of HomecareOS and an independent care-sector business advisor. He has spent about 20 years across home care software, telecoms, PPE and web development, including more than 13 years building home care software, and holds an MBA from Wrexham University, where his dissertation was on building a sustainable future for home care. He maintains a public evidence library of 49 verified papers and writes the Future of Care essay series. He is available for comment on home care funding and provider sustainability, the care workforce and retention, the analogue telephone switch-off and telecare, four-nation regulation, and AI in care scheduling. Press contact: hello@homecareos.co.uk or 01905 674704. See https://www.homecareos.co.uk/press.html
 
 ## Company
 

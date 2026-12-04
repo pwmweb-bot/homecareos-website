@@ -37,7 +37,7 @@ faqs:
   - q: Can absence trigger points lead straight to a warning?
     a: Acas says employers should not use review points to trigger disciplinary action automatically. Reaching a trigger should start a conversation about wellbeing, the cause and support, and you should consider disability, pregnancy and mental health before deciding on any next step.
 cta_title: Fewer gaps on the rota starts with steady recruitment
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -132,7 +132,7 @@ Acas's guide to [return to work meetings](https://www.acas.org.uk/returning-to-w
 - agree a plan, such as a phased return
 - agree what colleagues should know and what stays confidential
 
-For a carer, "what changed" often matters more than in an office job. Tell them about new clients on their run, care plan changes, medication changes and anything the family raised. Acas has a free [return to work meeting template](https://www.acas.org.uk/return-to-work-meeting-template) you can adapt.
+For a carer, "what changed" often matters more than in an office job. Tell them about new clients on their run, care plan changes, medication changes and anything the family raised. Acas has a [return to work meeting template](https://www.acas.org.uk/return-to-work-meeting-template) you can adapt.
 
 Keep it short and supportive. A return to work meeting that feels like an interrogation teaches carers to hide the real reason next time.
 
@@ -197,7 +197,7 @@ Because so much sickness pressure comes from being short-staffed, the [HomecareO
 - You track them through seven stages: application, documents, references, DBS, interview, offer and onboarding.
 - When you hire, the applicant becomes a carer record, ready for you to add to the rota.
 
-The recruitment portal is £49 a month. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
+The recruitment portal is priced per carer. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

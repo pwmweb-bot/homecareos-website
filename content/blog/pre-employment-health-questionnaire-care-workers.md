@@ -35,7 +35,7 @@ faqs:
   - q: Is health information on a carer's file special category data?
     a: Yes. The ICO explains that data concerning health is special category data under UK GDPR, which needs extra care. Collect only what you need for the role, limit who can see it, and keep it secure with the rest of the staff file.
 cta_title: Run every applicant through one clear process
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -171,7 +171,7 @@ The HomecareOS recruitment portal keeps every applicant in one place, so health 
 
 Because the health questionnaire is one of the sections in the applicant's /apply portal, agree with your HR adviser how it fits your Section 60 approach before you roll it out, including at what point in your process you invite applicants and who reviews their health answers.
 
-The HomecareOS recruitment portal is **£49 a month**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **priced per carer**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

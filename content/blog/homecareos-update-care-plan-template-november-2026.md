@@ -8,7 +8,7 @@ category: Feature Updates
 standfirst: No two agencies write care plans the same way. This fortnight's headline change lets you decide what yours asks, how it reads and when it goes live, then everything else we have added in the last two weeks.
 breadcrumb: November 2026 product update
 image: /images/photos/care-plan-overview.webp
-image_alt: A person's care plan in the new HomecareOS design, with getting started checks, an About me section and a plan at a glance, shown with demo data
+image_alt: A HomecareOS care plan with getting started checks, an About me section and a plan at a glance.
 image_caption: A care plan in the new HomecareOS design, shown with demo data.
 related:
   - title: Person-centred care plan examples for home care

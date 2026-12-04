@@ -8,7 +8,7 @@ category: Compliance
 standfirst: Every CQC-registered provider in England must make sure its staff have learning disability and autism training suitable for their role. Since September 2025 a statutory code says what that training has to look like. This guide is for registered managers working out what it means for carers and the office.
 breadcrumb: Oliver McGowan training
 image: /images/photos/carer-activities-elderly-couple.webp
-image_alt: A carer in a blue tunic leans over to help an older woman in a wheelchair with a card-making activity, while an older man reads at the same table
+image_alt: A carer in a blue tunic helping an older woman in a wheelchair with a card-making activity.
 image_caption: The duty is not limited to specialist services. Any of the people your carers visit, or the relatives they meet, may have a learning disability or be autistic.
 related:
   - title: The Care Certificate for home care agencies
@@ -35,7 +35,7 @@ faqs:
   - q: Is there funding for Oliver McGowan training in adult social care?
     a: Skills for Care says DHSC funding continues in 2026-27 through a ring-fenced pot in the Learning and Development Support Scheme. You need an ASC-WDS account to claim, and the pot is limited, so claims stop when it runs out.
 cta_title: Keep every carer's training in date
-cta_text: Book a short demo, or get started from £49 per month.
+cta_text: Book a 15-minute demo.
 cta_secondary: Training tracking
 cta_secondary_href: /features-training.html
 ---

@@ -95,7 +95,7 @@ The [diarrhoea and vomiting chapter](https://www.gov.uk/government/publications/
 
 ### PPE
 
-The guidance says providers must provide PPE free of charge if a risk assessment shows it is needed. In home care, it says PPE at the point of care "will often mean taking the PPE needed for the visit with you". It also warns against overuse, giving the example of wearing gloves for social contact or an apron for every interaction regardless of the task. For a person with respiratory symptoms at home, it says carers can wear a fluid-resistant surgical mask to protect themselves.
+The guidance says providers must provide PPE without a charge if a risk assessment shows it is needed. In home care, it says PPE at the point of care "will often mean taking the PPE needed for the visit with you". It also warns against overuse, giving the example of wearing gloves for social contact or an apron for every interaction regardless of the task. For a person with respiratory symptoms at home, it says carers can wear a fluid-resistant surgical mask to protect themselves.
 
 ### Equipment and cleaning
 

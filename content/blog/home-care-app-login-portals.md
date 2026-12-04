@@ -165,10 +165,10 @@ Birdie Care (birdie.care) is the UK home care software for domiciliary care agen
 
 Access Care Planning is part of The Access Group. It was formerly called Mobizio, which is why the web address uses mobizio.com.
 
-- **Office login:** your agency's cloud address, in the form cloudX.mobizio.com, where X is your agency's cloud number. Access's guide to [linking Access Care Planning to Access Evo](https://help-accesscareplanning.theaccessgroup.com/en/articles/12033352-link-access-care-planning-to-access-evo) explains this. Staff whose agency uses Access Evo can also reach it from there.
+- **Office login:** your agency's cloud address, in the form cloudX.mobizio.com, where X is your agency's cloud number. Staff whose agency uses Access Evo can also reach it from there. For current login help, see the [Access Care Planning help centre](https://help-accesscareplanning.theaccessgroup.com/en).
 - **Carer app:** Access Care Planning on the [App Store](https://apps.apple.com/gb/app/access-care-planning/id1007226873) and [Google Play](https://play.google.com/store/apps/details?id=com.mobizio.mobile). You need a server, username and PIN from your agency.
-- **Family access:** next of kin use the same Access Care Planning app. Access's [next of kin login guide](https://help-accesscareplanning.theaccessgroup.com/en/articles/12732549-next-of-kin-log-in) says you give the agency your device ID so it can register your device, and it gives you the server, username and PIN.
-- **Locked out?** See [Unable to log in to the Access Care Planning app](https://help-accesscareplanning.theaccessgroup.com/en/articles/11993227-unable-to-login-to-the-access-care-planning-app), or ask your agency.
+- **Family access:** next of kin use the same Access Care Planning app. You give the agency your device ID so it can register your device, and the agency gives you the server, username and PIN. The [Access Care Planning help centre](https://help-accesscareplanning.theaccessgroup.com/en) has the current family-access guides.
+- **Locked out?** See the [Access Care Planning help centre](https://help-accesscareplanning.theaccessgroup.com/en), or ask your agency.
 
 ## Access CM (formerly CM2000)
 
@@ -234,7 +234,7 @@ Nourish bought CarePlanner in October 2023, according to [Nourish's announcement
 
 ## Carebeans (QCS)
 
-Carebeans is now part of QCS, and its apps carry the QCS name.
+Carebeans is now part of QCS, and its apps carry the QCS name. Thinking of moving on? See [switching from Carebeans](/switch-from-carebeans.html).
 
 - **Office login:** [app.qcs.co.uk/account/login](https://app.qcs.co.uk/account/login), linked from the [QCS domiciliary care software page](https://www.qcs.co.uk/carebeans-products-and-services/domiciliary-care-software/).
 - **Carer apps:** QCS Care on the [App Store](https://apps.apple.com/gb/app/qcs-care/id1555709421) and [Google Play](https://play.google.com/store/apps/details?id=com.eplancare.care). Rotas are in QCS Roster on the [App Store](https://apps.apple.com/gb/app/qcs-roster/id1576302980).
