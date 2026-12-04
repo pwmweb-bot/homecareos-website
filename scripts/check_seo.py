@@ -16,6 +16,7 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEW_POSTS = [
+    "blog/recruit-care-workers-social-media.html",
     "blog/mental-capacity-act-home-care-agencies.html",
     "blog/care-certificate-home-care-agencies.html",
     "blog/electronic-call-monitoring-home-care.html",
