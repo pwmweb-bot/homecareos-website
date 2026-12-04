@@ -35,7 +35,7 @@ faqs:
   - q: Are sleep-in shifts paid at the minimum wage for every hour?
     a: Not always. GOV.UK says a care worker who is expected to sleep for most of a sleep-in shift, and has suitable sleeping facilities, only gets the National Minimum Wage for the time they are awake to perform tasks. If they are expected to work for most of the shift, the minimum wage applies to the whole shift, even if they can sleep between tasks.
 cta_title: Fill the gaps so the same carers are not always covering
-cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -197,7 +197,7 @@ The HomecareOS recruitment portal helps you fill those gaps steadily. You invite
 
 Once new carers are in, our guides to [onboarding new carers](/blog/onboarding-new-carers-home-care.html), [care worker retention ideas](/blog/care-worker-retention-ideas.html) and [reducing carer turnover](/blog/carer-turnover-home-care.html) can help them settle and stay.
 
-The HomecareOS recruitment portal is **priced per carer**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month including 5 carers**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

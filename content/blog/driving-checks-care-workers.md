@@ -37,7 +37,7 @@ faqs:
   - q: What mileage rate can we pay carers without reporting it to HMRC?
     a: GOV.UK lists the approved mileage allowance rate for cars and vans as 55p per mile for the first 10,000 business miles from 6 April 2026 (45p before), and 25p above that. Paying more than the approved amount has tax and reporting consequences, so check the GOV.UK page before setting your rate.
 cta_title: Collect licences with the rest of the application
-cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -159,7 +159,7 @@ The [HomecareOS recruitment portal](https://heroes.homecareos.co.uk/recruitment?
 
 Once they are a carer, their record can hold their vehicle details, including registration, licence expiry, insurance expiry, MOT expiry and whether business use has been confirmed, with a clear warning when business use is not confirmed. Visits can be marked as needing a driver, and the office is warned if they choose a carer who does not drive.
 
-The recruitment portal is priced per carer. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
+The recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

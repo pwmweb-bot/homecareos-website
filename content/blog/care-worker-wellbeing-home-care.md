@@ -35,7 +35,7 @@ faqs:
   - q: What is the cheapest way to improve carer wellbeing?
     a: Many of the most effective steps cost little. Skills for Care's guidance points to regular wellbeing conversations in supervision, fair and predictable rotas, flexibility during personal challenges, prompt responses to concerns and consistent recognition. In its recruitment and retention pilots, supervision, wellbeing support, flexible working and recognition were among the actions providers most often rated as very effective.
 cta_title: Fill gaps faster, so your carers are not always covering
-cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -161,7 +161,7 @@ The HomecareOS recruitment portal keeps that process in one place. You invite an
 
 If you are building up your team, our guides to [how to recruit care workers in the UK](/blog/how-to-recruit-care-workers-uk.html), [recruiting care workers with no experience](/blog/recruiting-care-workers-no-experience.html) and [onboarding new carers](/blog/onboarding-new-carers-home-care.html) can help new starters settle in well from day one.
 
-The HomecareOS recruitment portal is **priced per carer**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month including 5 carers**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

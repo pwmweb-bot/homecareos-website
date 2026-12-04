@@ -37,7 +37,7 @@ faqs:
   - q: Can absence trigger points lead straight to a warning?
     a: Acas says employers should not use review points to trigger disciplinary action automatically. Reaching a trigger should start a conversation about wellbeing, the cause and support, and you should consider disability, pregnancy and mental health before deciding on any next step.
 cta_title: Fewer gaps on the rota starts with steady recruitment
-cta_text: The HomecareOS recruitment portal is priced per carer. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -197,7 +197,7 @@ Because so much sickness pressure comes from being short-staffed, the [HomecareO
 - You track them through seven stages: application, documents, references, DBS, interview, offer and onboarding.
 - When you hire, the applicant becomes a carer record, ready for you to add to the rota.
 
-The recruitment portal is priced per carer. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
+The recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

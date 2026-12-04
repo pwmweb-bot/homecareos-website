@@ -35,7 +35,7 @@ faqs:
   - q: Does speeding up recruitment mean lowering standards?
     a: No. Every person you employ must still meet Regulation 19 and you must hold the information in Schedule 3. Speed comes from removing waiting time, not from removing checks.
 cta_title: Stop losing applicants between steps
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -174,7 +174,7 @@ Delays hide in inboxes and spreadsheets. The HomecareOS recruitment portal puts 
 - The agency tracks each applicant through **seven stages**: application, documents, references, DBS, interview, offer and onboarding, so you can see at a glance who is waiting on what.
 - On hire, the applicant is converted into a **carer record ready to be added to the rota**. They are not added to the rota automatically.
 
-The HomecareOS recruitment portal is **£49 a month**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month including 5 carers**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 
