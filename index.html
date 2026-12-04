@@ -158,6 +158,7 @@
   <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
   <link rel="stylesheet" href="styles.css?v=20261202svc">
   <link rel="stylesheet" href="styles-heroes.css?v=20261121p3">
+  <link rel="stylesheet" href="/styles-film.css?v=20261203c">
   <noscript><link rel="stylesheet" href="styles-day.css?v=20261121p3"></noscript>
 
   <!-- AOS CSS (deferred, not render-critical) -->
@@ -855,6 +856,44 @@
         </div>
       </div>
     </section>
+    <!-- Film: Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS -->
+    <section class="section film-section" id="four-battles" aria-labelledby="film-1yDxnCRYy_M-heading">
+      <div class="container">
+        <div class="film-card">
+          <div class="film-copy">
+            <span class="label">WATCH THE FILM</span>
+            <h2 id="film-1yDxnCRYy_M-heading">Four daily battles. One application.</h2>
+            <p class="film-summary">Recruitment, care planning, scheduling and finance: the four battles a home care agency fights every day. This 100-second film follows one Monday morning and shows how HomecareOS brings them into one place, from online applications with right to work and references tracked, to care plans you review and sign off, a cover finder and built-in phone system for the rota, and invoices and pay from the visits that happened.</p>
+
+            <p class="film-links"><a class="btn btn-primary" href="/booking.html">Book a 15-minute demo</a> <a href="https://www.youtube.com/watch?v=1yDxnCRYy_M" target="_blank" rel="noopener">Watch on YouTube</a></p>
+          </div>
+          <div class="film-frame" data-film="1yDxnCRYy_M" data-film-src="/video/films/four-battles-100s.mp4" data-film-title="Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS"><div class="film-stage"><img class="film-poster" src="/images/video/four-battles-100s.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS (1:40)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">1:40</span></button></div>
+        </div>
+      </div>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/index.html#video-1yDxnCRYy_M",
+  "name": "Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS",
+  "description": "Recruitment, care planning, scheduling and finance: the four battles a home care agency fights every day. This 100-second film follows one Monday morning and shows how HomecareOS brings them into one place, from online applications with right to work and references tracked, to care plans you review and sign off, a cover finder and built-in phone system for the rota, and invoices and pay from the visits that happened.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/four-battles-100s.webp",
+  "uploadDate": "2026-12-03T00:00:00+00:00",
+  "duration": "PT1M40S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/1yDxnCRYy_M",
+  "contentUrl": "https://www.youtube.com/watch?v=1yDxnCRYy_M",
+  "transcript": "6:58. Monday morning. A carer's off sick. Three visits. No cover. The clock is ticking. Every agency fights the same four battles. Every single day. One. Recruitment. Almost one in ten home care jobs is vacant. Nearly three in ten care workers leave every year. HomecareOS fights back. Online applications. Right to work, references and documents, all tracked. Approved? Straight onto your team. Two. Care planning. Paper plans go out of date. And then, the inspector calls. Record the assessment. HomecareOS drafts the plan. You check it. You sign it off. Every change, timestamped. Don't wait for inspection week. See HomecareOS in action. Book your demo. Three. Scheduling. A sick call at seven. A missed visit by eight. And a phone that never stops ringing. The cover finder ranks who can step in. Who knows them. Who has the hours. Who's close. Travel time, built in. And the phone system is live. Answer from any laptop. Divert to on-call out of hours. Four. Finance. Council rates sit around a quarter below the cost of care. Every lost minute hits your cash flow. Invoices from the visits that actually happened. Pay from actual times, minimum wage checked. The margin on every client. Four battles, one application. Most agencies are up and running within seven days of sending their data. Don't wait for the next 6:58. Book a demo today, at homecareos.co.uk.",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HomecareOS",
+    "url": "https://www.homecareos.co.uk"
+  }
+}
+</script>
+    </section>
+
 
     <!-- ============================================
          COVER FINDER, tablet rota animation
@@ -2005,10 +2044,9 @@
     /* Hero video lightbox.
        The full film is not fetched until the visitor presses play: the hero
        keeps the muted loop (or the poster image if motion is reduced) and
-       the YouTube player is created on click, centred on a dimmed backdrop.
-       The film is hosted on YouTube. No YouTube script or iframe is requested
-       until the visitor presses play, and then it loads from the
-       privacy-enhanced youtube-nocookie.com host (allowed in the CSP frame-src). */
+       the local MP4 is created on click, centred on a dimmed backdrop, and plays
+       with the browser's own controls. The YouTube link in the summary is kept
+       for anyone who would rather watch there. */
     (function () {
       var wrap = document.getElementById('heroVideo');
       var btn = wrap && document.getElementById('heroVideoPlay');
@@ -2040,7 +2078,7 @@
         if (e.key === 'Escape') { close(); return; }
         if (e.key !== 'Tab' || !box) return;
         // Keep focus inside the lightbox while it is open.
-        var f = box.querySelectorAll('button, iframe');
+        var f = box.querySelectorAll('button, video, iframe');
         if (!f.length) return;
         var first = f[0], last = f[f.length - 1];
         if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
@@ -2064,12 +2102,15 @@
         closeBtn.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg> Close';
         closeBtn.addEventListener('click', close);
 
-        var v = document.createElement('iframe');
-        v.src = 'https://www.youtube-nocookie.com/embed/' + VIDEO_ID + '?autoplay=1&rel=0&playsinline=1&cc_load_policy=1';
+        var v = document.createElement('video');
+        v.setAttribute('controls', '');
+        v.setAttribute('playsinline', '');
+        v.setAttribute('controlslist', 'nodownload');
+        v.autoplay = true;
         v.title = 'HomecareOS: The Great Reset (2 minutes)';
-        v.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-        v.setAttribute('allowfullscreen', '');
-        v.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+        v.src = '/video/homecareos-great-reset.mp4';
+        var play = v.play();
+        if (play && play.catch) play.catch(function () {});
 
         var note = document.createElement('p');
         note.className = 'video-lightbox-note';
@@ -2118,5 +2159,6 @@
       });
     });
   </script>
+<script src="/js/yt-film.js?v=20261203c" defer></script>
 </body>
 </html>

@@ -16,6 +16,9 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEW_POSTS = [
+    "blog/recruit-care-workers-social-media.html",
+    "blog/care-worker-recruitment-open-day.html",
+    "blog/speed-up-care-worker-recruitment.html",
     "blog/mental-capacity-act-home-care-agencies.html",
     "blog/care-certificate-home-care-agencies.html",
     "blog/electronic-call-monitoring-home-care.html",
@@ -47,7 +50,6 @@ NEW_POSTS = [
     "blog/onboarding-new-carers-home-care.html",
     "blog/care-worker-referral-scheme.html",
     "blog/homecareos-update-care-plan-template-november-2026.html",
-    "blog/care-worker-recruitment-open-day.html",
 ]
 # Help centre pages (scripts/build_help.py). Checked like new posts: in the
 # sitemap, and every link resolves.
