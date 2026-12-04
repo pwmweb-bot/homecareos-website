@@ -10,9 +10,9 @@
 
 ## Pricing model
 
-HomecareOS is priced per carer. Pricing is per active carer per month. An active carer is someone rostered for at least one visit in the billing month. Office staff, meaning coordinators, managers and owners, are never counted or charged, which differs from the per-user pricing most competitors use. Service users are unmetered.
+HomecareOS is from £49 a month, including 5 carers, then £10 a month for each additional carer. So 6 carers is £59 a month and 10 carers is £99 a month. Office staff, meaning coordinators, managers and owners, are never counted or charged, which differs from the per-user pricing most competitors use. Service users are unmetered.
 
-Telephone support and training is an optional add-on. The recruitment portal is a paid optional extra. The VoIP phone system is included in Pro; call minutes and text messages are bought in bundles. 
+Telephone support and training is an optional add-on. The recruitment portal is part of the plan. The VoIP phone system is part of the platform; call minutes and text messages are bought in bundles. 
 
 Full detail: https://www.homecareos.co.uk/pricing.html
 

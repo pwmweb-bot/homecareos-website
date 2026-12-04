@@ -35,7 +35,7 @@ faqs:
   - q: Should applicants send documents to us by private message?
     a: It is better not to. Move people from social media into your normal application process as soon as they show interest, so their personal information is handled in one place and in the way you have told them. Acas says you must tell applicants how you will use their personal information.
 cta_title: Turn social media interest into tracked applicants
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -191,7 +191,7 @@ Social media brings people to your door. What happens next decides whether they 
 
 So the person who messaged you after seeing a TikTok follows the same clear, checked process as everyone else. Read more about [applicant tracking for home care agencies](/blog/applicant-tracking-home-care-agencies.html).
 
-The HomecareOS recruitment portal is **£49 a month**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month including 5 carers**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

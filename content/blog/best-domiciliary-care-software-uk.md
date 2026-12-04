@@ -25,7 +25,7 @@ feature_category: Feature
 feature_summary: Rota, care records, eMAR, invoicing and payroll in one HomecareOS system.
 faqs:
   - q: Is there one best domiciliary care software package in the UK?
-    a: No. A system priced per carer can cost less than one priced per hour of care for one agency, and more for another. Compare the price unit, what is excluded, and the record of care, then ask for a written quote.
+    a: No. A system from £49 a month, including 5 carers, then £10 a month for each additional carer can cost less than one priced per hour of care for one agency, and more for another. Compare the price unit, what is excluded, and the record of care, then ask for a written quote.
   - q: Why do starting prices differ so much?
     a: Suppliers publish different units. HomecareOS publishes a price per carer. Birdie publishes a starting monthly price based on scheduled care hours. CareLineLive publishes a price per carer with a monthly minimum. Others ask you to request a quote.
   - q: Should I only buy from the NHS assured solutions list?
@@ -96,13 +96,13 @@ Skills for Care's [summary of domiciliary care services for 2025/26](https://www
 
 ## Where HomecareOS sits
 
-The [pricing page](/pricing.html) is the source for our figures: is priced per carer. Telephone support and training is an optional add-on. Office users are not counted. There is no cap on service users. 
+The [pricing page](/pricing.html) is the source for our figures: is from £49 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. Office users are not counted. There is no cap on service users. 
 
 The [features](/features.html) cover the rota, digital care plans, eMAR, the carer app, invoicing and payroll in one system, including for CQC, CIW, the Care Inspectorate and RQIA. Side-by-side notes on individual suppliers are on the [comparison hub](/compare.html).
 
 ## Sources
 
-- [HomecareOS pricing](/pricing.html), for the per-carer pricing and the optional support-and-training add-on, office users and the annual saving.
+- [HomecareOS pricing](/pricing.html), for the plan from £49 a month, including 5 carers, and the optional support-and-training add-on, office users and the annual saving.
 - [Birdie pricing](https://www.birdie.care/pricing), for the £200 starting price, hourly billing and SmartPlans rates.
 - [CareLineLive pricing](https://carelinelive.com/pricing/), for the per-carer rates, the £120 minimum, onboarding and training.
 - [Careberry pricing](https://www.careberry.com/pricing-care-management-software), for the £110 starter price and the other two plans.

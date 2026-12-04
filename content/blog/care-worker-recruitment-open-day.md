@@ -35,7 +35,7 @@ faqs:
   - q: Do people with no care experience come to open days?
     a: Often, and that is a good thing. Skills for Care encourages employers to reach people changing careers, returning to work or with transferable skills. An open day is a good place to explain the training and support you give new starters.
 cta_title: Turn open day visitors into tracked applicants
-cta_text: The HomecareOS recruitment portal is £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -159,7 +159,7 @@ The hardest part of an open day is often what happens afterwards: a pile of pape
 - The agency tracks each applicant through **seven stages**: application, documents, references, DBS, interview, offer and onboarding, so you can see who is waiting on what after the event.
 - On hire, the applicant is converted into a **carer record ready to be added to the rota**. They are not added to the rota automatically.
 
-The HomecareOS recruitment portal is **£49 a month**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month including 5 carers**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 
