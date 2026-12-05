@@ -98,8 +98,9 @@
   });
   setTimeout(__loadGTM, 5000);
 </script>
+<script src="/js/attribution.js?v=20261205a"></script>
 <script src="/cookie-consent.js?v=20261127" defer></script>
-<script src="/js/ads.js?v=20261016" defer></script>
+<script src="/js/ads.js?v=20261205a" defer></script>
 <!-- /hcos:gtag -->
 
 <!-- BreadcrumbList schema -->
@@ -300,7 +301,15 @@
         </div>
 
         <!-- Calendly inline widget -->
-        <div class="calendly-inline-widget" data-url="https://calendly.com/psychemeta/15min" style="min-width:320px;height:700px;"></div>
+        <div class="calendly-inline-widget" id="hcos-calendly-embed" data-url="https://calendly.com/psychemeta/15min" style="min-width:320px;height:700px;"></div>
+        <script>
+          (function () {
+            var el = document.getElementById('hcos-calendly-embed');
+            if (el && typeof window.hcosCalendlyUrl === 'function') {
+              el.setAttribute('data-url', window.hcosCalendlyUrl(el.getAttribute('data-url')));
+            }
+          })();
+        </script>
         <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
       </div>
     </section>
