@@ -32,6 +32,9 @@
       'ad_user_data': decision,
       'ad_personalization': decision
     });
+    try {
+      document.dispatchEvent(new CustomEvent('hcos:consent', { detail: decision }));
+    } catch (e) { /* marketing tags listen when the event exists */ }
     if (decision === CONSENT_GRANTED) { loadMetricool(); loadClarity(); }
   }
 
@@ -120,8 +123,8 @@
     banner.innerHTML =
       '<div class="hcos-cookie-banner-inner">' +
         '<div class="hcos-cookie-text">' +
-          'We use cookies to understand how the site is used and to measure whether a Google Ads click led to a demo booking or a contact message. ' +
-          'Analytics and advertising cookies stay off until you accept. Essential cookies stay on. ' +
+          'We use cookies to understand how the site is used and to measure whether a visit led to a demo booking, a contact message, or a phone or email click. ' +
+          'Google Ads, the Meta Pixel and the LinkedIn Insight Tag stay off until you accept. Essential cookies stay on. ' +
           '<a href="/privacy.html#cookies">Privacy policy</a>.' +
         '</div>' +
         '<div class="hcos-cookie-buttons">' +
