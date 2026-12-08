@@ -42,7 +42,6 @@
   RewriteRule ^help/index\.html$ https://www.homecareos.co.uk/help.html [R=301,L]
   # /faqs and /faqs.html are common guesses for the FAQ page.
   RewriteRule ^faqs(\.html)?/?$ https://www.homecareos.co.uk/faq.html [R=301,L]
-  RewriteRule ^blog/best-domiciliary-care-software-uk\.html$ https://www.homecareos.co.uk/blog/home-care-software-uk-guide.html [R=301,L]
 
   # Six competitor comparison pages merged into the buyer guide, 10 Nov 2026.
   # Google had never fetched any of them in six months, while crawling four of
