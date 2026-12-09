@@ -5,7 +5,7 @@ slug: home-care-agency-management-four-pillars
 date: 2026-12-09
 keywords: home care agency management, home care software benefits, home care agency software, domiciliary care management software, run a home care agency, carer retention, home care compliance, home care rota
 category: Software
-standfirst: Every home care agency stands on four things: the people who deliver the care, the profit that keeps the business going, the scheduling that gets every visit covered, and the compliance that proves it. This guide goes through each pillar, the outcomes an agency can aim for, and what HomecareOS provides to get there.
+standfirst: Every home care agency stands on four things: the people it cares for and the people who deliver the care, the profit that keeps the business going, the scheduling that gets every visit covered, and the compliance that proves it. This guide goes through each pillar, the outcomes an agency can aim for, and what HomecareOS provides to get there.
 breadcrumb: Home care agency management
 image: /images/photos/diverse-carers-home.webp
 image_alt: Two carers and an older man smiling together over a tablet at home
@@ -25,7 +25,7 @@ feature_category: Feature
 feature_summary: The whole HomecareOS platform on one page: rota, care records, eMAR, carer app, billing, payroll and compliance.
 faqs:
   - q: What are the four pillars of home care agency management?
-    a: In HomecareOS they are People, Profit, Scheduling and Compliance. People covers recruiting and keeping carers and bringing service users and their families on board. Profit is building a sustainable business. Scheduling is rotas and visits. Compliance is meeting CQC and the other regulators, and being able to show it.
+    a: In HomecareOS they are People, Profit, Scheduling and Compliance. People covers the service users and their care plans, their families, and recruiting and keeping carers. Profit is building a sustainable business. Scheduling is rotas and visits. Compliance is meeting CQC and the other regulators, and being able to show it.
   - q: Why does it matter that the four pillars are in one system?
     a: Each pillar draws on the same facts. A completed visit feeds the care record, the invoice, the carer's pay and the evidence an inspector asks for. When those live in separate tools, someone has to copy the facts between them, and that is where mistakes and delays creep in.
   - q: Is HomecareOS for care homes?
@@ -42,7 +42,7 @@ cta_secondary_href: /pricing.html
 
 ## Why four pillars
 
-Ask a registered manager what keeps them awake and the answers sort themselves into four piles. Will the carers stay? Will the business make enough to keep going? Will tomorrow's visits all be covered? And would we be ready if the regulator rang today?
+Ask a registered manager what keeps them awake and the answers sort themselves into four piles. Are the people we support getting the care that suits them, and will the carers stay? Will the business make enough to keep going? Will tomorrow's visits all be covered? And would we be ready if the regulator rang today?
 
 We call these the four pillars of home care agency management: **People, Profit, Scheduling and Compliance**. Most agencies end up with a different tool for each one. A spreadsheet for the rota, another package for payroll, a folder of recruitment documents, a binder of policies. The tools do their own jobs, but nobody can see across them, and the gaps are where visits go uncovered, invoices go out wrong and evidence goes missing.
 
@@ -52,7 +52,58 @@ These are outcomes the system makes possible. They are not measured results, and
 
 ## Pillar 1: People
 
-Home care runs on people. Skills for Care's [summary of domiciliary care services](https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/Summary-of-domiciliary-care-services-2026.pdf) puts turnover for care workers in CQC-regulated non-residential services at 28.6% in 2025/26. Every carer who leaves takes local knowledge and client relationships with them, so keeping the people you have is worth as much as finding new ones.
+People means everyone your agency looks after and works with: the service users whose care you plan, their families, and the carers who deliver it. Skills for Care's [summary of domiciliary care services](https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/Summary-of-domiciliary-care-services-2026.pdf) puts turnover for care workers in CQC-regulated non-residential services at 28.6% in 2025/26. Every carer who leaves takes local knowledge and client relationships with them. And for the person receiving care, the plan written about them only helps if the carer at the door knows it and follows it. HomecareOS brings service users, their care plans, families and carers into one record.
+
+### Outcome: a smooth start for new service users
+
+The first days with a new person set the tone. Enquiries need to become a proper record quickly, without being re-typed, and the care plan needs to start from what the person and their family have said.
+
+Care requests sent from your agency website arrive in HomecareOS as referrals, at the stage before someone is a service user. The office can accept a request and create the service user from it. The weekly visits are drafted from the request, and the office adds the tasks to the care plan when it assesses the person. A plan can be started from the person's record and written section by section. Draft sections are not shown to carers until the office publishes them, so a half-written plan does not reach the doorstep.
+
+**What delivers it**
+- Website care requests arriving as referrals, with statuses from new to accepted or declined
+- An accepted referral turned into a service user record, with the weekly visits drafted from the request
+- Template visits and care needs held on the same record
+- A care plan started from the person's record, written in draft sections and published when it is ready
+
+### Outcome: care that's personal to each person
+
+CQC's [Regulation 9 on person-centred care](https://www.cqc.org.uk/guidance-regulation/providers/regulations-service-providers-and-managers/health-social-care-act/regulation-9) says care should be personalised for each person, based on an assessment of their needs and preferences, and that the person, or someone lawfully acting for them, should be involved in planning and reviewing it. The outcome to aim for is a plan that sounds like the person, not like a form.
+
+In HomecareOS a care plan is built in sections that follow your regulator, such as About me, personal care, mobility, nutrition, medication and communication. About me holds their brief life history, what matters most to them in their own words, the important people and pets in their life, and the things that comfort or upset them. Other sections record their needs, preferences and risks, and each section carries its own review date. Outcome goals are linked to the section of the plan they serve.
+
+**What delivers it**
+- Person-centred care plan sections with review dates
+- About me: life history, what matters most, important people, comforts and triggers
+- Needs, preferences and risk assessments linked to the plan
+- Outcome goals with a baseline, a measure and a review date
+- Plans laid out against the framework for your nation
+
+### Outcome: care plans that everyone follows
+
+A plan is only as good as what happens on the visit. The outcome to aim for is that the carer at the door sees the same plan the office wrote, knows which tasks belong to that call, and sees the risks before going in.
+
+On the carer app, a carer can open the person's care plan from the visit, with the published sections only. Tasks are set against the calls they belong to, so the morning call carries the morning tasks. A coverage check flags a task or medicine that has no call to deliver it. Risk assessments can be read on the phone before clock-in. The [eMAR](/features-emar.html) on the same visit records each dose due, with an outcome code, and corrections keep the original entry. See [care planning](/features-care-planning.html).
+
+**What delivers it**
+- The care plan on the carer app, showing published sections
+- Tasks shown against the calls they belong to, ticked off by the carer on the visit
+- A coverage check for tasks or medicines with no call to deliver them
+- Risk assessments on the phone, before the door opens
+- eMAR on the visit, with outcome codes and an audit trail on corrections
+- Review reminders, if your agency switches them on, when a care plan review is due or overdue
+
+### Outcome: families who are involved
+
+Families want to know that the plan is right, who is coming and whether a visit happened. The outcome to aim for is that they are involved in the care, and do not have to ring the office to find out how it went.
+
+You invite the right relatives to the family portal and choose what they can see. They can read the current care plan, see whether today's visit is in progress or finished, read the notes from completed visits, see the first name of the carer who attended and the medicines recorded as given, and message the agency securely. A visit that passes the point your agency counts as missed is flagged there and then, so families hear it from you first. See [the family portal](/features-family-portal.html) for the full picture.
+
+**What delivers it**
+- Family portal invites, with the agency choosing what is shared
+- The current care plan, visit status, care notes, the carer's first name and medicines given
+- Secure messaging with the agency
+- Missed visit flags, and optional email alerts to the emergency contact
 
 ### Outcome: a steady flow of well-checked carers
 
@@ -78,21 +129,7 @@ HomecareOS aims at those basics. The carer app shows each visit, the care plan t
 - Run templates and a visit flow map to plan sensible rounds
 - Training and document expiry alerts, so support is offered before a certificate lapses
 
-### Outcome: service users and families who feel informed
-
-A person's first weeks with an agency set the tone. Families want to know that the plan is right, who is coming and whether a visit happened. The outcome to aim for is that they do not have to ring the office to find out.
-
-You invite the right relatives to the family portal and choose what they can see. They can see whether today's visit is in progress or finished, the notes from completed visits, the first name of the carer who attended, and the medicines recorded as given. They can read a summary of the care plan, see upcoming visits and message the agency securely. A visit that passes the point your agency counts as missed is flagged there and then, so families hear it from you first. See [the family portal](/features-family-portal.html) for the full picture.
-
-**What delivers it**
-- Family portal invites, with the agency choosing what is shared
-- Visit status, care notes, the carer's first name and medicines given
-- Care plan summary and upcoming schedule
-- Secure messaging with the agency
-- Missed visit flags, and optional email alerts to the emergency contact
-- Care plans built in sections that follow your regulator, with review dates and tasks linked to the right calls
-
-See [onboarding new carers](/blog/onboarding-new-carers-home-care.html) and [the recruitment portal](/features-recruitment.html) for more on this pillar.
+See [onboarding new carers](/blog/onboarding-new-carers-home-care.html), [person-centred care plan examples](/blog/person-centred-care-plan-examples-home-care.html) and [the recruitment portal](/features-recruitment.html) for more on this pillar.
 
 ## Pillar 2: Profit
 
@@ -214,7 +251,7 @@ Taken together, the outcomes look like this:
 
 | Pillar | The outcome to aim for |
 | --- | --- |
-| People | Carers who stay, a recruitment process that does not stall, families who feel informed |
+| People | Care that is personal to each person, care plans that everyone follows, a smooth start for new service users, families who are involved, carers who stay |
 | Profit | Invoices and pay that start from what happened, and margins you can see in time to act |
 | Scheduling | Full rotas without the 6am panic, cover found quickly, visits you can watch happen |
 | Compliance | Inspection-ready any day, records that stand up to a question, problems handled |
@@ -225,6 +262,7 @@ HomecareOS is built for domiciliary care agencies, not care homes. If you would 
 
 ## Sources
 
+- [CQC: Regulation 9, Person-centred care](https://www.cqc.org.uk/guidance-regulation/providers/regulations-service-providers-and-managers/health-social-care-act/regulation-9), for personalised care based on needs and preferences, and involving the person in planning and review.
 - [Skills for Care: Summary of domiciliary care services 2026](https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/resources/Reports/National/Summary-of-domiciliary-care-services-2026.pdf), for turnover in CQC-regulated non-residential services (23.5% overall and 28.6% for care workers, 2025/26).
 - [Skills for Care: Factors affecting turnover](https://www.skillsforcare.org.uk/Adult-Social-Care-Workforce-Data/workforceintelligence/Reports-and-visualisations/Topics/Factors-affecting-turnover.aspx), for turnover by length of time in role.
 - [CQC: Assessment framework](https://www.cqc.org.uk/guidance-regulation/providers/assessment/single-assessment-framework), for the five key questions and quality statements.
