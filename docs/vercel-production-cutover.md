@@ -18,4 +18,4 @@ This file is not deployed. It is the checklist for pointing the live domain at V
    - Apex `homecareos.co.uk` — ALIAS/ANAME/CNAME flattening to Vercel, or a 301 at the DNS provider to `www`.
 3. Leave all mail records (MX, SPF, DKIM, DMARC) and the existing `app` / `heroes` records untouched.
 4. Confirm redirects, extensionless URLs, blocked tooling paths, cache headers, and the CSP still hold on a production-domain preview or after a host assignment, before cutting public DNS.
-5. Do not use `build.py publish` as part of the cutover; it recreates the withdrawn `blog/best-domiciliary-care-software-uk.html`.
+5. Do not run a full `python3 build.py publish` with no file argument as part of the cutover. It rewrites every blog post. Publish one Markdown file when you mean to publish one post.

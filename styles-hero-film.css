@@ -1,0 +1,312 @@
+/* Homepage hero film.
+   Poster first, so the 4MB film is not fetched until Play.
+   The play control sits under the picture: nothing is drawn over the frame,
+   and the voiceover does not autoplay. */
+
+body.look-heroes header.hero.hero-services {
+  --hero-font: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: var(--hero-font);
+  background: var(--bg, #f4f0ea);
+  color: var(--ink, #292620);
+  min-height: 0;
+  padding: 28px 0 28px;
+  display: block;
+  overflow: visible;
+}
+
+body.look-heroes header.hero.hero-services h1,
+body.look-heroes header.hero.hero-services .btn,
+body.look-heroes header.hero.hero-services button,
+body.look-heroes header.hero.hero-services summary {
+  font-family: var(--hero-font);
+}
+
+body.look-heroes header.hero.hero-services .hero-stage {
+  max-width: none;
+  width: 100%;
+  padding-left: clamp(20px, 3vw, 48px);
+  padding-right: clamp(20px, 3vw, 48px);
+}
+
+body.look-heroes header.hero.hero-services .hero-grid {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(24px, 3vw, 48px);
+  align-items: center;
+  text-align: left;
+}
+
+body.look-heroes header.hero.hero-services .hero-title {
+  font-size: clamp(36px, 3.3vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  max-width: 11em;
+  min-height: 0;
+  margin: 0 0 16px;
+  color: var(--ink, #292620);
+}
+
+body.look-heroes header.hero.hero-services .hero-eyebrow {
+  margin-bottom: 14px;
+}
+
+body.look-heroes header.hero.hero-services .hero-subtitle {
+  font-size: 16.5px;
+  line-height: 1.55;
+  max-width: 36em;
+  margin: 0 0 22px;
+  color: var(--ink-2, #625b51);
+}
+
+body.look-heroes header.hero.hero-services .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  max-width: none;
+}
+
+body.look-heroes header.hero.hero-services a.hero-call,
+body.look-heroes header.hero.hero-services a.hero-call:hover {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 50px;
+  padding: 12px 16px;
+  border-radius: 7px;
+  border: 1px solid var(--line-strong, #c9c0b3);
+  background: var(--surface, #fffdfa);
+  color: var(--ink, #292620);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+body.look-heroes header.hero.hero-services a.hero-call:hover {
+  border-color: var(--accent, #3e6b5c);
+  background: var(--accent-soft, #e4ede8);
+}
+
+body.look-heroes header.hero.hero-services .hero-visual {
+  min-width: 0;
+}
+
+.hero-film {
+  margin: 0;
+  min-width: 0;
+}
+
+.hero-film-stage {
+  position: relative;
+  width: min(100%, calc((100dvh - 190px) * 16 / 9));
+  margin-left: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #e9e3d9;
+  border: 1px solid var(--line, #e7e1d8);
+  box-shadow: 0 22px 50px rgba(41, 38, 32, 0.1);
+  line-height: 0;
+}
+
+.hero-film-still {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-film-still img,
+.hero-film-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #f3f0ea;
+}
+
+.hero-film-video {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: #111;
+}
+
+.hero-film.is-started .hero-film-video {
+  opacity: 1;
+}
+
+.hero-film.is-started .hero-film-still {
+  visibility: hidden;
+}
+
+.hero-film-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 18px;
+  width: min(100%, calc((100dvh - 190px) * 16 / 9));
+  margin-left: auto;
+  margin-top: 8px;
+}
+
+.hero-film-play {
+  all: unset;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  padding: 6px 2px;
+  color: var(--ink, #292620);
+  font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1;
+  border-radius: 8px;
+}
+
+.hero-film-play svg {
+  width: 28px;
+  height: 28px;
+  flex: 0 0 28px;
+  border-radius: 50%;
+  background: var(--accent, #3e6b5c);
+  fill: #fff;
+  padding: 7px;
+  box-sizing: border-box;
+}
+
+.hero-film-play svg[hidden] {
+  display: none !important;
+}
+
+.hero-film-play.is-on .hero-film-icon-play {
+  display: none !important;
+}
+
+.hero-film-play.is-on .hero-film-icon-pause {
+  display: block !important;
+}
+
+.hero-film-play:hover svg {
+  background: var(--accent-hover, #315749);
+}
+
+.hero-film-play:focus-visible {
+  outline: 3px solid var(--accent, #3e6b5c);
+  outline-offset: 3px;
+}
+
+.hero-film-play-len {
+  color: var(--ink-3, #8f867b);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.hero-film-play[aria-busy="true"] {
+  cursor: progress;
+}
+
+.hero-film-transcript {
+  flex: 1 1 140px;
+  margin: 0;
+  min-width: 0;
+}
+
+.hero-film-transcript summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--accent, #3e6b5c);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-film-transcript summary:focus-visible {
+  outline: 3px solid var(--accent, #3e6b5c);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.hero-film-transcript-body {
+  padding: 8px 0 4px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--ink-2, #625b51);
+}
+
+.hero-film-transcript-body p {
+  margin: 0 0 10px;
+}
+
+.hero-film-fallback {
+  margin: 8px 0 0;
+  font-size: 0.92rem;
+}
+
+@media (min-width: 1100px) {
+  body.look-heroes header.hero.hero-services {
+    min-height: calc(100vh - 73px);
+    min-height: calc(100dvh - 73px);
+    display: flex;
+    align-items: center;
+    padding: 12px 0 16px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 1099px) {
+  body.look-heroes header.hero.hero-services .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .hero-film-stage,
+  .hero-film-controls {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 800px) {
+  body.look-heroes header.hero.hero-services {
+    padding: 24px 0 20px;
+  }
+
+  body.look-heroes header.hero.hero-services .hero-title {
+    font-size: clamp(32px, 8.4vw, 44px);
+    max-width: none;
+    min-height: 0;
+  }
+
+  body.look-heroes header.hero.hero-services .hero-subtitle {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+
+  body.look-heroes header.hero.hero-services .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: none;
+  }
+
+  body.look-heroes header.hero.hero-services .hero-actions .btn,
+  body.look-heroes header.hero.hero-services a.hero-call {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-film-play svg {
+    transition: none;
+  }
+}

@@ -16,6 +16,8 @@ from html.parser import HTMLParser
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEW_POSTS = [
+    "blog/holiday-pay-care-workers.html",
+    "blog/best-domiciliary-care-software-uk.html",
     "blog/flexible-working-care-workers.html",
     "blog/recruit-care-workers-social-media.html",
     "blog/care-worker-recruitment-open-day.html",
@@ -39,6 +41,7 @@ NEW_POSTS = [
     "blog/person-centred-care-plan-examples-home-care.html",
     "blog/dignity-in-care-home-care-agencies.html",
     "faq.html",
+    "home-care-websites.html",
     "blog/infection-prevention-control-home-care.html",
     "blog/how-to-write-care-notes-home-care.html",
     "blog/pressure-ulcer-prevention-home-care.html",
