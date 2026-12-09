@@ -167,3 +167,18 @@ a.os-phone-big small{display:block;font-size:.85rem;font-weight:400;opacity:.7;l
   .os-step .os-arrow{transform:rotate(90deg);justify-self:start}
   body.look-heroes .os-actions .btn,.os-vs-call .btn{width:100%;white-space:normal;text-align:center}
 }
+
+/* Full web and SEO offering: three pillars */
+.os-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);align-items:stretch}
+.os-pillar-out{font-size:1.05rem;line-height:1.5;color:var(--ink);font-weight:500;margin:0 0 16px}
+.os-pillar-list{gap:12px;padding-top:16px;border-top:1px solid var(--line)}
+.os-pillar-list li{color:var(--ink-2);font-size:.92rem;line-height:1.5}
+.os-pillar-list li svg{color:var(--accent)}
+.os-pillar-list b{color:var(--ink);font-weight:600}
+.os-talk{margin-top:clamp(24px,3vw,40px);display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;background:var(--surface);border:1px solid var(--line-strong);border-radius:16px;padding:22px 26px}
+.os-talk p{margin:0;color:var(--ink-2);font-size:1.02rem}
+.os-talk strong{color:var(--ink)}
+body.look-heroes .os-sec--tint .os-talk .btn-ghost{background:var(--surface);color:var(--ink);border:1px solid var(--line-strong)}
+@media (max-width:1000px){.os-pillars{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.os-talk{flex-direction:column;align-items:stretch}}
+body.look-heroes a.os-phone-big small a{color:#fffdfa;text-decoration:underline;text-underline-offset:3px;font-size:inherit}
