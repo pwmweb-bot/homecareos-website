@@ -41,6 +41,7 @@ NEW_POSTS = [
     "blog/person-centred-care-plan-examples-home-care.html",
     "blog/dignity-in-care-home-care-agencies.html",
     "faq.html",
+    "home-care-websites.html",
     "blog/infection-prevention-control-home-care.html",
     "blog/how-to-write-care-notes-home-care.html",
     "blog/pressure-ulcer-prevention-home-care.html",
