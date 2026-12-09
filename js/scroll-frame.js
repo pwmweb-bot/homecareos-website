@@ -214,8 +214,10 @@
     if (!track) return;
 
     var images = track.querySelectorAll('.desktop-gallery-img');
+    var phones = track.querySelectorAll('.desk-phone-shot');
     var slides = track.querySelectorAll('.desktop-gallery-slide');
     var dots = track.querySelectorAll('.desktop-gallery-tab');
+    var callout = track.querySelector('[data-desk-callout]');
     var btn = track.querySelector('.gallery-loop-toggle');
     var currentIndex = 0;
     var timer = null;
@@ -224,11 +226,27 @@
     var interval = 5200;
 
     function updateGallery(index) {
-      if (index === currentIndex) return;
+      if (index === currentIndex || index < 0 || index >= images.length) return;
       currentIndex = index;
-      images.forEach(function (img, i) { img.classList.toggle('active', i === index); });
+      images.forEach(function (img, i) {
+        var on = i === index;
+        img.classList.toggle('active', on);
+        img.setAttribute('aria-hidden', on ? 'false' : 'true');
+      });
+      phones.forEach(function (img, i) {
+        var on = i === index;
+        img.classList.toggle('is-on', on);
+        img.setAttribute('aria-hidden', on ? 'false' : 'true');
+      });
       slides.forEach(function (s, i) { s.classList.toggle('active', i === index); });
-      dots.forEach(function (d, i) { d.classList.toggle('active', i === index); });
+      dots.forEach(function (d, i) {
+        var on = i === index;
+        d.classList.toggle('active', on);
+        d.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      if (callout && phones[index]) {
+        callout.textContent = phones[index].getAttribute('data-callout') || '';
+      }
     }
 
     dots.forEach(function (dot) {
