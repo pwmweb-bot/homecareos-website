@@ -59,7 +59,8 @@
     if (e && e.preventDefault) e.preventDefault();
     loadCalendly().then(function () {
       if (window.Calendly && window.Calendly.initPopupWidget) {
-        window.Calendly.initPopupWidget({ url: CALENDLY_URL });
+        var url = (typeof window.hcosCalendlyUrl === 'function') ? window.hcosCalendlyUrl(CALENDLY_URL) : CALENDLY_URL;
+        window.Calendly.initPopupWidget({ url: url });
       }
     });
     return false;

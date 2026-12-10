@@ -555,11 +555,13 @@ test('pages, privacy copy, and CSP keep Google tags and allow Meta and LinkedIn'
   assert.ok(gtag.indexOf("gtag('config', 'G-6GD4NJK9LZ')") !== -1);
   assert.ok(gtag.indexOf("gtag('config', 'AW-18012658601'") !== -1);
   assert.ok(gtag.indexOf('https://www.googletagmanager.com/gtag/js?id=G-6GD4NJK9LZ') !== -1);
-  assert.ok(gtag.indexOf('/js/ads.js?v=20261016') !== -1);
+  assert.ok(gtag.indexOf('/js/attribution.js?v=20261205a') !== -1);
+  assert.ok(gtag.indexOf('/js/ads.js?v=20261205a') !== -1);
+  var attrAt = gtag.indexOf('/js/attribution.js?v=20261205a');
   var cookieAt = gtag.indexOf('/cookie-consent.js?v=20261207');
-  var adsAt = gtag.indexOf('/js/ads.js?v=20261016');
+  var adsAt = gtag.indexOf('/js/ads.js?v=20261205a');
   var pixelsAt = gtag.indexOf('/js/marketing-pixels.js?v=20261207');
-  assert.ok(cookieAt !== -1 && adsAt > cookieAt && pixelsAt > adsAt);
+  assert.ok(attrAt !== -1 && cookieAt > attrAt && adsAt > cookieAt && pixelsAt > adsAt);
 
   var privacy = fs.readFileSync(path.join(ROOT, 'privacy.html'), 'utf8');
   var cookiesAt = privacy.indexOf('id="cookies"');

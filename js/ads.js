@@ -4,7 +4,7 @@
  * Demo request (AW-18012658601/jZp7CNWB954dEKm3jY1D) fires once per successful
  * submit, and only then:
  *   - contact.html when /api/contact returns success
- *   - booking.html when Calendly reports calendly.event_scheduled
+ *   - a Calendly booking, via js/attribution.js when calendly.event_scheduled fires
  * It does not fire on page view or on a click.
  *
  * The sign-up conversion is completed in the app at /onboard and is not sent
@@ -38,15 +38,6 @@
   function pagePath() {
     return (window.location.pathname || '/').replace(/\/+$/, '') || '/';
   }
-
-  function onCalendlyMessage(event) {
-    if (!/\/booking(?:\.html)?$/.test(pagePath())) return;
-    if (event.origin !== 'https://calendly.com') return;
-    var data = event.data || {};
-    if (data.event !== 'calendly.event_scheduled') return;
-    trackDemoRequest();
-  }
-  window.addEventListener('message', onCalendlyMessage);
 
   function currentAttribution() {
     var qs = new URLSearchParams(window.location.search);
