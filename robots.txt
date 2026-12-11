@@ -1,5 +1,5 @@
 # HomecareOS — robots.txt
-# Updated: 2026-04-29
+# Updated: 2026-12-11
 #
 # All crawlers are welcome by default. AI crawlers are explicitly listed
 # (Allow: /) to maximise visibility in AI search engines (ChatGPT, Perplexity,
@@ -63,3 +63,4 @@ Allow: /
 
 # Sitemaps
 Sitemap: https://www.homecareos.co.uk/sitemap.xml
+Sitemap: https://www.homecareos.co.uk/video-sitemap.xml

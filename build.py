@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Inject the shared header and footer, regenerate sitemap.xml, and publish
-blog posts from Markdown.
+"""Inject the shared header and footer, regenerate sitemap.xml and
+video-sitemap.xml, and publish blog posts from Markdown.
 
 The site is static HTML. This script does not deploy it. The Google tag
 (partials/gtag.html) is injected with the header and footer, so page files
@@ -10,7 +10,7 @@ Usage:
   python3 build.py                         # inject partials, then sitemap
                                            # (*.html, blog/, help/, account/)
   python3 build.py a.html b.html           # inject those files, then sitemap
-  python3 build.py sitemap                 # rewrite sitemap.xml only
+  python3 build.py sitemap                 # rewrite sitemap.xml and video-sitemap.xml
   python3 build.py publish                 # every content/blog/*.md except _*
   python3 build.py publish content/blog/x.md
 

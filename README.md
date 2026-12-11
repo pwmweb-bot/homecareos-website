@@ -9,17 +9,19 @@ Copy is British English.
 `python3 build.py` does two things:
 
 1. Replaces the first `<nav class="nav">` and `<footer class="footer">` in each HTML page with `partials/header.html` and `partials/footer.html`, injects `partials/gtag.html` (Consent Mode defaults, GA4 and Google Ads), and cache-busts `styles.css`.
-2. Rewrites `sitemap.xml`.
+2. Rewrites `sitemap.xml` and `video-sitemap.xml`.
 
 It does not upload or deploy anything. Publishing to the live site is a separate manual step on the host. Do not run IndexNow until that upload has happened (`scripts/README-indexnow.md`).
 
 ```bash
 python3 build.py                  # every *.html and blog/*.html, then sitemap
 python3 build.py pricing.html     # inject one page, then sitemap
-python3 build.py sitemap          # rewrite sitemap.xml only
+python3 build.py sitemap          # rewrite sitemap.xml and video-sitemap.xml
 ```
 
 `lastmod` is the file's last git commit date (`YYYY-MM-DD`). A page that is untracked or has uncommitted changes uses today's date. Pages with `<meta name="robots" content="noindex">` are left out, as is `blog/index.html` (a fallback for the directory). `testimonials.html` stays out until it has real testimonials and the noindex tag is removed.
+
+`video-sitemap.xml` is built from each public page's `VideoObject` JSON-LD. YouTube films use `video:player_loc` (the embed URL). A direct media file, such as the homepage film, uses `video:content_loc`. Muted decorative loops have no `VideoObject` and are left out. `uploadDate` in that schema, and `video:publication_date` in the sitemap, are full ISO 8601 datetimes with a timezone.
 
 ## Blog posts
 
