@@ -2,7 +2,7 @@
 
 Source posts live in content/blog/*.md (not served; .htaccess returns 404).
 `python3 build.py publish` writes blog/<slug>.html, refreshes the cards on
-blog.html, and rebuilds sitemap.xml.
+blog.html, and rebuilds sitemap.xml and video-sitemap.xml.
 
 In-page images stay WebP when that is what the post names. Open Graph and
 Twitter images are JPEG or PNG: a WebP source is written to an og/ folder
@@ -405,6 +405,30 @@ def ensure_share_image(image_path):
     return url_path, width, height
 
 
+_ISO_DATETIME = re.compile(
+    r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?[+-]\d{2}:\d{2}"
+)
+
+
+def iso_datetime(value, *, date_only_suffix="T00:00:00+00:00"):
+    """Return a full ISO 8601 datetime with a numeric timezone offset.
+
+    A date-only value (YYYY-MM-DD) gains date_only_suffix. A trailing Z is
+    written as +00:00. A datetime with no offset is treated as UTC. Values
+    that already include an offset are returned unchanged.
+    """
+    text = str(value).strip()
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", text):
+        text = text + date_only_suffix
+    elif text.endswith("Z") and "T" in text:
+        text = text[:-1] + "+00:00"
+    elif re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?", text):
+        text = text + "+00:00"
+    if not _ISO_DATETIME.fullmatch(text):
+        raise ValueError(f"not an ISO 8601 datetime with timezone: {value}")
+    return text
+
+
 def render_post(meta, body_html, markdown):
     title = meta["title"]
     description = meta["description"]
@@ -413,10 +437,8 @@ def render_post(meta, body_html, markdown):
     image = meta["image"] if meta["image"].startswith("/") else "/" + meta["image"]
     share_path, share_w, share_h = ensure_share_image(image)
     image_url = SITE + share_path
-    published = meta["date"] + "T09:00:00+01:00"
-    modified = meta["updated"] + "T09:00:00+01:00"
-    if "T" in meta["updated"]:
-        modified = meta["updated"]
+    published = iso_datetime(meta["date"], date_only_suffix="T09:00:00+01:00")
+    modified = iso_datetime(meta["updated"], date_only_suffix="T09:00:00+01:00")
     words = _word_count(markdown)
     minutes = max(1, round(words / 220))
     keywords = [k.strip() for k in meta["keywords"].split(",") if k.strip()]
@@ -805,3 +827,165 @@ def write_sitemap():
     dest = os.path.join(ROOT, "sitemap.xml")
     open(dest, "w", encoding="utf-8").write("\n".join(lines))
     print(f"sitemap.xml: {len(pages)} urls")
+    write_video_sitemap(pages)
+
+
+_LD_JSON = re.compile(
+    r'<script\s+[^>]*type="application/ld\+json"[^>]*>(.*?)</script>',
+    re.S | re.I,
+)
+_FILM_ID = re.compile(r'data-film="([A-Za-z0-9_-]{11})"')
+_EMBED_ID = re.compile(r"/embed/([A-Za-z0-9_-]{11})")
+_DURATION = re.compile(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?")
+_MEDIA_EXT = (".mp4", ".webm", ".m4v", ".mov", ".ogv")
+
+
+def _video_objects(node):
+    if isinstance(node, list):
+        for item in node:
+            yield from _video_objects(item)
+    elif isinstance(node, dict):
+        kind = node.get("@type")
+        kinds = kind if isinstance(kind, list) else [kind]
+        if "VideoObject" in kinds:
+            yield node
+        else:
+            for value in node.values():
+                yield from _video_objects(value)
+
+
+def _is_direct_media(url):
+    path = str(url).split("?", 1)[0].split("#", 1)[0].lower()
+    return path.endswith(_MEDIA_EXT)
+
+
+def _duration_seconds(value):
+    if value is None or value == "" or isinstance(value, bool):
+        return None
+    if isinstance(value, (int, float)):
+        return int(value)
+    match = _DURATION.fullmatch(str(value).strip())
+    if not match or not any(match.groups()):
+        raise ValueError(f"unrecognised duration: {value}")
+    hours, minutes, seconds = (int(part) if part else 0 for part in match.groups())
+    return hours * 3600 + minutes * 60 + seconds
+
+
+def _thumbnail_url(video):
+    thumb = video.get("thumbnailUrl") or ""
+    if isinstance(thumb, list):
+        thumb = thumb[0] if thumb else ""
+    if isinstance(thumb, dict):
+        thumb = thumb.get("url") or ""
+    return str(thumb).strip()
+
+
+def _require_local_thumbnail(url, rel, name):
+    if not url.startswith(SITE + "/"):
+        raise SystemExit(f"video sitemap: {rel} thumbnail for {name!r} is not on {SITE}: {url}")
+    path = url[len(SITE):].split("?", 1)[0].split("#", 1)[0]
+    fs = os.path.join(ROOT, path.lstrip("/"))
+    if not os.path.isfile(fs):
+        raise SystemExit(f"video sitemap: missing thumbnail file {path} ({rel})")
+    return path
+
+
+def _page_videos(rel):
+    text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+    videos = []
+    for block in _LD_JSON.findall(text):
+        if "VideoObject" not in block:
+            continue
+        try:
+            data = json.loads(block)
+        except json.JSONDecodeError as exc:
+            raise SystemExit(f"video sitemap: invalid JSON-LD in {rel}: {exc}")
+        videos.extend(_video_objects(data))
+    embed_ids = set()
+    for video in videos:
+        match = _EMBED_ID.search(str(video.get("embedUrl") or ""))
+        if match:
+            embed_ids.add(match.group(1))
+    missing = [film_id for film_id in _FILM_ID.findall(text) if film_id not in embed_ids]
+    if missing:
+        raise SystemExit(
+            f"video sitemap: {rel} has a visible film with no VideoObject: {', '.join(missing)}"
+        )
+    return videos
+
+
+def _video_xml(rel, video):
+    name = str(video.get("name") or "").strip()
+    description = str(video.get("description") or "").strip()
+    if not name or not description:
+        raise SystemExit(f"video sitemap: {rel} VideoObject is missing a title or description")
+    if len(name) > 100:
+        raise SystemExit(f"video sitemap: title is {len(name)} characters (max 100) in {rel}: {name}")
+    if len(description) > 2048:
+        raise SystemExit(f"video sitemap: description is {len(description)} characters (max 2048) in {rel}")
+    raw_date = str(video.get("uploadDate") or "").strip()
+    if not _ISO_DATETIME.fullmatch(raw_date):
+        print(f"video sitemap: {rel} uploadDate {raw_date!r} was not a full ISO 8601 datetime; normalised")
+    published = iso_datetime(raw_date)
+    thumb = _thumbnail_url(video)
+    if not thumb:
+        raise SystemExit(f"video sitemap: {rel} VideoObject {name!r} has no thumbnailUrl")
+    _require_local_thumbnail(thumb, rel, name)
+    content = str(video.get("contentUrl") or "").strip()
+    embed = str(video.get("embedUrl") or "").strip()
+    lines = [
+        "    <video:video>",
+        f"      <video:thumbnail_loc>{html.escape(thumb)}</video:thumbnail_loc>",
+        f"      <video:title>{html.escape(name)}</video:title>",
+        f"      <video:description>{html.escape(description)}</video:description>",
+    ]
+    if _is_direct_media(content):
+        lines.append(f"      <video:content_loc>{html.escape(content)}</video:content_loc>")
+    elif embed:
+        lines.append(
+            f'      <video:player_loc allow_embed="yes">{html.escape(embed)}</video:player_loc>'
+        )
+    else:
+        raise SystemExit(f"video sitemap: {rel} VideoObject {name!r} has no media file or embed URL")
+    seconds = _duration_seconds(video.get("duration"))
+    if seconds is not None:
+        lines.append(f"      <video:duration>{seconds}</video:duration>")
+    lines.append(f"      <video:publication_date>{html.escape(published)}</video:publication_date>")
+    lines.append("    </video:video>")
+    return lines
+
+
+def write_video_sitemap(pages=None):
+    """Write video-sitemap.xml from visible VideoObject JSON-LD.
+
+    YouTube entries use video:player_loc. A direct media file uses
+    video:content_loc. Muted decorative loops are not VideoObjects, so they
+    are omitted. publication_date is always a full ISO 8601 datetime with a
+    timezone.
+    """
+    if pages is None:
+        pages = _public_pages()
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
+        '        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">',
+        "  <!-- Generated by build.py from VideoObject JSON-LD. Do not edit by hand. -->",
+    ]
+    url_count = 0
+    video_count = 0
+    for rel in pages:
+        videos = _page_videos(rel)
+        if not videos:
+            continue
+        url_count += 1
+        lines.append("  <url>")
+        lines.append(f"    <loc>{html.escape(_loc(rel))}</loc>")
+        for video in videos:
+            lines.extend(_video_xml(rel, video))
+            video_count += 1
+        lines.append("  </url>")
+    lines.append("</urlset>")
+    lines.append("")
+    dest = os.path.join(ROOT, "video-sitemap.xml")
+    open(dest, "w", encoding="utf-8").write("\n".join(lines))
+    print(f"video-sitemap.xml: {video_count} videos on {url_count} urls")
