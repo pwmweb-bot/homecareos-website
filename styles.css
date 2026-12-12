@@ -724,14 +724,15 @@ p {
     border: none;
     padding: 0 0 0 16px;
     opacity: 1;
-    visibility: visible;
+    visibility: hidden;
     max-height: 0;
     overflow: hidden;
     transition: max-height var(--transition-base);
   }
 
   .nav-dropdown.open .nav-dropdown-menu {
-    max-height: 300px;
+    visibility: visible;
+    max-height: 3200px;
   }
 
   .nav-dropdown-menu a {
@@ -5810,8 +5811,8 @@ h2[data-reveal],
     padding: 0 0 0 12px;
     gap: 0;
   }
-  .nav-dropdown-mega.nav-dropdown.open .nav-dropdown-menu { max-height: 2000px; }
-  .nav-dropdown-long.nav-dropdown.open .nav-dropdown-menu { max-height: 640px; }
+  .nav-dropdown-mega.nav-dropdown.open .nav-dropdown-menu { max-height: 3200px; }
+  .nav-dropdown-long.nav-dropdown.open .nav-dropdown-menu { max-height: 900px; }
   .nav-mega-group h4 { padding: 12px 16px 2px; margin: 0; }
   .nav-mega-footer { border-top: none; margin-top: 4px; padding-top: 4px; }
 }
@@ -5861,4 +5862,113 @@ h2[data-reveal],
 @media print {
   .mobile-cta-bar { display: none !important; }
   body { padding-bottom: 0 !important; }
+}
+
+/* P1 preview: grouped nav fit, cookie stack, shorter homepage. */
+@media (min-width: 1241px) and (max-width: 1680px) {
+  .nav-links .nav-contact { display: none; }
+}
+.nav-quiet {
+  font-weight: 600;
+}
+@media (max-width: 1240px) {
+  body.hcos-cookie-open { padding-bottom: var(--hcos-cookie-stack, 72px); }
+}
+.p1-block { padding: 56px 0; }
+.p1-block .section-header { margin-bottom: 18px; }
+.p1-block .section-header h2 { margin-bottom: 8px; }
+.p1-block .section-header p { margin: 0 auto; }
+.p1-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.p1-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.p1-grid .card p:last-child { margin-bottom: 0; }
+.p1-linkcard { display: block; color: inherit; height: 100%; }
+.p1-linkcard h3 { margin-bottom: 6px; }
+.p1-review { max-width: 720px; }
+.p1-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.p1-step {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 12px;
+}
+.p1-step img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  object-position: top center;
+  background: var(--gray-100);
+  border-radius: var(--radius-md);
+}
+.p1-step h3 { margin: 10px 0 4px; font-size: 1.05rem; }
+.p1-step p { margin: 0; }
+.p1-transcript { margin-top: 16px; }
+.p1-transcript ol { list-style: decimal; padding-left: 1.2rem; }
+.p1-transcript li { margin: 4px 0; }
+.p1-scope { display: grid; gap: 10px; }
+.p1-scope li {
+  display: grid;
+  grid-template-columns: minmax(8rem, 11rem) minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--gray-200);
+}
+.p1-cost { max-width: 720px; }
+.p1-calc { display: grid; gap: 10px; margin: 8px 0 16px; }
+.p1-calc input[type="text"] {
+  width: 100%;
+  max-width: 280px;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 1px solid var(--gray-300);
+  border-radius: var(--radius-md);
+  font: inherit;
+  background: var(--white);
+}
+.p1-check { display: flex; gap: 8px; align-items: flex-start; }
+.p1-switch { list-style: decimal; padding-left: 1.2rem; display: grid; gap: 8px; margin-bottom: 12px; }
+.p1-founder {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+}
+.p1-founder img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.scope-table-wrap { overflow-x: auto; max-width: 100%; }
+.scope-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.scope-table th, .scope-table td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--gray-200);
+}
+.scope-table th { font-size: 0.82rem; letter-spacing: 0.02em; }
+.trust-index { display: grid; gap: 8px; margin-top: 18px; }
+.trust-index div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 14rem) minmax(0, 1fr);
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--gray-200);
+}
+@media (max-width: 900px) {
+  .p1-grid, .p1-grid-3, .p1-steps { grid-template-columns: 1fr; }
+  .p1-scope li, .trust-index div, .p1-founder { grid-template-columns: 1fr; }
+  .p1-founder img { width: 120px; height: 120px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .p1-step, .nav-dropdown-menu { transition: none; }
 }

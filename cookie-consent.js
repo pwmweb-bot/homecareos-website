@@ -104,10 +104,10 @@
       '.hcos-cookie-btn-reject:hover{border-color:#fff;background:rgba(255,255,255,0.08);}' +
       '@media (max-width:1240px){.hcos-cookie-banner{bottom:56px;}}' +
       '@media (max-width:600px){' +
-        '.hcos-cookie-banner{padding:16px 18px;}' +
-        '.hcos-cookie-banner-inner{flex-direction:column;align-items:stretch;gap:12px;}' +
+        '.hcos-cookie-banner{padding:10px 12px;font-size:0.82rem;line-height:1.35;}' +
+        '.hcos-cookie-banner-inner{flex-direction:column;align-items:stretch;gap:8px;}' +
         '.hcos-cookie-buttons{justify-content:stretch;}' +
-        '.hcos-cookie-btn{flex:1;}' +
+        '.hcos-cookie-btn{flex:1;padding:8px 10px;}' +
       '}';
     var style = document.createElement('style');
     style.id = 'hcos-cookie-styles';
@@ -135,8 +135,31 @@
     return banner;
   }
 
+  var stackBanner = null;
+
+  function syncCookieStack() {
+    var banner = stackBanner;
+    if (!banner || !banner.isConnected) return;
+    var cta = document.querySelector('.mobile-cta-bar');
+    var ctaH = 0;
+    if (cta && window.getComputedStyle(cta).display !== 'none') {
+      ctaH = Math.ceil(cta.getBoundingClientRect().height);
+    }
+    banner.style.bottom = ctaH + 'px';
+    var bannerH = Math.ceil(banner.getBoundingClientRect().height);
+    document.documentElement.style.setProperty('--hcos-cookie-stack', (ctaH + bannerH) + 'px');
+    document.body.classList.add('hcos-cookie-open');
+  }
+
+  function clearCookieStack() {
+    stackBanner = null;
+    document.body.classList.remove('hcos-cookie-open');
+    document.documentElement.style.removeProperty('--hcos-cookie-stack');
+  }
+
   function hideBanner(banner) {
     banner.classList.remove('show');
+    clearCookieStack();
     setTimeout(function () {
       if (banner && banner.parentNode) banner.parentNode.removeChild(banner);
     }, 400);
@@ -153,9 +176,14 @@
     document.body.appendChild(banner);
 
     // Trigger slide-in animation on next frame
+    stackBanner = banner;
     requestAnimationFrame(function () {
-      requestAnimationFrame(function () { banner.classList.add('show'); });
+      requestAnimationFrame(function () {
+        banner.classList.add('show');
+        syncCookieStack();
+      });
     });
+    window.addEventListener('resize', syncCookieStack);
 
     banner.querySelector('[data-hcos-accept]').addEventListener('click', function () {
       saveDecision(CONSENT_GRANTED);
@@ -181,7 +209,17 @@
     });
   }
 
+  function loadSiteEvents() {
+    if (document.querySelector('script[data-hcos-events]')) return;
+    var script = document.createElement('script');
+    script.src = '/js/site-events.js?v=20261212';
+    script.defer = true;
+    script.setAttribute('data-hcos-events', 'true');
+    document.head.appendChild(script);
+  }
+
   function init() {
+    loadSiteEvents();
     wireManageLinks();
 
     var existingDecision = readDecision();

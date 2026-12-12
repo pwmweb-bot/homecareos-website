@@ -2620,3 +2620,9 @@ body.look-heroes .trustpilot-card-author {
     max-height: 590px;
   }
 }
+
+@media (min-width: 1241px) and (max-width: 1500px) {
+  body.look-heroes .nav-links > a,
+  body.look-heroes .nav-dropdown-toggle { padding-left: 8px; padding-right: 8px; }
+  body.look-heroes .nav-cta.btn { margin-left: 6px; padding: 8px 10px; min-height: 40px; }
+}
