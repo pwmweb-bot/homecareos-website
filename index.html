@@ -12,14 +12,14 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#16323D">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home care software with added services | HomecareOS</title>
-  <meta name="description" content="Home care software with added services. Hours back in the office: rotas covered, carers paid on time, and inspection-ready for CQC, CIW, the Care Inspectorate and RQIA. Website, phone line, IT support and council tenders included.">
+  <title>Home care software for UK agencies | HomecareOS</title>
+  <meta name="description" content="UK home care software: rota, care plans, eMAR, carer app and invoicing. From £49 a month, including 5 carers, then £10 a month for each additional carer.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.homecareos.co.uk/">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Home care software with added services | HomecareOS">
-  <meta property="og:description" content="Home care software with added services. Hours back in the office: rotas covered, carers paid on time, and inspection-ready for CQC, CIW, the Care Inspectorate and RQIA. Website, phone line, IT support and council tenders included.">
+  <meta property="og:title" content="Home care software for UK agencies | HomecareOS">
+  <meta property="og:description" content="UK home care software: rota, care plans, eMAR, carer app and invoicing. From £49 a month, including 5 carers, then £10 a month for each additional carer.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.homecareos.co.uk/">
   <meta property="og:image" content="https://www.homecareos.co.uk/images/photos/og-rota-cover.jpg">
@@ -31,8 +31,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Home care software with added services | HomecareOS">
-  <meta name="twitter:description" content="Home care software with added services. Hours back in the office: rotas covered, carers paid on time, and inspection-ready for CQC, CIW, the Care Inspectorate and RQIA. Website, phone line, IT support and council tenders included.">
+  <meta name="twitter:title" content="Home care software for UK agencies | HomecareOS">
+  <meta name="twitter:description" content="UK home care software: rota, care plans, eMAR, carer app and invoicing. From £49 a month, including 5 carers, then £10 a month for each additional carer.">
   <meta name="twitter:image" content="https://www.homecareos.co.uk/images/photos/og-rota-cover.jpg">
   <meta name="twitter:image:alt" content="The HomecareOS rota on a tablet with the cover finder open, ranking carers who can take an unallocated visit">
 
@@ -157,7 +157,7 @@
        blocking and score CLS 0. -->
   <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="styles-heroes.css?v=20261207a">
+  <link rel="stylesheet" href="styles-heroes.css?v=20261121p3">
   <link rel="stylesheet" href="/styles-film.css?v=20261203c">
   <link rel="stylesheet" href="/styles-hero-film.css?v=20261208">
   <noscript><link rel="stylesheet" href="styles-day.css?v=20261121p3"></noscript>
@@ -467,6 +467,39 @@
     .feature-hero.rota-cover-hero{grid-template-columns:5fr 7fr;padding:0}
     @media (max-width:1024px){.feature-hero.rota-cover-hero{grid-template-columns:1fr;gap:32px}}
   </style>
+<style>
+    /* Homepage v3 additions: existing look-heroes tokens only. */
+    .hv3-features{font-size:.95rem;color:var(--ink-3);margin:-4px 0 18px;max-width:36rem}
+    .hv3-price{margin:14px 0 4px;color:var(--ink);font-weight:600;font-size:1rem;max-width:36rem}
+    .hv3-film-title{font-size:.9rem;color:var(--ink-2);margin-right:auto}
+    .hv3-facts{padding:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
+    .hv3-facts-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+    .hv3-facts b{display:block;color:var(--ink);font-size:1.02rem;margin-bottom:4px}.hv3-facts span{font-size:.9rem;color:var(--ink-2);line-height:1.45}
+    .hv3-who{padding:88px 0}.hv3-split{display:grid;grid-template-columns:1fr 1.2fr;gap:64px;align-items:start}
+    .hv3-small{font-size:.95rem;color:var(--ink-3);margin-top:14px}
+    .hv3-pillar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+    .hv3-pillar{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-xl);overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .4s var(--motion-ease),box-shadow .4s var(--motion-ease)}
+    .hv3-pillar:hover{transform:translateY(-4px);box-shadow:var(--shadow-xl)}
+    .hv3-pillar img{width:100%;height:190px;object-fit:cover;display:block;background:var(--bg-deep)}.hv3-pillar img.is-screen{object-position:left top}
+    .hv3-pillar>div{padding:20px 22px 24px}.hv3-pillar h3{font-size:1.25rem;line-height:1.25;color:var(--ink);margin:10px 0 8px}.hv3-pillar p{font-size:.92rem;color:var(--ink-2);line-height:1.5}
+    .hv3-pill{display:inline-block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 10px;border-radius:999px}
+    .hv3-where-grid{display:grid;grid-template-columns:1.4fr .8fr 1.1fr 1.1fr;gap:24px;align-items:end}
+    .hv3-where-grid figure{margin:0;display:flex;flex-direction:column;gap:14px}.hv3-where-grid img{width:100%;display:block}
+    .hv3-shot{border-radius:var(--radius-lg);border:1px solid var(--line);box-shadow:var(--shadow-xl);background:var(--surface)}
+    .hv3-phone{width:70%!important;margin:0 auto;border-radius:28px;border:6px solid var(--ink);box-shadow:var(--shadow-xl)}
+    .hv3-where-grid figcaption{font-size:.95rem;color:var(--ink-2);line-height:1.5;min-height:6.5em}.hv3-where-grid figcaption b{display:block;color:var(--ink);font-size:1.08rem;margin-bottom:4px}
+    .hv3-rowhead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+    .hv3-arrows{display:flex;gap:8px}.hv3-arrow{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--accent);font-size:22px;line-height:1;cursor:pointer}
+    .hv3-film-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 80px - 100px)/6);gap:20px;padding:0 40px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+    .hv3-film-card{scroll-snap-align:start}.hv3-film-card .film-stage{border-radius:var(--radius-lg);overflow:hidden}
+    .hv3-film-card .film-poster{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+    .hv3-film-card .hv3-pill{margin-top:10px}.hv3-film-card h3{font-size:1rem;color:var(--ink);margin-top:6px}
+    .hv3-tp-read{font-weight:600;color:var(--accent);margin-left:14px}
+    @media (max-width:1100px){.hv3-film-track{grid-auto-columns:calc((100% - 40px - 40px)/3)}}
+    @media (max-width:900px){.hv3-facts-grid,.hv3-pillar-grid,.hv3-where-grid{grid-template-columns:1fr 1fr;gap:16px}.hv3-split{grid-template-columns:1fr;gap:12px}.hv3-who{padding:56px 0}
+      .hv3-pillar img{height:120px}.hv3-pillar>div{padding:14px}.hv3-pillar h3{font-size:1rem}.hv3-pillar p{font-size:.85rem}
+      .hv3-where-grid figcaption{min-height:0;font-size:.88rem}.hv3-film-track{grid-auto-columns:78%;padding:0 20px}.hv3-arrows{display:none}}
+  </style>
 </head>
 <body class="look-heroes">
 
@@ -624,8 +657,9 @@
         <div class="hero-grid">
           <div class="hero-content">
             <span class="hero-eyebrow">For UK home care agencies &middot; CQC &middot; CIW &middot; Care Inspectorate &middot; RQIA</span>
-            <h1 class="hero-title">Home care software<br><span class="accent-text">with added services</span></h1>
-            <p class="hero-subtitle">Hours back in the office: rotas covered without ringing round, carers paid on time, and inspection-ready for CQC, CIW, the Care Inspectorate and RQIA. The platform also comes with your website, phone line, IT support and help with council tenders.</p>
+            <h1 class="hero-title">Home care software<br><span class="accent-text">that gives you hours back</span></h1>
+            <p class="hero-subtitle">Rotas covered without ringing round, carers paid on time, and records ready for CQC, CIW, the Care Inspectorate and RQIA. HomecareOS runs the office, the carer app and the family portal from one place, so nobody types the same thing in three times.</p>
+            <p class="hv3-features">Rota and cover finder &middot; Care plans and eMAR &middot; Carer app for iPhone and Android &middot; Family portal &middot; Recruitment &middot; Invoicing and payroll</p>
             <div class="hero-actions">
               <a href="/booking.html" class="btn btn-primary btn-lg">Book a 15-minute demo</a>
               <a href="tel:01905674704" class="hero-call">
@@ -633,92 +667,70 @@
                 <span>01905 674704</span>
               </a>
             </div>
-            <p class="hero-note"><strong style="color:var(--ink)">Switching from another system?</strong> <a href="/migration.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px">We migrate your data for you, and most agencies are up and running within seven days of sending it.</a></p>
+            <p class="hv3-price">From &pound;49 a month, including 5 carers, then &pound;10 a month for each additional carer.</p>
+            <p class="hero-note"><strong style="color:var(--ink)">Switching from another system?</strong> <a href="/migration.html" style="color:var(--accent);text-decoration:underline;text-underline-offset:3px">We move your current carers, service users, care plans and rota for you, ready within 7 days of receiving your exports.</a></p>
           </div>
           <div class="hero-visual">
             <figure class="hero-film" id="heroFilm">
               <div class="hero-film-stage">
                 <picture class="hero-film-still">
-                  <source type="image/webp" srcset="/video/homecareos-difference-poster-960.webp 960w, /video/homecareos-difference-poster.webp 1920w" sizes="(max-width: 800px) 92vw, 58vw">
-                  <img src="/video/homecareos-difference-poster.jpg" alt="A frame from the HomecareOS film, showing council tenders and a response template filled from the agency's own reports." width="1920" height="1080" fetchpriority="high" decoding="async">
+                  <img src="/images/video/four-battles-100s.webp" alt="A frame from the HomecareOS film A Monday that does not start in a scramble: an agency manager at her kitchen table early on a Monday." width="960" height="540" fetchpriority="high" decoding="async">
                 </picture>
-                <video class="hero-film-video" width="1920" height="1080" preload="none" playsinline disablepictureinpicture data-webm="/video/homecareos-difference.webm" data-mp4="/assets/video/social/homecareos-difference-16x9.mp4" aria-label="The HomecareOS difference, 1 minute 24 seconds, with a voiceover and captions in the picture."></video>
+                <video class="hero-film-video" width="1280" height="720" preload="none" playsinline disablepictureinpicture data-mp4="/video/films/four-battles-100s.mp4" aria-label="HomecareOS film: A Monday that does not start in a scramble"></video>
               </div>
               <div class="hero-film-controls">
-                <button type="button" class="hero-film-play" id="heroFilmPlay" aria-pressed="false" aria-label="Play the film with sound, 1 minute 24 seconds">
+                <button type="button" class="hero-film-play" id="heroFilmPlay" aria-pressed="false" aria-label="Play the film with sound, 1 minute 40 seconds">
                   <svg class="hero-film-icon hero-film-icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg>
                   <svg class="hero-film-icon hero-film-icon-pause" viewBox="0 0 24 24" hidden aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
                   <span class="hero-film-play-label">Play</span>
-                  <span class="hero-film-play-len">1:24</span>
+                  <span class="hero-film-play-len">1:40</span>
                 </button>
+                <span class="hv3-film-title">A Monday that doesn't start in a scramble</span>
                 <details class="hero-film-transcript">
                   <summary>Transcript</summary>
                   <div class="hero-film-transcript-body">
-                    <p>Captions are already in the picture. The words from the voiceover are below.</p>
-                    <p>Care plans, rotas, eMAR, the carer app, invoicing and payroll. HomecareOS has every core feature you'd expect from care software.</p>
-                    <p>But here's the difference. We look after the things around your software too.</p>
-                    <p>Your phone line. A UK number answered in the browser, with call routing, out-of-hours divert and transcribed voicemail. Every call is logged beside the rota.</p>
-                    <p>Your website. We build it, host it and look after it, with pages for the towns you cover, so families and commissioners can find you. Enquiries land straight in HomecareOS.</p>
-                    <p>Your recruitment. Carer adverts go live on your jobs board and in Google job search, and approved applicants move straight into your records.</p>
-                    <p>Council tenders. Home care contracts published on Find a Tender, brought to you, with a response template filled from your own reports.</p>
-                    <p>And your IT. Office and carer devices, secure email and backups, all looked after by the team behind HomecareOS.</p>
-                    <p>Switching? Your live data moves within 7 days.</p>
-                    <p>Website, SEO and IT support, joined up with your software. One partner, not a pile of suppliers.</p>
-                    <p>Book a 15-minute demo at homecareos.co.uk, or call 01905 674704.</p>
+                    <p>Captions are in the picture. The words from the voiceover are below.</p>
+                    <p>6:58. Monday morning. A carer's off sick. Three visits. No cover. The clock is ticking. Every agency fights the same four battles. Every single day. One. Recruitment. Almost one in ten home care jobs is vacant. Nearly three in ten care workers leave every year.</p><p>HomecareOS fights back. Online applications. Right to work, references and documents, all tracked. Approved? Straight onto your team. Two. Care planning. Paper plans go out of date. And then, the inspector calls. Record the assessment.</p><p>HomecareOS drafts the plan. You check it. You sign it off. Every change, timestamped. Don't wait for inspection week. See HomecareOS in action. Book your demo. Three. Scheduling. A sick call at seven. A missed visit by eight.</p><p>And a phone that never stops ringing. The cover finder ranks who can step in. Who knows them. Who has the hours. Who's close. Travel time, built in. And the phone system is live. Answer from any laptop. Divert to on-call out of hours.</p><p>Four. Finance. Council rates sit around a quarter below the cost of care. Every lost minute hits your cash flow. Invoices from the visits that actually happened. Pay from actual times, minimum wage checked. The margin on every client.</p><p>Four battles, one application. Most agencies are up and running within seven days of sending their data. Don't wait for the next 6:58. Book a demo today, at homecareos.co.uk.</p>
                   </div>
                 </details>
               </div>
-              <noscript><p class="hero-film-fallback"><a href="/assets/video/social/homecareos-difference-16x9.mp4">Play the film (MP4, 1 minute 24 seconds)</a></p></noscript>
+              <noscript><p class="hero-film-fallback"><a href="/video/films/four-battles-100s.mp4">Play the film (MP4, 1 minute 40 seconds)</a></p></noscript>
             </figure>
           </div>
         </div>
       </div>
     </header>
     <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "VideoObject",
-      "@id": "https://www.homecareos.co.uk/#hero-film",
-      "name": "The HomecareOS difference",
-      "description": "Care plans, rotas, the carer app, invoicing and payroll, plus the website, phone line, IT support and help with council tenders that come with HomecareOS.",
-      "thumbnailUrl": "https://www.homecareos.co.uk/video/homecareos-difference-poster.webp",
-      "uploadDate": "2026-12-08T00:00:00+00:00",
-      "duration": "PT1M24S",
-      "contentUrl": "https://www.homecareos.co.uk/assets/video/social/homecareos-difference-16x9.mp4",
-      "transcript": "Care plans, rotas, eMAR, the carer app, invoicing and payroll. HomecareOS has every core feature you'd expect from care software. But here's the difference. We look after the things around your software too. Your phone line. A UK number answered in the browser, with call routing, out-of-hours divert and transcribed voicemail. Every call is logged beside the rota. Your website. We build it, host it and look after it, with pages for the towns you cover, so families and commissioners can find you. Enquiries land straight in HomecareOS. Your recruitment. Carer adverts go live on your jobs board and in Google job search, and approved applicants move straight into your records. Council tenders. Home care contracts published on Find a Tender, brought to you, with a response template filled from your own reports. And your IT. Office and carer devices, secure email and backups, all looked after by the team behind HomecareOS. Switching? Your live data moves within 7 days. Website, SEO and IT support, joined up with your software. One partner, not a pile of suppliers. Book a 15-minute demo at homecareos.co.uk, or call 01905 674704.",
-      "inLanguage": "en-GB",
-      "isFamilyFriendly": true,
-      "publisher": {
-        "@type": "Organization",
-        "name": "HomecareOS",
-        "url": "https://www.homecareos.co.uk"
-      }
-    }
-    </script>
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/index.html#video-1yDxnCRYy_M",
+  "name": "Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS",
+  "description": "Recruitment, care planning, scheduling and finance: the four battles a home care agency fights every day. This 100-second film follows one Monday morning and shows how HomecareOS brings them into one place, from online applications with right to work and references tracked, to care plans you review and sign off, a cover finder and built-in phone system for the rota, and invoices and pay from the visits that happened.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/four-battles-100s.webp",
+  "uploadDate": "2026-12-03T07:52:26+00:00",
+  "duration": "PT1M40S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/1yDxnCRYy_M",
+  "transcript": "6:58. Monday morning. A carer's off sick. Three visits. No cover. The clock is ticking. Every agency fights the same four battles. Every single day. One. Recruitment. Almost one in ten home care jobs is vacant. Nearly three in ten care workers leave every year. HomecareOS fights back. Online applications. Right to work, references and documents, all tracked. Approved? Straight onto your team. Two. Care planning. Paper plans go out of date. And then, the inspector calls. Record the assessment. HomecareOS drafts the plan. You check it. You sign it off. Every change, timestamped. Don't wait for inspection week. See HomecareOS in action. Book your demo. Three. Scheduling. A sick call at seven. A missed visit by eight. And a phone that never stops ringing. The cover finder ranks who can step in. Who knows them. Who has the hours. Who's close. Travel time, built in. And the phone system is live. Answer from any laptop. Divert to on-call out of hours. Four. Finance. Council rates sit around a quarter below the cost of care. Every lost minute hits your cash flow. Invoices from the visits that actually happened. Pay from actual times, minimum wage checked. The margin on every client. Four battles, one application. Most agencies are up and running within seven days of sending their data. Don't wait for the next 6:58. Book a demo today, at homecareos.co.uk.",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HomecareOS",
+    "url": "https://www.homecareos.co.uk"
+  }
+}
+</script>
 
     <!-- ============================================
          2. STATS BAR
          ============================================ -->
-    <section class="stats-bar" aria-label="Key statistics">
-      <div class="container">
-        <div class="stats-grid">
-          <div class="stat-item" data-reveal>
-            <strong class="stat-number" data-count-to="4">4</strong>
-            <span class="stat-label">UK nations covered</span>
-          </div>
-          <div class="stat-item" data-reveal data-reveal-delay="100">
-            <strong class="stat-number" data-count-to="99.9" data-count-decimals="1" data-count-suffix="%">99.9%</strong>
-            <span class="stat-label">Platform uptime</span>
-          </div>
-          <div class="stat-item" data-reveal data-reveal-delay="200">
-            <strong class="stat-number" data-count-to="15">15</strong>
-            <span class="stat-label">Reports built in</span>
-          </div>
-          <div class="stat-item" data-reveal data-reveal-delay="300">
-            <strong class="stat-number" data-count-to="7">7</strong>
-            <span class="stat-label">Days to migrate</span>
-          </div>
-        </div>
+    <section class="hv3-facts" aria-label="About HomecareOS">
+      <div class="container hv3-facts-grid">
+        <div><b>Built around all four UK regulators</b><span>Care plans and records for CQC, CIW, the Care Inspectorate and RQIA</span></div>
+        <div><b>Carer app on iPhone and Android</b><span>On the App Store and Google Play, and it works without signal</span></div>
+        <div><b>NHS ODS code M8X9T</b><span>Issued to PsycheMeta Ltd, the company behind HomecareOS</span></div>
+        <div><b>Made in Worcester</b><span>Built and supported by a UK team you can ring on 01905 674704</span></div>
       </div>
     </section>
 
@@ -736,12 +748,11 @@
           <a tabindex="-1" href="features-staff-management.html" class="feature-pill" data-tooltip="Automatic absence scoring using the Bradford Factor formula, spot patterns early.">Bradford Factor</a>
           <a tabindex="-1" href="features-mobile-app.html" class="feature-pill" data-tooltip="Purpose-built mobile app for field carers, visit info, notes, tasks and navigation.">Carer App</a>
           <a tabindex="-1" href="features-finance.html" class="feature-pill" data-tooltip="Get invoices paid faster with built-in invoice financing, improve cash flow instantly.">Invoice Financing</a>
-          <a tabindex="-1" href="features-finance.html" class="feature-pill" data-tooltip="Coming soon: earned wage access so carers can draw pay early, boosting retention and morale.">Earned Wage Access</a>
           <a tabindex="-1" href="features-staff-management.html" class="feature-pill" data-tooltip="Track mandatory training, DBS checks and certifications with automatic expiry alerts.">Training Records</a>
           <a tabindex="-1" href="features-compliance.html" class="feature-pill" data-tooltip="Track DBS status, renewal dates and disclosure levels for every carer automatically.">DBS Tracking</a>
           <a tabindex="-1" href="features-care-records.html" class="feature-pill" data-tooltip="Structured risk assessments with scoring, review dates and linked care plan actions.">Risk Assessments</a>
           <a tabindex="-1" href="features-policies.html" class="feature-pill" data-tooltip="40 UK care policy &amp; procedure templates mapped to CQC, CIW, Care Inspectorate and RQIA. One-click adopt, version control and inspector PDF exports.">UK Policy Library</a>
-          <a tabindex="-1" href="features-communications.html" class="feature-pill" data-tooltip="UK number in your browser, IVR, voicemail transcription and on-call diversion. Included in Pro; call minute and SMS bundles extra.">VoIP Phone System</a>
+          <a tabindex="-1" href="features-communications.html" class="feature-pill" data-tooltip="UK number in your browser, IVR, voicemail transcription and on-call diversion. Call minutes and texts are charged separately.">VoIP Phone System</a>
           <a tabindex="-1" href="features-stock-vehicles.html" class="feature-pill" data-tooltip="PPE inventory with reorder alerts, carer kit issue/return and vehicle MOT/service tracking.">PPE &amp; Vehicle Tracking</a>
           <a tabindex="-1" href="features-visa-sponsorship.html" class="feature-pill" data-tooltip="Sponsor-licence compliance for UK home care: CoS allocation, RTW workflow, visa expiry alerts, 10-day UKVI reporting.">Visa Sponsorship</a>
           <a tabindex="-1" href="features-recruitment.html" class="feature-pill" data-tooltip="Applications, references, background checks and employment gaps on one staff file, printed as a single document when an inspector asks.">Recruitment &amp; Staff Files</a>
@@ -757,12 +768,11 @@
           <a tabindex="-1" href="features-staff-management.html" class="feature-pill" data-tooltip="Automatic absence scoring using the Bradford Factor formula, spot patterns early.">Bradford Factor</a>
           <a tabindex="-1" href="features-mobile-app.html" class="feature-pill" data-tooltip="Purpose-built mobile app for field carers, visit info, notes, tasks and navigation.">Carer App</a>
           <a tabindex="-1" href="features-finance.html" class="feature-pill" data-tooltip="Get invoices paid faster with built-in invoice financing, improve cash flow instantly.">Invoice Financing</a>
-          <a tabindex="-1" href="features-finance.html" class="feature-pill" data-tooltip="Coming soon: earned wage access so carers can draw pay early, boosting retention and morale.">Earned Wage Access</a>
           <a tabindex="-1" href="features-staff-management.html" class="feature-pill" data-tooltip="Track mandatory training, DBS checks and certifications with automatic expiry alerts.">Training Records</a>
           <a tabindex="-1" href="features-compliance.html" class="feature-pill" data-tooltip="Track DBS status, renewal dates and disclosure levels for every carer automatically.">DBS Tracking</a>
           <a tabindex="-1" href="features-care-records.html" class="feature-pill" data-tooltip="Structured risk assessments with scoring, review dates and linked care plan actions.">Risk Assessments</a>
           <a tabindex="-1" href="features-policies.html" class="feature-pill" data-tooltip="40 UK care policy &amp; procedure templates mapped to CQC, CIW, Care Inspectorate and RQIA. One-click adopt, version control and inspector PDF exports.">UK Policy Library</a>
-          <a tabindex="-1" href="features-communications.html" class="feature-pill" data-tooltip="UK number in your browser, IVR, voicemail transcription and on-call diversion. Included in Pro; call minute and SMS bundles extra.">VoIP Phone System</a>
+          <a tabindex="-1" href="features-communications.html" class="feature-pill" data-tooltip="UK number in your browser, IVR, voicemail transcription and on-call diversion. Call minutes and texts are charged separately.">VoIP Phone System</a>
           <a tabindex="-1" href="features-stock-vehicles.html" class="feature-pill" data-tooltip="PPE inventory with reorder alerts, carer kit issue/return and vehicle MOT/service tracking.">PPE &amp; Vehicle Tracking</a>
           <a tabindex="-1" href="features-visa-sponsorship.html" class="feature-pill" data-tooltip="Sponsor-licence compliance for UK home care: CoS allocation, RTW workflow, visa expiry alerts, 10-day UKVI reporting.">Visa Sponsorship</a>
           <a tabindex="-1" href="features-recruitment.html" class="feature-pill" data-tooltip="Applications, references, background checks and employment gaps on one staff file, printed as a single document when an inspector asks.">Recruitment &amp; Staff Files</a>
@@ -779,35 +789,18 @@
     <!-- ============================================
          PARTNERS / TRUSTED BY
          ============================================ -->
-    <section class="partners-bar" aria-label="Industry partners and regulatory bodies">
-      <div class="container">
-        <span class="label">Aligned with UK Care Industry Standards</span>
-        <div class="partners-logos">
-          <a href="https://www.homecareassociation.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Homecare Association">
-            <img src="images/partners/homecare-association-144.webp" srcset="images/partners/homecare-association-144.webp 144w, images/partners/homecare-association-288.webp 288w" sizes="144px" alt="Homecare Association logo" height="48" width="144" loading="lazy" decoding="async">
-          </a>
-          <a href="https://www.cqc.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Care Quality Commission">
-            <img src="images/partners/cqc-144.webp" srcset="images/partners/cqc-144.webp 144w, images/partners/cqc-288.webp 288w" sizes="144px" alt="Care Quality Commission (CQC) logo" height="48" width="144" loading="lazy" decoding="async">
-          </a>
-          <a href="https://www.rqia.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Regulation and Quality Improvement Authority">
-            <img src="images/partners/rqia-144.webp" srcset="images/partners/rqia-144.webp 144w, images/partners/rqia-288.webp 288w" sizes="144px" alt="RQIA, Regulation and Quality Improvement Authority logo" height="48" width="144" loading="lazy" decoding="async">
-          </a>
-          <a href="https://www.careinspectorate.com/" target="_blank" rel="noopener noreferrer" aria-label="Care Inspectorate Scotland">
-            <img src="images/partners/care-inspectorate-144.webp" srcset="images/partners/care-inspectorate-144.webp 144w, images/partners/care-inspectorate-288.webp 288w" sizes="144px" alt="Care Inspectorate Scotland logo" height="48" width="144" loading="lazy" decoding="async">
-          </a>
-          <a href="https://www.careinspectorate.wales/" target="_blank" rel="noopener noreferrer" aria-label="Care Inspectorate Wales">
-            <img src="images/partners/care-inspectorate-wales-144.webp" srcset="images/partners/care-inspectorate-wales-144.webp 144w, images/partners/care-inspectorate-wales-288.webp 288w" sizes="144px" alt="Care Inspectorate Wales logo" height="48" width="144" loading="lazy" decoding="async">
-          </a>
-          <a href="https://www.hiqa.ie/" target="_blank" rel="noopener noreferrer" aria-label="Health Information and Quality Authority">
-            <img src="images/partners/hiqa-144.webp" srcset="images/partners/hiqa-144.webp 144w, images/partners/hiqa-288.webp 288w" sizes="144px" alt="HIQA, Health Information and Quality Authority logo" height="48" width="144" loading="lazy" decoding="async">
-          </a>
-        </div>
-      </div>
-    </section>
 
     <!-- ============================================
          3. PROBLEM / PAIN
          ============================================ -->
+    <section class="hv3-who" id="who" aria-labelledby="who-heading">
+      <div class="container hv3-split">
+        <div data-reveal><span class="section-label">Who it's for</span><h2 id="who-heading">Built for domiciliary care agencies across the UK</h2></div>
+        <div data-reveal><p class="lead">If you send carers into people's homes, HomecareOS is for you. That covers a new agency waiting on its CQC registration, an established team of forty carers, and a group running several branches. It works for England, Wales, Scotland and Northern Ireland, so your care plans and records line up with CQC, CIW, the Care Inspectorate or RQIA.</p>
+        <p class="hv3-small">Owners, registered managers, coordinators and carers each get their own view. Families and commissioners only see what you choose to share.</p></div>
+      </div>
+    </section>
+
     <section class="section" id="problem" aria-labelledby="problem-heading">
       <div class="container">
         <div class="section-header" data-reveal>
@@ -916,42 +909,31 @@
         </div>
       </div>
     </section>
-    <!-- Film: Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS -->
-    <section class="section film-section" id="four-battles" aria-labelledby="film-1yDxnCRYy_M-heading">
-      <div class="container">
-        <div class="film-card">
-          <div class="film-copy">
-            <span class="label">WATCH THE FILM</span>
-            <h2 id="film-1yDxnCRYy_M-heading">A Monday that does not start in a scramble</h2>
-            <p class="film-summary">Hiring, the care plan, a sick call and the invoices usually take the morning. This 100-second film follows one Monday and shows them in one place: applications with right to work and references tracked, care plans you review and sign off, cover for the rota, and invoices and pay from the visits that happened.</p>
 
-            <p class="film-links"><a class="btn btn-primary" href="/booking.html">Book a 15-minute demo</a> <a href="https://www.youtube.com/watch?v=1yDxnCRYy_M" target="_blank" rel="noopener">Watch on YouTube</a></p>
-          </div>
-          <div class="film-frame" data-film="1yDxnCRYy_M" data-film-src="/video/films/four-battles-100s.mp4" data-film-title="Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS"><div class="film-stage"><img class="film-poster" src="/images/video/four-battles-100s.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS (1:40)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">1:40</span></button></div>
+    <section class="section hv3-pillars" id="pillars" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-header" data-reveal><span class="section-label">Why you'll get value from it</span><h2 id="pillars-heading">Four things every agency has to get right</h2><p>People, scheduling, compliance and profit. Get those right and most of the stress goes out of running an agency. Here's what changes in each one.</p></div>
+        <div class="hv3-pillar-grid">
+          <a class="hv3-pillar" href="/features-recruitment.html" data-reveal><img src="/images/photos/carer-holding-hands-elderly.webp" alt="" loading="lazy" width="800" height="600"><div><span class="hv3-pill">People</span><h3>Carers stay longer when the job's easier</h3><p>Applications, right to work, references and DBS are tracked in one pipeline, and when you hire someone that work becomes their staff file. Families can check a visit happened without ringing you.</p></div></a>
+          <a class="hv3-pillar" href="/features-scheduling.html" data-reveal><img src="/images/photos/app-rota-week-grid.webp" alt="" loading="lazy" class="is-screen"><div><span class="hv3-pill">Scheduling</span><h3>A sick call at seven doesn't wreck the day</h3><p>Every carer and every visit sits on one grid. When someone's off, the cover finder ranks who can step in by who knows the client, who has hours left and who's nearby.</p></div></a>
+          <a class="hv3-pillar" href="/features-compliance.html" data-reveal><img src="/images/photos/app-compliance-hub.webp" alt="" loading="lazy" class="is-screen"><div><span class="hv3-pill">Compliance</span><h3>If the inspector rang today, you'd be ready</h3><p>Medicines, care notes, incidents, audits, training and DBS expiry dates live in one place. You won't be up the night before an inspection building a file.</p></div></a>
+          <a class="hv3-pillar" href="/features-finance.html" data-reveal><img src="/images/photos/app-finance-overview-800.webp" alt="" loading="lazy" class="is-screen"><div><span class="hv3-pill">Profit</span><h3>You'll know whether the week made money</h3><p>Invoices and pay come from the visits that actually happened, with care cost and margin for each client. Nobody's re-keying timesheets on a Friday afternoon.</p></div></a>
         </div>
       </div>
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  "@id": "https://www.homecareos.co.uk/index.html#video-1yDxnCRYy_M",
-  "name": "Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS",
-  "description": "Recruitment, care planning, scheduling and finance: the four battles a home care agency fights every day. This 100-second film follows one Monday morning and shows how HomecareOS brings them into one place, from online applications with right to work and references tracked, to care plans you review and sign off, a cover finder and built-in phone system for the rota, and invoices and pay from the visits that happened.",
-  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/four-battles-100s.webp",
-  "uploadDate": "2026-12-03T07:52:26+00:00",
-  "duration": "PT1M40S",
-  "embedUrl": "https://www.youtube-nocookie.com/embed/1yDxnCRYy_M",
-  "transcript": "6:58. Monday morning. A carer's off sick. Three visits. No cover. The clock is ticking. Every agency fights the same four battles. Every single day. One. Recruitment. Almost one in ten home care jobs is vacant. Nearly three in ten care workers leave every year. HomecareOS fights back. Online applications. Right to work, references and documents, all tracked. Approved? Straight onto your team. Two. Care planning. Paper plans go out of date. And then, the inspector calls. Record the assessment. HomecareOS drafts the plan. You check it. You sign it off. Every change, timestamped. Don't wait for inspection week. See HomecareOS in action. Book your demo. Three. Scheduling. A sick call at seven. A missed visit by eight. And a phone that never stops ringing. The cover finder ranks who can step in. Who knows them. Who has the hours. Who's close. Travel time, built in. And the phone system is live. Answer from any laptop. Divert to on-call out of hours. Four. Finance. Council rates sit around a quarter below the cost of care. Every lost minute hits your cash flow. Invoices from the visits that actually happened. Pay from actual times, minimum wage checked. The margin on every client. Four battles, one application. Most agencies are up and running within seven days of sending their data. Don't wait for the next 6:58. Book a demo today, at homecareos.co.uk.",
-  "isFamilyFriendly": true,
-  "inLanguage": "en-GB",
-  "publisher": {
-    "@type": "Organization",
-    "name": "HomecareOS",
-    "url": "https://www.homecareos.co.uk"
-  }
-}
-</script>
     </section>
+
+    <section class="section section-gray hv3-where" id="where" aria-labelledby="where-heading">
+      <div class="container">
+        <div class="section-header" data-reveal><span class="section-label">Where you use it</span><h2 id="where-heading">It goes wherever your agency goes</h2><p>There's nothing to install in the office. HomecareOS runs in a browser, so you can open the rota on the office PC, a laptop at home or a tablet in the car.</p></div>
+        <div class="hv3-where-grid">
+          <figure data-reveal><img class="hv3-shot" src="/images/photos/app-visits-dashboard.webp" alt="" loading="lazy"><figcaption><b>In the office</b>The rota, care plans, compliance and invoicing, in any browser on a desktop, laptop or tablet.</figcaption></figure>
+          <figure data-reveal><img class="hv3-phone" src="/images/photos/emar-phone-390.webp" alt="" loading="lazy"><figcaption><b>On the carer's phone</b>The HomecareOS app for iPhone and Android. Carers check in, read the plan and record medicines, and it keeps working when there's no signal.</figcaption></figure>
+          <figure data-reveal><img class="hv3-shot" src="/images/photos/family-portal-access.webp" alt="" loading="lazy"><figcaption><b>At home with the family</b>A family portal where relatives see who visited and the notes you've chosen to share.</figcaption></figure>
+          <figure data-reveal><img class="hv3-shot" src="/images/photos/analytics-charts-laptop.webp" alt="" loading="lazy"><figcaption><b>For your commissioners</b>A portal showing the visits and outcomes you've agreed to share with the local authority.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <!-- Film: Home Care Software UK: 4 Daily Battles, 1 App | HomecareOS -->
 
 
     <!-- ============================================
@@ -1089,6 +1071,19 @@
       </div>
     </section>
 
+    <section class="section hv3-films" id="films" aria-labelledby="films-heading">
+      <div class="container hv3-rowhead"><div><span class="section-label">Homecare Heroes</span><h2 id="films-heading">Short films about the people who keep home care going</h2><p class="hv3-small">Each one is under 20 seconds, with captions in the picture. Nothing loads until you press Play.</p></div>
+        <div class="hv3-arrows"><button type="button" class="hv3-arrow" data-dir="-1" aria-label="Previous films" title="Previous">&#8249;</button><button type="button" class="hv3-arrow" data-dir="1" aria-label="Next films" title="Next">&#8250;</button></div></div>
+      <div class="hv3-film-track" id="hv3FilmTrack">
+<article class="hv3-film-card" data-reveal><div class="film-frame" data-film="xdzoscQ_8Fw" data-film-src="/video/films/heroes-cover.mp4" data-film-title="Finding Cover for a Home Care Visit | Kemi, Homecare Heroes"><div class="film-stage"><img class="film-poster" src="/images/video/heroes-cover.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: Finding Cover for a Home Care Visit | Kemi, Homecare Heroes (0:11)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">0:11</span></button></div><span class="hv3-pill">Scheduling</span><h3>Kemi finds cover before the first visit</h3></article>
+<article class="hv3-film-card" data-reveal><div class="film-frame" data-film="HXkh5YEhxYo" data-film-src="/video/films/heroes-carer-app.mp4" data-film-title="Carer App for Home Care: NFC, QR and GPS Check-In | HomecareOS"><div class="film-stage"><img class="film-poster" src="/images/video/heroes-carer-app.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: Carer App for Home Care: NFC, QR and GPS Check-In | HomecareOS (0:12)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">0:12</span></button></div><span class="hv3-pill">People</span><h3>The carer arrives knowing the person</h3></article>
+<article class="hv3-film-card" data-reveal><div class="film-frame" data-film="dvhozep54VA" data-film-src="/video/films/heroes-family.mp4" data-film-title="Family Portal for Home Care Agencies | The Hughes Family"><div class="film-stage"><img class="film-poster" src="/images/video/heroes-family.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: Family Portal for Home Care Agencies | The Hughes Family (0:10)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">0:10</span></button></div><span class="hv3-pill">People</span><h3>A family kept in the loop</h3></article>
+<article class="hv3-film-card" data-reveal><div class="film-frame" data-film="" data-film-src="/video/films/heroes-recruit.mp4" data-film-title="A new carer, checked and ready | Homecare Heroes"><div class="film-stage"><img class="film-poster" src="/images/video/heroes-recruit.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: A new carer, checked and ready (0:11)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">0:11</span></button></div><span class="hv3-pill">People</span><h3>A new carer, checked and ready</h3></article>
+<article class="hv3-film-card" data-reveal><div class="film-frame" data-film="ArKcu_13Lok" data-film-src="/video/films/heroes-inspection.mp4" data-film-title="Inspection-Ready Care Records for CQC, CIW and RQIA | HomecareOS"><div class="film-stage"><img class="film-poster" src="/images/video/heroes-inspection.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: Inspection-Ready Care Records for CQC, CIW and RQIA | HomecareOS (0:18)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">0:18</span></button></div><span class="hv3-pill">Compliance</span><h3>The morning the inspector calls</h3></article>
+<article class="hv3-film-card" data-reveal><div class="film-frame" data-film="wMJMlJfc0ME" data-film-src="/video/films/heroes-finance.mp4" data-film-title="Home Care Invoicing and Payroll From Completed Visits | HomecareOS"><div class="film-stage"><img class="film-poster" src="/images/video/heroes-finance.webp" alt="" width="960" height="540" loading="lazy" decoding="async"></div><button type="button" class="film-playbar" aria-label="Play film: Home Care Invoicing and Payroll From Completed Visits | HomecareOS (0:11)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></svg><span>Play film</span><span class="film-playbar-len">0:11</span></button></div><span class="hv3-pill">Profit</span><h3>Invoices from the visits that happened</h3></article>
+      </div>
+    </section>
+
     <!-- ============================================
          OTHER MODULES
          ============================================ -->
@@ -1163,7 +1158,7 @@
                      aria-label="The HomecareOS rota on a tablet, with an unallocated visit assigned from the cover finder by continuity, hours and travel.">
                 <source src="video/tablet-rota.webm" type="video/webm">
                 <source src="video/tablet-rota.mp4" type="video/mp4">
-                <img src="images/photos/tablet-rota-poster.jpg" srcset="images/photos/tablet-rota-poster-800.webp 800w, images/photos/tablet-rota-poster.webp 1600w" sizes="(max-width: 768px) 90vw, 640px" width="1600" height="1040" loading="lazy" alt="The HomecareOS rota on a tablet, with one unallocated visit waiting for cover" decoding="async">
+                <img src="images/photos/tablet-rota-poster-800.webp" srcset="images/photos/tablet-rota-poster-800.webp 800w, images/photos/tablet-rota-poster.webp 1600w" sizes="(max-width: 768px) 90vw, 640px" width="1600" height="1040" loading="lazy" alt="The HomecareOS rota on a tablet, with one unallocated visit waiting for cover" decoding="async">
               </video>
               <ol class="cover-story" aria-hidden="true">
                 <li>Unallocated visit</li>
@@ -1318,8 +1313,8 @@
           <div class="go-live-chrome">
             <div class="go-live-chrome-copy">
               <span class="section-label">HOW IT WORKS</span>
-              <h2 id="how-heading">Up and running within seven days of sending your data</h2>
-              <p class="go-live-lede">We migrate your data for you, and most agencies are up and running within seven days of sending it.</p>
+              <h2 id="how-heading">From your first call to your first visit on HomecareOS</h2>
+              <p class="go-live-lede">We move your data for you. Your current carers, service users, care plans and rota are ready within 7 days of receiving your exports.</p>
             </div>
             <p class="go-live-count"><span data-go-live-current>1</span> of 9</p>
           </div>
@@ -1328,8 +1323,8 @@
               <article class="go-live-slide" data-step="0" id="go-live-step-1">
                 <div class="go-live-copy">
                   <p class="go-live-kicker">Step 1</p>
-                  <h3>Your agency is open, with no sales call</h3>
-                  <p>Set up in under 2 minutes, and verify the agency via Companies House. The office team (coordinators, managers, owners) is unmetered.</p>
+                  <h3>Your agency is set up</h3>
+                  <p>Request access online and we check the agency through Companies House, then set you up. Office staff (coordinators, managers, owners) don't add to the bill.</p>
                 </div>
                 <figure class="go-live-visual">
                   <img src="images/photos/signup.webp" srcset="images/photos/signup-800.webp 800w, images/photos/signup.webp 1400w" sizes="(max-width: 1023px) 90vw, 640px" alt="The HomecareOS Today screen, the office home you see after you create your agency" width="1400" height="751" decoding="async">
@@ -1339,7 +1334,7 @@
                 <div class="go-live-copy">
                   <p class="go-live-kicker">Step 2</p>
                   <h3>Your current data is loaded for you</h3>
-                  <p>Switch in 7 days: we migrate your live data from your existing provider for you, even if they are slow to help, or not helpful at all. Send the CSV exports you can get of carers, clients, visits, care plans, training, DBS checks and registrations, and we'll load them for you. Past care notes and MAR history stay in your old system's export.</p>
+                  <p>Your current carers, service users, care plans and rota are ready within 7 days of receiving your exports: we migrate your live data from your existing provider for you, even if they are slow to help, or not helpful at all. Send the CSV exports you can get of carers, clients, visits, care plans, training, DBS checks and registrations, and we'll load them for you. Past care notes and MAR history stay in your old system's export.</p>
                 </div>
                 <figure class="go-live-visual">
                   <img src="images/photos/analytics-charts-laptop.webp" alt="Importing and organising agency data" width="800" height="530" decoding="async">
@@ -1419,7 +1414,7 @@
           </div>
           <div class="go-live-progress">
             <div class="go-live-dots" role="group" aria-label="Onboarding steps">
-              <button type="button" class="go-live-dot is-active" data-step="0" aria-current="step"><span class="visually-hidden">Step 1: Your agency is open, with no sales call</span></button>
+              <button type="button" class="go-live-dot is-active" data-step="0" aria-current="step"><span class="visually-hidden">Step 1: Your agency is set up</span></button>
               <button type="button" class="go-live-dot" data-step="1"><span class="visually-hidden">Step 2: Your current data is loaded for you</span></button>
               <button type="button" class="go-live-dot" data-step="2"><span class="visually-hidden">Step 3: The team and the people they care for are on the record</span></button>
               <button type="button" class="go-live-dot" data-step="3"><span class="visually-hidden">Step 4: Tomorrow’s rota is built</span></button>
@@ -1625,12 +1620,7 @@
         <div class="trustpilot-summary" data-reveal>
           <a class="trustpilot-summary-link" href="https://uk.trustpilot.com/review/homecareos.co.uk" target="_blank" rel="noopener noreferrer">
             <img class="trustpilot-logo" src="images/trustpilot/logo-black.svg" alt="Trustpilot" width="140" height="34">
-            <img class="trustpilot-summary-stars" src="images/trustpilot/stars-4.svg" alt="" width="128" height="24" aria-hidden="true">
-            <div class="trustpilot-summary-text">
-              <p class="trustpilot-score"><span class="trustpilot-score-label">TrustScore</span> 3.8 out of 5</p>
-              <p class="trustpilot-score-meta">Great &middot; 3 reviews &middot; as of 17 November 2026</p>
-            </div>
-          </a>
+            <span class="hv3-tp-read">Read every review on Trustpilot &rarr;</span></a>
         </div>
 
         <div class="card-grid card-grid-3 trustpilot-grid">
@@ -1939,7 +1929,7 @@
       <div class="container">
         <div class="cta-content" data-reveal>
           <h2 id="cta-heading">See how your day would run</h2>
-          <p>Book a 15-minute demo. We migrate your data for you, and most agencies are up and running within seven days of sending it.</p>
+          <p>Book a 15-minute demo. We move your data for you, and your current carers, service users, care plans and rota are ready within 7 days of receiving your exports.</p>
           <div class="cta-actions">
           <a href="/booking.html" class="btn btn-primary btn-lg">Book a 15-minute demo</a>
           <a href="https://app.homecareos.co.uk/onboard" class="btn btn-lg btn-outline-light">Get started</a>
@@ -1949,7 +1939,107 @@
       </div>
     </section>
 
-  </main>
+      <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/index.html#video-xdzoscQ_8Fw",
+  "name": "Finding Cover for a Home Care Visit | Kemi, Homecare Heroes",
+  "description": "When a visit needs cover, HomecareOS suggests who could go and Kemi confirms. You stay in control and confirm every one. Characters and data are fictional.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/heroes-cover.webp",
+  "uploadDate": "2026-12-03T07:59:51+00:00",
+  "duration": "PT11S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/xdzoscQ_8Fw",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HomecareOS",
+    "url": "https://www.homecareos.co.uk"
+  }
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/index.html#video-HXkh5YEhxYo",
+  "name": "Carer App for Home Care: NFC, QR and GPS Check-In | HomecareOS",
+  "description": "Visits, tasks and notes on the carer phone, with check-in by GPS, NFC tag or QR code, checked against the address. Characters and data are fictional.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/heroes-carer-app.webp",
+  "uploadDate": "2026-12-03T08:01:12+00:00",
+  "duration": "PT12S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/HXkh5YEhxYo",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HomecareOS",
+    "url": "https://www.homecareos.co.uk"
+  }
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/index.html#video-dvhozep54VA",
+  "name": "Family Portal for Home Care Agencies | The Hughes Family",
+  "description": "Loved ones are kept in the loop with the family portal. Characters and data are fictional.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/heroes-family.webp",
+  "uploadDate": "2026-12-03T07:55:04+00:00",
+  "duration": "PT10S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/dvhozep54VA",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HomecareOS",
+    "url": "https://www.homecareos.co.uk"
+  }
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/index.html#video-ArKcu_13Lok",
+  "name": "Inspection-Ready Care Records for CQC, CIW and RQIA | HomecareOS",
+  "description": "Every change is logged, with reports and compliance evidence ready for CQC, CIW, Care Inspectorate and RQIA inspections. Characters and data are fictional.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/heroes-inspection.webp",
+  "uploadDate": "2026-12-03T07:53:59+00:00",
+  "duration": "PT18S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/ArKcu_13Lok",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HomecareOS",
+    "url": "https://www.homecareos.co.uk"
+  }
+}
+</script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "@id": "https://www.homecareos.co.uk/index.html#video-wMJMlJfc0ME",
+  "name": "Home Care Invoicing and Payroll From Completed Visits | HomecareOS",
+  "description": "The same completed visits feed invoices, per payer, and the pay run. Characters and data are fictional.",
+  "thumbnailUrl": "https://www.homecareos.co.uk/images/video/heroes-finance.webp",
+  "uploadDate": "2026-12-03T08:00:02+00:00",
+  "duration": "PT11S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/wMJMlJfc0ME",
+  "isFamilyFriendly": true,
+  "inLanguage": "en-GB",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HomecareOS",
+    "url": "https://www.homecareos.co.uk"
+  }
+}
+</script>
+</main>
 
   <!-- ============================================
        9. FOOTER
@@ -2145,7 +2235,7 @@
         btn.classList.toggle('is-on', playing);
         btn.setAttribute('aria-pressed', playing ? 'true' : 'false');
         btn.setAttribute('aria-busy', state === 'loading' ? 'true' : 'false');
-        btn.setAttribute('aria-label', playing ? 'Pause the film' : 'Play the film with sound, 1 minute 24 seconds');
+        btn.setAttribute('aria-label', playing ? 'Pause the film' : 'Play the film with sound, 1 minute 40 seconds');
         if (label) label.textContent = state === 'loading' ? 'Loading' : playing ? 'Pause' : 'Play';
         showIcon(iconPlay, !playing);
         showIcon(iconPause, playing);
@@ -2153,13 +2243,16 @@
 
       function attachSources() {
         if (ready) return;
-        var webm = document.createElement('source');
-        webm.src = video.getAttribute('data-webm');
-        webm.type = 'video/webm';
+        var webm = null;
+        if (video.getAttribute('data-webm')) {
+          webm = document.createElement('source');
+          webm.src = video.getAttribute('data-webm');
+          webm.type = 'video/webm';
+        }
         var mp4 = document.createElement('source');
         mp4.src = video.getAttribute('data-mp4');
         mp4.type = 'video/mp4';
-        video.appendChild(webm);
+        if (webm) video.appendChild(webm);
         video.appendChild(mp4);
         video.preload = 'auto';
         video.load();
@@ -2218,5 +2311,8 @@
     });
   </script>
 <script src="/js/yt-film.js?v=20261203c" defer></script>
+<script>
+    (function(){var t=document.getElementById('hv3FilmTrack');if(!t)return;document.querySelectorAll('.hv3-arrow').forEach(function(b){b.addEventListener('click',function(){t.scrollBy({left:(t.clientWidth*0.8)*Number(b.getAttribute('data-dir')),behavior:'smooth'});});});})();
+  </script>
 </body>
 </html>
