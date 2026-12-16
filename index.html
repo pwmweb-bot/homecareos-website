@@ -617,6 +617,48 @@ body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom
 .st-try summary span{font-size:0}.st-try summary span:after{content:'＋';font-size:20px}
 }
 @media(prefers-reduced-motion:reduce){.st-art img{transition:none}}#st-play span{font-size:0;display:inline-block;width:0;height:0;border-left:11px solid currentColor;border-block:7px solid transparent;vertical-align:middle}
+</style><style>html,body.look-heroes{overflow-x:clip}
+.pocket{background:radial-gradient(ellipse at 50% 54%,#cbe5d6,transparent 52%),#f4f5ed;text-align:center}
+.pk-stage{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:clamp(12px,2vh,26px);padding:24px 0}
+.pk-intro p,.pk-brand .o-wrap>div:first-child p{letter-spacing:.18em;font-size:11px;font-weight:750;color:#35634c;margin-bottom:10px}
+body.look-heroes .owner .pk-stage h2,body.look-heroes .owner .pk-brand h2{font-size:clamp(36px,5.6vw,86px);margin:0;text-align:center}
+.pk-stage em{font:italic 1em Georgia,serif;letter-spacing:-.06em;color:#35634c}
+.pk-canvas{width:100%;position:relative;display:grid;place-items:center;isolation:isolate;overflow:clip;padding:12px 0}
+.pk-device{height:clamp(246px,49svh,560px);aspect-ratio:390/844;position:relative;background:#11242b;border-radius:15% / 7%;box-shadow:0 0 0 2px #222,0 0 0 4px #bfc7c1,0 0 0 5px #697169,0 20px 45px -12px #102b2544;overflow:hidden}
+.pk-device img{width:100%;height:100%;object-fit:fill;display:block}
+.pk-items{list-style:none;margin:0;padding:0}
+.pk-items li{position:absolute;left:50%;top:50%;display:flex;align-items:center;gap:14px;background:#fffffff5;border:1px solid white;box-shadow:0 12px 34px -15px #13322952;border-radius:20px;padding:12px 22px 12px 12px;font-size:clamp(16px,1.55vw,23px);font-weight:700;letter-spacing:-.035em;white-space:nowrap}
+.pk-items svg{width:44px;height:44px;background:var(--tone);padding:10px;border-radius:14px;stroke:white;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.pk-switch{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:96%}
+.owner .pk-switch button{font-size:14px;font-weight:650;background:#fff;border:1px solid #c9d7ce;border-radius:30px;color:#214236;padding:9px 15px}
+.owner .pk-switch button[aria-pressed=true]{background:#103c31;color:white}
+.pk-stage>a{font-size:14px}
+.pk-brand{background:#102e29;color:#fff;padding:clamp(52px,7vw,112px) 0}
+.pk-brand .o-wrap{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:6%}
+body.look-heroes .owner .pk-brand h2{text-align:left;color:white;font-size:clamp(38px,5vw,74px)}
+.pk-brand .o-wrap>div:first-child p,.owner .pk-brand a{color:#dbf3b8}
+.pk-brand .o-wrap>div+div p{font-size:clamp(17px,1.6vw,22px);margin-bottom:24px}
+@media(min-height:601px) and (prefers-reduced-motion:no-preference){
+.pocket.pk-ready{height:210svh}
+.pk-ready .pk-stage{position:sticky;top:72px;height:calc(100svh - 72px)}
+}
+@media(max-width:719px){
+.pk-items li{font-size:13px;padding:7px 11px 7px 7px;gap:7px;border-radius:13px}
+.pk-items svg{width:30px;height:30px;padding:6px;border-radius:9px}
+.pk-device{height:clamp(215px,42svh,420px)}
+.pk-switch{display:grid;grid-template-columns:repeat(3,1fr);max-width:430px}
+.owner .pk-switch button{font-size:12px;padding:8px 1px}
+.pk-brand .o-wrap{display:block}.pk-brand h2{padding-bottom:25px}.owner .pk-brand a{font-size:14px}
+.pk-stage{gap:10px}
+}
+@media(max-height:730px){.pk-device{height:37svh}.pk-stage{gap:8px}body.look-heroes .owner .pk-stage h2{font-size:34px}}
+@media(prefers-reduced-motion:reduce),(max-height:600px){.pk-items{display:none}.pk-device{height:380px}}
+.pocket:not(.pk-ready) .pk-items{display:none}
+.st-art img:nth-child(2){object-position:45% center}
+@media(min-height:601px) and (prefers-reduced-motion:no-preference){
+.pk-ready .pk-switch{transition:opacity .27s,transform .27s}
+.pk-ready:not(.assembled) .pk-switch:not(:focus-within){opacity:0;transform:translateY(14px);pointer-events:none}
+}
 </style></head>
 <body class="look-heroes">
 
@@ -756,7 +798,7 @@ body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom
     <div class="owner">
 <header class="stories">
 <div class="st-art" aria-hidden="true"><img src="/images/video/heroes-inspection.webp" width="960" height="540" alt="" class="selected" fetchpriority="high">
-<img src="/images/video/heroes-dawn-risk.webp" width="960" height="540" alt="" class="" fetchpriority="low">
+<img src="/video/recruitment-portal/recruitment-portal-hero-poster-960.webp" width="960" height="540" alt="" class="" fetchpriority="low">
 <img src="/images/video/heroes-finance.webp" width="960" height="540" alt="" class="" fetchpriority="low">
 <img src="/images/video/heroes-double-up.webp" width="960" height="540" alt="" class="" fetchpriority="low">
 </div><div class="o-wrap st-stage">
@@ -767,7 +809,7 @@ body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom
 <div class="st-controls"><button aria-haspopup="dialog" id="st-play" type="button"><span aria-hidden="true">▶︎</span> Watch film · 0:19</button><a href="#agency-tour" id="st-see">See how it works ↓</a></div>
 </div>
 <div role="group" class="st-track" aria-label="Choose a story"><button type="button" aria-pressed="true" data-story="0"><small>01</small>Compliance<span>0:19</span></button>
-<button type="button" aria-pressed="false" data-story="1"><small>02</small>People<span>0:11</span></button>
+<button type="button" aria-pressed="false" data-story="1"><small>02</small>People<span>0:16</span></button>
 <button type="button" aria-pressed="false" data-story="2"><small>03</small>Profit<span>0:11</span></button>
 <button type="button" aria-pressed="false" data-story="3"><small>04</small>Scheduling<span>0:14</span></button>
 </div></div></header>
@@ -780,7 +822,7 @@ body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom
 <p class="o-label">Inside HomecareOS</p><h2>See it in the software.</h2>
 <div class="o-grid"><div class="o-steps">
 <details open><summary><small>01</small>Compliance</summary><p><strong>An inspector asks what happened after a late visit.</strong></p><p>Track each action and who took it. An incident stays open until the team has shared the learning.</p><a href="/features-compliance.html">Compliance tools ↗</a> &nbsp; <a href="/features-training.html">Training ↗</a></details>
-<details ><summary><small>02</small>People</summary><p><strong>A new carer is about to visit someone for the first time.</strong></p><p>Collect references and checks through the included recruitment portal. Give the carer the service user’s current plan, with personal routines, risks and tasks for that visit.</p><a href="/features-recruitment.html">Recruitment ↗</a> &nbsp; <a href="/features-care-planning.html">Care planning ↗</a></details>
+<details ><summary><small>02</small>People</summary><p><strong>From first application to first shift.</strong></p><p>See who applied, chase missing checks and turn a successful application into a staff file. The recruitment portal is included in your plan.</p><a href="/features-recruitment.html">Recruitment ↗</a> &nbsp; <a href="/features-care-planning.html">Care planning ↗</a></details>
 <details ><summary><small>03</small>Profit</summary><p><strong>You planned an hour, but the visit took 68 minutes.</strong></p><p>Compare planned, actual, paid and charged time. Generate invoices and calculate carer pay from the same visits, using separate rules. See where extra time eats into your margin.</p><a href="/features-finance.html">Invoicing ↗</a> &nbsp; <a href="/features-carer-payroll.html">Pay calculations ↗</a></details>
 <details ><summary><small>04</small>Scheduling</summary><p><strong>A carer calls in sick before the morning round.</strong></p><p>Compare available carers by distance, qualifications and continuity. Your coordinator chooses who covers the visit and updates the rota without starting from a blank sheet.</p><a href="/features-scheduling.html">Scheduling ↗</a> &nbsp; <a href="/features-mobile-app.html">Carer app ↗</a></details>
 </div><figure>
@@ -801,7 +843,11 @@ body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom
  <button type="button" class="o-button" id="o-apply">Complete the handover change →</button>
  <noscript><a href="/features-compliance.html">Read how incident closure works</a></noscript>
  </div>
-</details><section id="agency-cost"><div class="o-wrap o-grid">
+</details><section class="pocket" id="mobile-app" aria-labelledby="p-title">
+<div class="pk-stage"><div class="pk-intro"><p>THE HOMECAREOS CARER APP</p>
+<h2 id="p-title">Six jobs. <em>One pocket.</em></h2></div>
+<div class="pk-canvas"><div class="pk-device"><img src="/images/photos/observations-390.webp" loading="lazy" alt="HomecareOS Visit check-in" ><img src="/images/photos/emar-phone-390.webp" loading="lazy" alt="HomecareOS Medication" hidden><img src="/images/photos/obs-390.webp" loading="lazy" alt="HomecareOS Observations" hidden><img src="/images/photos/bodymap-390.webp" loading="lazy" alt="HomecareOS Body maps" hidden><img src="/images/photos/messaging-390.webp" loading="lazy" alt="HomecareOS Messages" hidden><img src="/images/photos/pay-390.webp" loading="lazy" alt="HomecareOS Projected pay" hidden></div><ul class="pk-items"><li style="--tone:#008e76"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22S4 14 4 9a8 8 0 1116 0c0 5-8 13-8 13ZM9 9l2 2 4-4"/></svg>Visit check-in</li><li style="--tone:#7946db"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13L13 4a5 5 0 017 7l-9 9a5 5 0 01-7-7ZM8 9l7 7"/></svg>Medication</li><li style="--tone:#2167e5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg>Observations</li><li style="--tone:#c94860"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5a4 4 0 108 0 4 4 0 10-8 0M4 22v-5a8 6 0 0116 0v5M12 14v6M9 17h6"/></svg>Body maps</li><li style="--tone:#1c7492"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H9l-6 4ZM7 9h10M7 13h6"/></svg>Messages</li><li style="--tone:#3454b6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6C16 1 8 2 8 8v7q0 4-3 5h14M5 12h10"/></svg>Projected pay</li></ul></div><div class="pk-switch" role="group" aria-label="Explore carer app screens"><button type="button" aria-pressed="true">Visit check-in</button><button type="button" aria-pressed="false">Medication</button><button type="button" aria-pressed="false">Observations</button><button type="button" aria-pressed="false">Body maps</button><button type="button" aria-pressed="false">Messages</button><button type="button" aria-pressed="false">Projected pay</button></div><a href="/features-mobile-app.html">Explore the carer app ↗</a></div></section>
+<section class="pk-brand"><div class="o-wrap"><div><p>OUR CHALLENGE TO THE INDUSTRY</p><h2>Why pay extra<br>to hire your team?</h2></div><div><p>Recruitment comes with HomecareOS. So does moving your live data. And adding office staff who don’t deliver care won’t increase your software bill.</p><a href="/compare.html">Compare providers ↗</a> &nbsp; <a href="/roadmap.html">See what’s next ↗</a></div></div></section><section id="agency-cost"><div class="o-wrap o-grid">
 <div><p class="o-label">The monthly software bill</p><h2>What would your agency pay?</h2><p>Recruitment and live data migration are included. Five carers for £49 a month, then £10 per additional carer. Add an office coordinator or take on more clients and your software price stays the same if your carer count stays the same.</p><p>Compare equivalent software costs. Telephone support and live training, call and text bundles, and bespoke services are extra.</p><a href="/pricing.html">See everything included ↗</a> &nbsp; <a href="/compare.html">Compare providers ↗</a></div>
 <div class="o-calc">
 <label>Carers who deliver visits<input id="o-count" type="number" min="1" step="1" value="20" inputmode="numeric"></label>
@@ -832,7 +878,49 @@ body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom
  };
  const steps=[...document.querySelectorAll('.o-steps details')];
  const shots=[...document.querySelectorAll('.o-tour img')];
- const stories=[["inspection", "Compliance", "The inspector calls.", "Show the evidence.", "Trace an incident from the first report to the lesson shared with your team.", 19, "ArKcu_13Lok"], ["dawn-risk", "People", "Dawn spots a risk.", "Who needs to know?", "From recruitment checks to care plans, give every carer the information they need for their next visit.", 11, "jY24LjBFzFE"], ["finance", "Profit", "An hour becomes", "68 minutes.", "See what you billed, what you paid and how those eight minutes affect your margin.", 11, "wMJMlJfc0ME"], ["double-up", "Scheduling", "One visit. Two carers.", "Same time.", "Plan a double-up and see who can cover a gap without losing sight of the rest of the rota.", 14, "Ztgo1W4_578"]];
+ const stories=[["inspection", "Compliance", "The inspector calls.", "Show the evidence.", "Trace an incident from the first report to the lesson shared with your team.", 19, "ArKcu_13Lok"], ["dawn-risk", "People", "Hire a carer.", "Skip the retyping.", "Track applications, references and checks in one place. When you hire, the staff file is already started.", 16, "IASoxf7VT0w"], ["finance", "Profit", "An hour becomes", "68 minutes.", "See what you billed, what you paid and how those eight minutes affect your margin.", 11, "wMJMlJfc0ME"], ["double-up", "Scheduling", "One visit. Two carers.", "Same time.", "Plan a double-up and see who can cover a gap without losing sight of the rest of the rota.", 14, "Ztgo1W4_578"]];
+ const pocket=document.querySelector('.pocket');
+ const device=pocket.querySelector('.pk-device');
+ const cards=[...pocket.querySelectorAll('li')];
+ const screens=[...device.querySelectorAll('img')];
+ const picks=[...pocket.querySelectorAll('button')];
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ const compact=matchMedia('(max-height: 600px)');
+ let pending=false;
+ function drawPocket(){
+   pending=false;
+   const box=pocket.getBoundingClientRect();
+   const animated=!reduce.matches&&!compact.matches&&CSS.supports('overflow','clip');
+   const travel=box.height-pocket.firstElementChild.offsetHeight;
+   const progress=animated&&travel>0?Math.min(1,Math.max(0,(72-box.top)/travel)):1;
+   const ease=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};
+   const t=ease((progress-.25)/.58);
+   pocket.classList.toggle("assembled", progress>.59);
+   device.style.transform='scale('+(.77+.23*t)+') rotate('+(-6+6*t)+'deg)';
+   device.style.opacity=.48+.52*t;
+   const narrow=box.width<720;
+   const span=Math.min(box.width*(narrow?.24:.29),390);
+   const height=device.offsetHeight;
+   cards.forEach((card,i)=>{
+     const row=i%3,side=i<3?-1:1;
+     const k=ease((progress-.065*(i%3)-.035*(i>2))/.58);
+     const x=side*(span*(row===1?1:.88)*(1-k)+Math.sin(k*Math.PI)*22);
+     const y=(row-1)*height*.31*(1-k)+side*height*.06*(1-k)-Math.sin(Math.PI*k)*height*.12;
+     card.style.transform='translate(-50%,-50%) translate('+x+'px,'+y+'px) scale('+(1-.78*k)+')';
+     card.style.opacity=1-ease((k-.63)/.36);
+   });
+ }
+ function schedulePocket(){if(!pending){pending=true;requestAnimationFrame(drawPocket)}}
+ picks.forEach((button,i)=>button.onclick=()=>{
+   screens.forEach((img,j)=>img.hidden=i!==j);
+   picks.forEach((item,j)=>item.setAttribute('aria-pressed',String(j===i)));
+   if(pocket.getBoundingClientRect().height>innerHeight)window.scrollTo({top:scrollY+pocket.getBoundingClientRect().bottom-innerHeight,behavior:reduce.matches?'instant':'smooth'});
+ });
+ if(CSS.supports('overflow','clip'))pocket.classList.add('pk-ready');
+ window.addEventListener('scroll',schedulePocket,{passive:true});
+ window.addEventListener('resize',schedulePocket);
+ reduce.addEventListener('change',schedulePocket);
+ drawPocket();
  const cinema=document.getElementById('st-cinema');
  const get=id=>document.getElementById('st-'+id);
  const player=cinema.querySelector('video');
@@ -855,7 +943,7 @@ body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom
  }
  function watch(){
    const slug=stories[current][0];
-   player.src='/video/films/heroes-'+slug+'.mp4';
+   player.src=current===1?'/video/recruitment-portal/homecareos-recruitment-portal-hero-muted-loop.mp4':'/video/films/heroes-'+slug+'.mp4';
    player.poster=art[current].src;
    if(!cinema.open)cinema.showModal();
    player.play().catch(()=>{get('alt').textContent='Watch on YouTube ↗'});
