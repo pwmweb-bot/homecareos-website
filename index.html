@@ -160,7 +160,7 @@
   <link rel="stylesheet" href="styles-heroes.css?v=20261207a">
   <link rel="stylesheet" href="/styles-film.css?v=20261203c">
   <link rel="stylesheet" href="/styles-hero-film.css?v=20261208">
-  <noscript><link rel="stylesheet" href="styles-day.css?v=20261121p3"></noscript>
+  
 
   <!-- AOS CSS (deferred, not render-critical) -->
 
@@ -428,10 +428,10 @@
 <script src="/js/book-demo.js?v=20261020" defer></script>
   <script src="/js/reveal.js?v=20260507" defer></script>
   <script src="/js/inview-video.js?v=20261121" defer></script>
-  <script src="/js/count-up.js?v=20261121" defer></script>
-  <script src="/js/scroll-frame.js?v=20261207a" defer></script>
+  
+  
   <script src="/js/go-live.js?v=20261207a" defer></script>
-  <script src="/js/day-holds.js?v=20261121p3" defer></script>
+  
   <!-- Branded page loader (first paint, no JS library needed) -->
   <style>
     #hco-loader{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;
@@ -563,6 +563,60 @@ body.look-heroes .nav-toggle span{width:24px}
 #o-detail div{overflow:auto;max-height:78vh}
 #o-detail img{min-width:800px;box-shadow:none}
 
+</style><style>.stories{position:relative;isolation:isolate;background:#102724;color:white;overflow:hidden}
+.st-art,.st-art:after,.st-art img{position:absolute;inset:0}
+.st-art{z-index:-1}
+.st-art img{height:100%;width:85%;left:24%;object-fit:cover;object-position:50% 30%;opacity:0;transition:opacity .45s,transform .75s;transform:scale(1.035)}
+.st-art img.selected{opacity:1;transform:none}
+.st-art img:nth-child(3){left:38%;object-position:25% 35%}
+.st-art:after{content:'';background:linear-gradient(90deg,#0b2422 18%,rgba(11,36,34,.93) 31%,rgba(11,36,34,.62) 47%,transparent 72%),linear-gradient(0deg,#081c1dfc,transparent 43%)}
+.st-stage{display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(570px,76svh,830px);padding:clamp(64px,7vw,115px) 0 34px;gap:60px}
+body.look-heroes .owner .stories h1{color:#d7eabb;text-transform:uppercase;letter-spacing:.16em;font:700 12px "DM Sans",sans-serif;margin:0 0 27px}
+.st-story h1 span{margin:0 9px;opacity:.6}
+body.look-heroes .owner .stories h2{font-size:clamp(52px,5.85vw,91px);color:white;line-height:1.02;letter-spacing:-.06em;margin-bottom:22px}
+.st-story em{font:italic 1.02em/1.04 Georgia,serif;color:#e0f4bc;letter-spacing:-.062em}
+.st-story p{font-size:clamp(17px,1.4vw,21px);color:#f0f2eb;max-width:445px;line-height:1.45;margin:0}
+.st-controls,.st-row,.st-offer .o-wrap{display:flex;align-items:center;gap:26px}
+.st-controls{margin-top:32px}
+.owner .st-controls a,.owner .st-row a{color:white}
+.owner #st-play{border:none;border-radius:50px;background:#dcf5b5;color:#17382b;padding:16px 23px;font-weight:750}
+#st-play span{margin-right:8px}
+#st-play:hover{background:white}
+.st-track{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.owner .st-track button{display:flex;align-items:center;gap:12px;color:white;text-align:left;padding:18px 0 8px;border:none;border-top:2px solid #ffffff50;font-size:clamp(17px,1.6vw,24px);font-weight:650;letter-spacing:-.035em;background:none}
+.owner .st-track button:is([aria-pressed=true],:hover){border-color:#d7f4a9;color:#d7f4a9}
+.st-track span,.owner .st-track small{font-size:13px;color:inherit;font-weight:500;letter-spacing:0}
+.st-track span{margin-left:auto}
+.st-offer{background:#e7eee0;padding:17px 0}
+.st-offer .o-button{margin-left:auto;padding:12px 19px}
+#st-cinema{margin:auto;border:0;width:min(94vw,1000px);border-radius:16px;background:#0c211e;color:white;padding:0}
+#st-cinema::backdrop{background:#031211e8}
+#st-cinema video{display:block;background:black;width:100%;max-height:68svh;aspect-ratio:16/9}
+.st-row{justify-content:space-between;padding:15px 20px;flex-wrap:wrap;gap:10px}
+.st-row button{padding:8px 12px;background:#23473c;border:0;border-radius:8px;color:white}
+#st-product{background:#d7f4a9;color:#183531}
+.owner details.st-try,.st-more{margin:0 auto 60px;border-block:1px solid #cbdbce;width:min(1220px,90%)}
+.st-try summary,.st-more summary{display:flex;justify-content:space-between;align-items:center;padding:24px 0;cursor:pointer;font-size:clamp(18px,2vw,26px);font-weight:bold}
+.st-try summary span{font-size:14px}
+.owner .st-try .o-scene{width:100%;margin:0 auto 35px}
+.owner .o-tour{padding-bottom:42px}
+@media(max-width:800px){
+.st-stage{padding:238px 0 22px;gap:32px;min-height:0}
+.st-art img,.st-art img:nth-child(3){width:100%;left:0;height:365px;object-position:57% 25%}
+.st-art:after{background:linear-gradient(0deg,#102724 calc(100% - 350px),transparent calc(100% - 125px))}
+body.look-heroes .owner .stories h1{font-size:10px;letter-spacing:.11em;margin-bottom:18px}
+body.look-heroes .owner .stories h2{font-size:clamp(32px,9vw,54px);margin-bottom:14px}
+.st-story p{font-size:16px}
+.st-track{grid-template-columns:1fr 1fr;gap:10px 18px}
+.owner .st-track button{padding:10px 0;gap:6px;font-size:16px}
+.st-track span,.owner .st-track small{font-size:11px}
+.st-controls,.st-offer .o-wrap{gap:14px;flex-wrap:wrap;font-size:14px}
+.owner #st-play{padding:13px}
+.st-offer .o-button{width:100%}
+.st-row{font-size:13px;padding:10px}
+.st-try summary span{font-size:0}.st-try summary span:after{content:'＋';font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.st-art img{transition:none}}#st-play span{font-size:0;display:inline-block;width:0;height:0;border-left:11px solid currentColor;border-block:7px solid transparent;vertical-align:middle}
 </style></head>
 <body class="look-heroes">
 
@@ -700,30 +754,32 @@ body.look-heroes .nav-toggle span{width:24px}
          1. HERO / HEADER
          ============================================ -->
     <div class="owner">
-<header class="o-wrap o-hero">
- <div>
-  <p class="o-label"><i></i> UK home care software · Four nations</p>
-  <h1>When inspectors ask,<br><em>show the evidence.</em></h1>
-  <p class="o-lead">See overdue audits, expiring training and open incidents across your agency. HomecareOS links everyday records to your regulator’s framework, so you can show what happened, who acted and what changed.</p>
-  <div class="o-actions"><a class="o-button" href="/booking.html">Book a 15-minute demo <span>↗</span></a><a href="#agency-cost">Compare costs ↓</a></div>
-  <p class="o-note">From <strong>£49 a month</strong> for five carers. Office-only staff and service users don’t add to your bill.</p>
- </div>
- <div class="o-scene" id="incident-example">
- <div class="o-top"><strong>Incident review</strong><small>Interactive example</small></div>
- <div class="o-case">
- <div class="o-ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43" fill="none" stroke="#ffffff36" stroke-width="8"/><circle id="o-progress" cx="50" cy="50" r="43" fill="none" stroke="#d9f1af" stroke-width="8" stroke-linecap="round" pathLength="6" stroke-dasharray="4 6" transform="rotate(-90 50 50)"/></svg><b id="o-number">4 / 6</b></div>
- <div><small>INC–024 &nbsp; / &nbsp; Late visit</small><strong id="o-state">Actions assigned</strong><span>Manager · Sam Patel</span></div></div>
- <ol class="o-list"><li class="ok"><b aria-hidden="true">✓</b><div>Incident reported<small>Morning visit started 25 minutes late</small></div></li><li class="ok"><b aria-hidden="true">✓</b><div>Investigation started<small>Sam Patel assigned to investigate</small></div></li><li class="ok"><b aria-hidden="true">✓</b><div>Root cause identified<small>Rota change missing from handover</small></div></li><li class="next"><b aria-hidden="true">4</b><div>Action assigned<small>Add a rota check to every handover</small></div></li><li class=""><b aria-hidden="true">5</b><div>Learning shared<small>Pending team briefing</small></div></li><li class=""><b aria-hidden="true">6</b><div>Incident closed<small>Waiting for follow-up</small></div></li></ol>
- <div class="o-result" role="status">Closure locked · Action and team briefing outstanding</div>
- <button type="button" class="o-button" id="o-apply">Complete the handover change →</button>
- <noscript><a href="/features-compliance.html">Read how incident closure works</a></noscript>
- </div>
-</header>
-<nav class="o-band" aria-label="Four pillars"><div class="o-wrap"><a href="#agency-tour" data-pillar="0"><strong>Compliance ↘</strong><span>Prove what changed</span></a><a href="#agency-tour" data-pillar="1"><strong>People ↘</strong><span>Recruit carers and personalise care</span></a><a href="#agency-tour" data-pillar="2"><strong>Profit ↘</strong><span>Protect your margin</span></a><a href="#agency-tour" data-pillar="3"><strong>Scheduling ↘</strong><span>Keep visits covered</span></a></div></nav>
+<header class="stories">
+<div class="st-art" aria-hidden="true"><img src="/images/video/heroes-inspection.webp" width="960" height="540" alt="" class="selected" fetchpriority="high">
+<img src="/images/video/heroes-dawn-risk.webp" width="960" height="540" alt="" class="" fetchpriority="low">
+<img src="/images/video/heroes-finance.webp" width="960" height="540" alt="" class="" fetchpriority="low">
+<img src="/images/video/heroes-double-up.webp" width="960" height="540" alt="" class="" fetchpriority="low">
+</div><div class="o-wrap st-stage">
+<div class="st-story">
+<h1>HomecareOS <span> / </span> UK home care software</h1>
+<div aria-live="polite" id="st-text"><h2>The inspector calls.<br><em>Show the evidence.</em></h2>
+<p>Trace an incident from the first report to the lesson shared with your team.</p></div>
+<div class="st-controls"><button aria-haspopup="dialog" id="st-play" type="button"><span aria-hidden="true">▶︎</span> Watch film · 0:19</button><a href="#agency-tour" id="st-see">See how it works ↓</a></div>
+</div>
+<div role="group" class="st-track" aria-label="Choose a story"><button type="button" aria-pressed="true" data-story="0"><small>01</small>Compliance<span>0:19</span></button>
+<button type="button" aria-pressed="false" data-story="1"><small>02</small>People<span>0:11</span></button>
+<button type="button" aria-pressed="false" data-story="2"><small>03</small>Profit<span>0:11</span></button>
+<button type="button" aria-pressed="false" data-story="3"><small>04</small>Scheduling<span>0:14</span></button>
+</div></div></header>
+<dialog id="st-cinema" aria-label="HomecareOS film">
+<div class="st-row"><strong id="st-name">Compliance</strong><button type="button" id="st-close">Close ×</button></div>
+<video controls playsinline preload="none"></video>
+<div class="st-row"><a id="st-alt" href="https://www.youtube.com/watch?v=ArKcu_13Lok" target="_blank" rel="noopener">YouTube ↗</a><button type="button" id="st-product">Explore the software ↓</button><button type="button" id="st-next">People →</button></div></dialog>
+<div class="st-offer"><div class="o-wrap"><span>From <b>£49/month</b> for five carers</span><a href="#agency-cost">Compare costs ↓</a><a class="o-button" href="/booking.html">Book a 15-minute demo ↗</a></div></div>
 <section class="o-wrap o-tour" id="agency-tour">
-<p class="o-label">Inside HomecareOS</p><h2>One agency. Four priorities.</h2>
+<p class="o-label">Inside HomecareOS</p><h2>See it in the software.</h2>
 <div class="o-grid"><div class="o-steps">
-<details open><summary><small>01</small>Compliance</summary><p><strong>An inspector asks what happened after a late visit.</strong></p><p>Follow the incident from investigation to completed actions and shared learning. Check upcoming audits and see training that expires within 30 days.</p><a href="/features-compliance.html">Compliance tools ↗</a> &nbsp; <a href="/features-training.html">Training ↗</a></details>
+<details open><summary><small>01</small>Compliance</summary><p><strong>An inspector asks what happened after a late visit.</strong></p><p>Track each action and who took it. An incident stays open until the team has shared the learning.</p><a href="/features-compliance.html">Compliance tools ↗</a> &nbsp; <a href="/features-training.html">Training ↗</a></details>
 <details ><summary><small>02</small>People</summary><p><strong>A new carer is about to visit someone for the first time.</strong></p><p>Collect references and checks through the included recruitment portal. Give the carer the service user’s current plan, with personal routines, risks and tasks for that visit.</p><a href="/features-recruitment.html">Recruitment ↗</a> &nbsp; <a href="/features-care-planning.html">Care planning ↗</a></details>
 <details ><summary><small>03</small>Profit</summary><p><strong>You planned an hour, but the visit took 68 minutes.</strong></p><p>Compare planned, actual, paid and charged time. Generate invoices and calculate carer pay from the same visits, using separate rules. See where extra time eats into your margin.</p><a href="/features-finance.html">Invoicing ↗</a> &nbsp; <a href="/features-carer-payroll.html">Pay calculations ↗</a></details>
 <details ><summary><small>04</small>Scheduling</summary><p><strong>A carer calls in sick before the morning round.</strong></p><p>Compare available carers by distance, qualifications and continuity. Your coordinator chooses who covers the visit and updates the rota without starting from a blank sheet.</p><a href="/features-scheduling.html">Scheduling ↗</a> &nbsp; <a href="/features-mobile-app.html">Carer app ↗</a></details>
@@ -735,7 +791,17 @@ body.look-heroes .nav-toggle span{width:24px}
 <button hidden type="button" id="o-people">View the service user’s care plan →</button>
 <div hidden id="o-margin"><strong>Example visit · 60 minutes booked</strong><div>Charged · 60 min at £30/hour <b>£30</b></div><div>Paid · 68 min at £15/hour <b>£17</b></div><div>Left after direct pay <b>£13</b></div><small>£2 less than planned, before travel, employer costs and overheads. Illustrative rates only.</small></div>
 </figure></div></section>
-<section id="agency-cost"><div class="o-wrap o-grid">
+<details class="st-try o-wrap"><summary>Try closing an incident <span>Interactive example &nbsp; ＋</span></summary><div class="o-scene" id="incident-example">
+ <div class="o-top"><strong>Incident review</strong><small>Interactive example</small></div>
+ <div class="o-case">
+ <div class="o-ring"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43" fill="none" stroke="#ffffff36" stroke-width="8"/><circle id="o-progress" cx="50" cy="50" r="43" fill="none" stroke="#d9f1af" stroke-width="8" stroke-linecap="round" pathLength="6" stroke-dasharray="4 6" transform="rotate(-90 50 50)"/></svg><b id="o-number">4 / 6</b></div>
+ <div><small>INC–024 &nbsp; / &nbsp; Late visit</small><strong id="o-state">Actions assigned</strong><span>Manager · Sam Patel</span></div></div>
+ <ol class="o-list"><li class="ok"><b aria-hidden="true">✓</b><div>Incident reported<small>Morning visit started 25 minutes late</small></div></li><li class="ok"><b aria-hidden="true">✓</b><div>Investigation started<small>Sam Patel assigned to investigate</small></div></li><li class="ok"><b aria-hidden="true">✓</b><div>Root cause identified<small>Rota change missing from handover</small></div></li><li class="next"><b aria-hidden="true">4</b><div>Action assigned<small>Add a rota check to every handover</small></div></li><li class=""><b aria-hidden="true">5</b><div>Learning shared<small>Pending team briefing</small></div></li><li class=""><b aria-hidden="true">6</b><div>Incident closed<small>Waiting for follow-up</small></div></li></ol>
+ <div class="o-result" role="status">Closure locked · Action and team briefing outstanding</div>
+ <button type="button" class="o-button" id="o-apply">Complete the handover change →</button>
+ <noscript><a href="/features-compliance.html">Read how incident closure works</a></noscript>
+ </div>
+</details><section id="agency-cost"><div class="o-wrap o-grid">
 <div><p class="o-label">The monthly software bill</p><h2>What would your agency pay?</h2><p>Recruitment and live data migration are included. Five carers for £49 a month, then £10 per additional carer. Add an office coordinator or take on more clients and your software price stays the same if your carer count stays the same.</p><p>Compare equivalent software costs. Telephone support and live training, call and text bundles, and bespoke services are extra.</p><a href="/pricing.html">See everything included ↗</a> &nbsp; <a href="/compare.html">Compare providers ↗</a></div>
 <div class="o-calc">
 <label>Carers who deliver visits<input id="o-count" type="number" min="1" step="1" value="20" inputmode="numeric"></label>
@@ -766,7 +832,43 @@ body.look-heroes .nav-toggle span{width:24px}
  };
  const steps=[...document.querySelectorAll('.o-steps details')];
  const shots=[...document.querySelectorAll('.o-tour img')];
- document.querySelectorAll('[data-pillar]').forEach(link=>link.onclick=()=>{steps[Number(link.dataset.pillar)].open=true});
+ const stories=[["inspection", "Compliance", "The inspector calls.", "Show the evidence.", "Trace an incident from the first report to the lesson shared with your team.", 19, "ArKcu_13Lok"], ["dawn-risk", "People", "Dawn spots a risk.", "Who needs to know?", "From recruitment checks to care plans, give every carer the information they need for their next visit.", 11, "jY24LjBFzFE"], ["finance", "Profit", "An hour becomes", "68 minutes.", "See what you billed, what you paid and how those eight minutes affect your margin.", 11, "wMJMlJfc0ME"], ["double-up", "Scheduling", "One visit. Two carers.", "Same time.", "Plan a double-up and see who can cover a gap without losing sight of the rest of the rota.", 14, "Ztgo1W4_578"]];
+ const cinema=document.getElementById('st-cinema');
+ const get=id=>document.getElementById('st-'+id);
+ const player=cinema.querySelector('video');
+ const tabs=[...document.querySelectorAll('[data-story]')];
+ const art=[...document.querySelectorAll('.st-art img')];
+ let current=0;
+ function selectStory(i){
+   current=i;
+   const [,name,title,sub,copy,secs,yt]=stories[i];
+   tabs.forEach((t,j)=>{
+     t.setAttribute('aria-pressed',String(i===j));
+     art[j].classList.toggle('selected',i===j);
+   });
+   get('text').innerHTML='<h2>'+title+'<br><em>'+sub+'</em></h2><p>'+copy+'</p>';
+   get('play').innerHTML='<span aria-hidden="true">▶︎</span> Watch film · 0:'+secs;
+   get('name').textContent=name;
+   get('alt').href='https://www.youtube.com/watch?v='+yt;
+   get('next').textContent=stories[(i+1)%4][1]+' →';
+   steps[i].open=true;
+ }
+ function watch(){
+   const slug=stories[current][0];
+   player.src='/video/films/heroes-'+slug+'.mp4';
+   player.poster=art[current].src;
+   if(!cinema.open)cinema.showModal();
+   player.play().catch(()=>{get('alt').textContent='Watch on YouTube ↗'});
+ }
+ tabs.forEach((t,i)=>t.onclick=()=>selectStory(i));
+ get('play').onclick=watch;
+ get('close').onclick=()=>cinema.close();
+ cinema.onclose=()=>player.pause();
+ get('next').onclick=()=>{selectStory((current+1)%4);watch()};
+ get('see').onclick=()=>steps[current].open=true;
+ get('product').onclick=()=>{cinema.close();steps[current].open=true;document.getElementById('agency-tour').scrollIntoView()};
+ player.onended=()=>get('product').focus();
+
  el('enlarge').onclick=()=>{
    const dialog=el('detail'), img=shots.find(shot=>!shot.hidden).cloneNode();
    img.loading='eager';
@@ -850,55 +952,7 @@ body.look-heroes .nav-toggle span{width:24px}
     <!-- ============================================
          CARE PLANNING
          ============================================ -->
-    <section class="showcase" id="care-planning" aria-labelledby="care-planning-heading">
-      <div class="container">
-        <div class="showcase-layout">
-          <div class="showcase-copy" data-reveal>
-            <span class="section-label">At the door</span>
-            <h2 id="care-planning-heading">Carers arrive knowing the person</h2>
-            <p class="lead">What someone can do, what they need, and the risks that matter, in a plan that can be read at the door. Reviews are dated, so you can show the plan is current.</p>
-            <ul class="showcase-points">
-              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>The person, in their own words</strong> — about me, daily living, health, communication and consent, where you have them.</span></li>
-              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>You can show the plan is current</strong> — what is published, what is still to record, and when the next review is due.</span></li>
-              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Medicines and risks travel with the plan</strong> — allergies, conditions and medication support, not a separate file.</span></li>
-              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>The structure matches your regulator</strong> — a plan can follow CQC, CIW, Care Inspectorate or RQIA, for the nation you work in.</span></li>
-            </ul>
-            <div class="showcase-actions">
-              <a href="features-care-planning.html" class="btn btn-primary">See care planning</a>
-            </div>
-          </div>
-          <div class="showcase-visual">
-            <div class="frame-stage" data-scroll-frame>
-              <figure class="frame-center shot">
-                <div class="still-loop" data-still-loop data-still-interval="5200">
-                  <div class="still-loop-frames">
-                    <img class="is-on" src="images/photos/care-plan-about-800.webp" srcset="images/photos/care-plan-about-800.webp 800w, images/photos/care-plan-about.webp 1400w" sizes="(max-width: 768px) 90vw, 520px" alt="Albert Hughes’s HomecareOS care plan, About me section, with what he can do himself and what he needs support with" width="1400" height="840" loading="lazy" decoding="async">
-                    <img src="images/photos/care-plan-overview-800.webp" srcset="images/photos/care-plan-overview-800.webp 800w, images/photos/care-plan-overview.webp 1400w" sizes="(max-width: 768px) 90vw, 520px" alt="HomecareOS care plan overview for Albert Hughes, with published sections, consent, allergies and the next review." width="1400" height="840" loading="lazy" decoding="async">
-                    <img src="images/photos/care-plan-health-800.webp" srcset="images/photos/care-plan-health-800.webp 800w, images/photos/care-plan-health.webp 1400w" sizes="(max-width: 768px) 90vw, 520px" alt="Health conditions section of Albert Hughes’s HomecareOS care plan, with allergies and medication support" width="1400" height="840" loading="lazy" decoding="async">
-                  </div>
-                  <button type="button" class="rota-video-toggle still-loop-toggle" hidden>Pause animation</button>
-                </div>
-                <figcaption>Care plan for Albert Hughes — About me, overview and health. Demo data.</figcaption>
-              </figure>
-              <figure class="frame-piece frame-piece--tl">
-                <img src="images/photos/care-plan-overview-800.webp" srcset="images/photos/care-plan-overview-800.webp 800w, images/photos/care-plan-overview.webp 1400w" sizes="(max-width: 768px) 40vw, 240px" alt="" width="1400" height="840" loading="lazy" decoding="async" aria-hidden="true">
-              </figure>
-              <figure class="frame-piece frame-piece--br">
-                <img src="images/photos/care-plan-health-800.webp" srcset="images/photos/care-plan-health-800.webp 800w, images/photos/care-plan-health.webp 1400w" sizes="(max-width: 768px) 40vw, 240px" alt="" width="1400" height="840" loading="lazy" decoding="async" aria-hidden="true">
-              </figure>
-              <figure class="frame-piece frame-piece--phone">
-                <img src="images/photos/observations-390.webp" srcset="images/photos/observations-390.webp 390w, images/photos/observations.webp 780w" sizes="(max-width: 768px) 80px, 120px" alt="HomecareOS carer app showing observations recorded on a home care visit." width="390" height="844" loading="lazy" decoding="async">
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         RECRUITMENT PORTAL (part of the plan)
-         ============================================ -->
-    <section class="showcase showcase-alt" id="recruitment" aria-labelledby="recruitment-heading">
+    <details class="st-more"><summary>Watch recruitment and cover finding in action <span>＋</span></summary><section class="showcase showcase-alt" id="recruitment" aria-labelledby="recruitment-heading">
       <div class="container container-wide">
         <div class="showcase-layout reverse showcase-recruit">
           <div class="showcase-copy" data-reveal>
@@ -938,103 +992,6 @@ body.look-heroes .nav-toggle span{width:24px}
     <!-- ============================================
          FAMILY PORTAL
          ============================================ -->
-    <section class="showcase" id="family-portal" aria-labelledby="family-heading">
-      <div class="container">
-        <div class="showcase-layout">
-          <div class="showcase-copy" data-reveal>
-            <span class="section-label">Families</span>
-            <h2 id="family-heading">Families reassured, without a call after every run</h2>
-            <p class="lead">They can see that a visit happened, who attended, and the notes you choose to share. You decide who is invited, so the office is not explaining the day on the phone.</p>
-            <ul class="showcase-points">
-              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>They can see the visit happened</strong> — the time, the carer who attended, and the notes you have chosen to share.</span></li>
-              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>You decide what they see</strong> — who is invited, what is visible, and whether a family member signs a visit off.</span></li>
-              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span><strong>Included in the plan</strong> — the family portal is part of HomecareOS.</span></li>
-            </ul>
-            <div class="showcase-actions">
-              <a href="features-family-portal.html" class="btn btn-primary">See the family portal</a>
-            </div>
-          </div>
-          <div class="showcase-visual">
-            <div class="frame-stage" data-scroll-frame>
-              <figure class="frame-center shot">
-                <div class="still-loop" data-still-loop data-still-interval="5000">
-                  <div class="still-loop-frames">
-                    <img class="is-on" src="images/photos/family-portal-access.webp" alt="HomecareOS family portal access settings, where the office invites relatives and controls what they can see" width="1400" height="840" loading="lazy" decoding="async">
-                    <img src="images/photos/family-portal-controls.webp" alt="HomecareOS settings for the family portal, including visit sign-off by family and how records outside a visit are shown" width="1400" height="840" loading="lazy" decoding="async">
-                  </div>
-                  <button type="button" class="rota-video-toggle still-loop-toggle" hidden>Pause animation</button>
-                </div>
-                <figcaption>You invite the family and set what they can see, including visit sign-off. Demo data.</figcaption>
-              </figure>
-              <figure class="frame-piece frame-piece--photo">
-                <img src="images/photos/family-elderly-tablet.webp" alt="A family gathered around a tablet at the kitchen table" width="800" height="533" loading="lazy" decoding="async">
-              </figure>
-              <figure class="frame-piece frame-piece--tr">
-                <img src="images/photos/messaging-390.webp" srcset="images/photos/messaging-390.webp 390w, images/photos/messaging.webp 780w" sizes="(max-width: 768px) 80px, 120px" alt="HomecareOS carer app messages between the carer and the office." width="390" height="844" loading="lazy" decoding="async">
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         OTHER MODULES
-         ============================================ -->
-    <section class="modules" id="modules" aria-labelledby="modules-heading">
-      <div class="container">
-        <div class="modules-head" data-reveal>
-          <span class="section-label">The rest of the day</span>
-          <h2 id="modules-heading">Fewer missed visits, and the office can see the day</h2>
-          <p>Medicines signed, a late run spotted, invoices started from the visits. The screens use demo data, and each one is in the product today.</p>
-        </div>
-        <div class="module-grid">
-          <a class="module-card" href="features-scheduling.html" data-reveal>
-            <img src="images/photos/rota.webp" srcset="images/photos/rota-800.webp 800w, images/photos/rota.webp 1400w" sizes="(max-width: 768px) 90vw, 640px" alt="HomecareOS day rota for Friday 13 November, with visits on each carer’s row" width="1400" height="840" loading="lazy" decoding="async">
-            <div class="module-body">
-              <h3>The day is already on the rota</h3>
-              <p>A day or week view of every visit, with cover found in a few taps when someone calls in sick.</p>
-            </div>
-          </a>
-          <a class="module-card" href="features-emar.html" data-reveal data-reveal-delay="80">
-            <img src="images/photos/app-emar-chart.webp" alt="HomecareOS eMAR chart for Gladys Thomas, showing planned and given doses" width="1400" height="840" loading="lazy" decoding="async">
-            <div class="module-body">
-              <h3>Medicines signed at the visit</h3>
-              <p>The medication chart sits on the same person as the care plan, and carers update it at the door.</p>
-            </div>
-          </a>
-          <a class="module-card" href="features-scheduling.html" data-reveal data-reveal-delay="120">
-            <img src="images/photos/mapping.webp" alt="HomecareOS live visit map, with carer locations around Worcester" width="1400" height="840" loading="lazy" decoding="async">
-            <div class="module-body">
-              <h3>A late visit, spotted in time</h3>
-              <p>Where carers are, on a map of the area, so a late run is visible while you can still act.</p>
-            </div>
-          </a>
-          <a class="module-card" href="features-mobile-app.html" data-reveal>
-            <img src="images/photos/visits.webp" alt="HomecareOS carer app, showing today’s visits on a phone" width="390" height="844" loading="lazy" decoding="async">
-            <div class="module-body">
-              <h3>The visit finished, even with no signal</h3>
-              <p>Check in and out, read the plan, record notes and medicines. It syncs when the signal is back.</p>
-            </div>
-          </a>
-          <a class="module-card" href="features-compliance.html" data-reveal data-reveal-delay="80">
-            <img src="images/photos/compliance.webp" alt="HomecareOS Quality overview, with audits, incidents and safeguarding" width="1400" height="840" loading="lazy" decoding="async">
-            <div class="module-body">
-              <h3>No pack to build the night before</h3>
-              <p>Audits, incidents, complaints and safeguarding already in one place.</p>
-            </div>
-          </a>
-          <a class="module-card" href="features-finance.html" data-reveal data-reveal-delay="120">
-            <img src="images/photos/app-finance-overview.webp" alt="HomecareOS Money overview, with invoices and care costs" width="1400" height="840" loading="lazy" decoding="async">
-            <div class="module-body">
-              <h3>Invoices out, from the visits that happened</h3>
-              <p>Invoices, pay exports, and a view of care cost and margin, from the visits you already ran.</p>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="cover-finder" aria-labelledby="cover-heading">
       <div class="container">
         <div class="feature-hero rota-cover-hero" data-reveal>
@@ -1071,137 +1028,7 @@ body.look-heroes .nav-toggle span{width:24px}
     <!-- ============================================
          A DAY THAT HOLDS (Phase 3)
          ============================================ -->
-    <section class="day-holds" id="a-care-day" aria-labelledby="day-holds-heading">
-      <div class="container day-holds-head" data-reveal>
-        <span class="section-label">A day with HomecareOS</span>
-        <h2 id="day-holds-heading">From the first visit to a quiet evening</h2>
-        <p class="lead">A settled rota at 07:00, cover found by mid-morning, pay already in by 17:00, and a quiet on-call at 22:00. The screens use demo data.</p>
-      </div>
-      <div class="day-holds-track" data-day-holds>
-        <div class="day-holds-panel">
-          <div class="day-holds-inner container">
-            <div class="day-rail" role="list" aria-label="Time of day">
-              <span class="day-rail-progress" aria-hidden="true"></span>
-              <button type="button" class="day-rail-tick is-on" role="listitem" data-beat="0" aria-current="step">
-                <span class="day-rail-dot" aria-hidden="true"></span>
-                <span class="day-rail-time">07:00</span>
-              </button>
-              <button type="button" class="day-rail-tick" role="listitem" data-beat="1" aria-current="false">
-                <span class="day-rail-dot" aria-hidden="true"></span>
-                <span class="day-rail-time">08:30</span>
-              </button>
-              <button type="button" class="day-rail-tick" role="listitem" data-beat="2" aria-current="false">
-                <span class="day-rail-dot" aria-hidden="true"></span>
-                <span class="day-rail-time">10:00</span>
-              </button>
-              <button type="button" class="day-rail-tick" role="listitem" data-beat="3" aria-current="false">
-                <span class="day-rail-dot" aria-hidden="true"></span>
-                <span class="day-rail-time">13:00</span>
-              </button>
-              <button type="button" class="day-rail-tick" role="listitem" data-beat="4" aria-current="false">
-                <span class="day-rail-dot" aria-hidden="true"></span>
-                <span class="day-rail-time">17:00</span>
-              </button>
-              <button type="button" class="day-rail-tick" role="listitem" data-beat="5" aria-current="false">
-                <span class="day-rail-dot" aria-hidden="true"></span>
-                <span class="day-rail-time">22:00</span>
-              </button>
-            </div>
-            <div class="day-beats">
-              <article class="day-beat is-on" data-beat="0">
-                <div class="day-beat-copy">
-                  <p class="day-beat-kicker">07:00</p>
-                  <h3>The rota is already settled.</h3>
-                  <p>Every visit is already on a carer’s row, before the first door of the day.</p>
-                </div>
-                <div class="day-beat-visual">
-                  <figure class="day-shot">
-                    <img data-src="images/photos/rota-800.webp" data-srcset="images/photos/rota-800.webp 800w, images/photos/rota.webp 1400w" sizes="(max-width: 768px) 90vw, 620px" alt="HomecareOS day rota, with visits arranged on each carer’s row. Demo data." width="1400" height="840" decoding="async">
-                    <figcaption>The day’s visits, already on the rota. Demo data.</figcaption>
-                  </figure>
-                </div>
-              </article>
-              <article class="day-beat" data-beat="1">
-                <div class="day-beat-copy">
-                  <p class="day-beat-kicker">08:30</p>
-                  <h3>The first visit is verified.</h3>
-                  <p>Priya checks in at the door, and the office can see the visit is underway — no call to confirm.</p>
-                </div>
-                <div class="day-beat-visual">
-                  <figure class="day-shot day-shot--phone">
-                    <img data-src="images/photos/observations-390.webp" data-srcset="images/photos/observations-390.webp 390w, images/photos/observations.webp 780w" sizes="(max-width: 768px) 60vw, 260px" alt="HomecareOS carer app visit screen, with Check In, Tasks and Medications. Demo data." width="390" height="844" decoding="async">
-                    <figcaption>Check-in at the door, on the carer app. Demo data.</figcaption>
-                  </figure>
-                </div>
-              </article>
-              <article class="day-beat" data-beat="2">
-                <div class="day-beat-copy">
-                  <p class="day-beat-kicker">10:00</p>
-                  <h3>A gap is covered, and Priya accepts.</h3>
-                  <p>A visit needs cover. Cover Finder ranks who can take it, Priya accepts, and her row updates.</p>
-                </div>
-                <div class="day-beat-visual">
-                  <figure class="day-shot">
-                    <img data-src="images/photos/tablet-rota-poster-800.webp" data-srcset="images/photos/tablet-rota-poster-800.webp 800w, images/photos/tablet-rota-poster.webp 1600w" sizes="(max-width: 768px) 90vw, 620px" alt="The HomecareOS rota on a tablet, with one unallocated visit waiting for cover. Demo data." width="1600" height="1040" decoding="async">
-                    <figcaption>Cover Finder, with Priya accepted. Demo data.</figcaption>
-                  </figure>
-                </div>
-              </article>
-              <article class="day-beat" data-beat="3">
-                <div class="day-beat-copy">
-                  <p class="day-beat-kicker">13:00</p>
-                  <h3>Medication is signed, and the family can see the visit.</h3>
-                  <p>eMAR is recorded on the visit, and the family sees that it happened, without a phone call at the end of the run.</p>
-                </div>
-                <div class="day-beat-visual">
-                  <figure class="day-shot">
-                    <img data-src="images/photos/app-emar-chart-800.webp" data-srcset="images/photos/app-emar-chart-800.webp 800w, images/photos/app-emar-chart.webp 1400w" sizes="(max-width: 768px) 90vw, 620px" alt="HomecareOS eMAR chart for Gladys Thomas, showing planned and given doses. Demo data." width="1400" height="840" decoding="async">
-                    <figcaption>eMAR, signed on the visit. Demo data.</figcaption>
-                  </figure>
-                  <figure class="day-shot day-shot--support day-shot--tl">
-                    <img data-src="images/photos/family-elderly-tablet.webp" alt="A family gathered around a tablet at the kitchen table" width="800" height="533" decoding="async">
-                  </figure>
-                </div>
-              </article>
-              <article class="day-beat" data-beat="4">
-                <div class="day-beat-copy">
-                  <p class="day-beat-kicker">17:00</p>
-                  <h3>Timesheets and pay are already in.</h3>
-                  <p>The day’s hours are already on the timesheet, and carers can see projected pay, so the office is not typing it in tonight.</p>
-                </div>
-                <div class="day-beat-visual">
-                  <figure class="day-shot">
-                    <img data-src="images/photos/app-finance-overview-800.webp" data-srcset="images/photos/app-finance-overview-800.webp 800w, images/photos/app-finance-overview.webp 1400w" sizes="(max-width: 768px) 90vw, 620px" alt="HomecareOS Money overview, with the day’s finances in one place. Demo data." width="1400" height="840" decoding="async">
-                    <figcaption>Money overview, with the day already in. Demo data.</figcaption>
-                  </figure>
-                  <figure class="day-shot day-shot--support day-shot--support-phone day-shot--br">
-                    <img data-src="images/photos/pay-390.webp" data-srcset="images/photos/pay-390.webp 390w, images/photos/pay.webp 780w" sizes="120px" alt="HomecareOS carer pay dashboard showing projected earnings. Demo data." width="390" height="844" decoding="async">
-                  </figure>
-                </div>
-              </article>
-              <article class="day-beat" data-beat="5">
-                <div class="day-beat-copy">
-                  <p class="day-beat-kicker">22:00</p>
-                  <h3>On-call is quiet, and the day is recorded.</h3>
-                  <p>What’s still open is visible on Today. The rest of the day is already written up.</p>
-                </div>
-                <div class="day-beat-visual">
-                  <figure class="day-shot">
-                    <img data-src="images/photos/dashboard-800.webp" data-srcset="images/photos/dashboard-800.webp 800w, images/photos/dashboard.webp 1400w" sizes="(max-width: 768px) 90vw, 620px" alt="The HomecareOS Today screen, showing today’s visits, late visits and what needs cover. Demo data." width="1400" height="840" decoding="async">
-                    <figcaption>Today, at the end of the day. Demo data.</figcaption>
-                  </figure>
-                </div>
-              </article>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         5. HOW IT WORKS — scroll-driven slides
-         ============================================ -->
-    <section class="section go-live" id="how-it-works" aria-labelledby="how-heading" data-go-live>
+    </details><section class="section go-live" id="how-it-works" aria-labelledby="how-heading" data-go-live>
       <div class="go-live-pin">
         <div class="go-live-sticky">
           <div class="go-live-chrome">
@@ -1329,180 +1156,6 @@ body.look-heroes .nav-toggle span{width:24px}
     <!-- ============================================
          5b. APP SHOWCASE — laptop and phone
          ============================================ -->
-    <section class="section desktop-gallery-section" aria-label="Platform screenshots">
-      <div class="container container-wide">
-        <div class="section-header" data-reveal>
-          <span class="section-label">THE OFFICE AND THE DOOR</span>
-          <h2>The office and the carer, looking at the same day</h2>
-          <p>What you see at the desk, and what the carer sees on the phone. Pick a moment, or let it play.</p>
-        </div>
-        <div class="desktop-gallery-track desk-stage">
-          <div class="desk-copy">
-            <div class="desktop-gallery-info">
-              <div class="desktop-gallery-slide active" data-index="0">
-                <h3>The morning is already clear</h3>
-                <p>Today’s visits, who is out, what is late, and where compliance stands. The dashboard, before the first call.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="1">
-                <h3>A visit moved, and the day still holds</h3>
-                <p>Every carer, every visit and every travel gap on one grid. Move a visit, and a clash is flagged before you save it.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="2">
-                <h3>You can see who is running late</h3>
-                <p>Carers on a map of the day, with the run you can move through, so a late visit is visible while you can still act.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="3">
-                <h3>DBS and training, before they lapse</h3>
-                <p>Role, contact, DBS expiry and contracted hours in one list, so a check does not run out unnoticed.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="4">
-                <h3>Ready if the regulator called</h3>
-                <p>Training, the self-assessment, notifications, complaints, safeguarding, audits and incidents, in one place for CQC and the other UK regulators.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="5">
-                <h3>The person, known at the door</h3>
-                <p>What someone can do, what they need, and the reviews that keep the plan current. Carers read it on the visit.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="6">
-                <h3>The dose recorded where it was given</h3>
-                <p>The medication chart sits on the same record as the care plan, so what is prescribed is what carers record at the visit.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="7">
-                <h3>A new carer, with the file already open</h3>
-                <p>The recruitment portal is part of the plan. From invite to hire, documents and checks stay on one pipeline.</p>
-              </div>
-              <div class="desktop-gallery-slide" data-index="8">
-                <h3>Invoices out, not a Sunday-night job</h3>
-                <p>Invoices and care costs from the visits you already ran.</p>
-              </div>
-            </div>
-            <div class="desktop-gallery-nav desk-nav" role="tablist" aria-label="Platform screens">
-              <button type="button" class="desktop-gallery-tab active" role="tab" aria-selected="true" data-index="0">Dashboard</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="1">Rota</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="2">Flow Map</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="3">Carers</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="4">Compliance</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="5">Care plan</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="6">eMAR</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="7">Recruitment</button>
-              <button type="button" class="desktop-gallery-tab" role="tab" aria-selected="false" data-index="8">Money</button>
-            </div>
-          </div>
-          <div class="desk-devices">
-            <figure class="desk-laptop">
-              <div class="desktop-gallery-screen desk-screen">
-                <button type="button" class="rota-video-toggle gallery-loop-toggle" hidden>Pause animation</button>
-                <div class="desktop-gallery-images">
-                  <img src="images/photos/dashboard.webp" srcset="images/photos/dashboard-800.webp 800w, images/photos/dashboard.webp 1400w" sizes="(max-width: 860px) 100vw, 860px" alt="HomecareOS dashboard with today's visits, stats and compliance" class="desktop-gallery-img active" data-index="0" width="1400" height="840" decoding="async">
-                  <img src="images/photos/rota.webp" srcset="images/photos/rota-800.webp 800w, images/photos/rota.webp 1400w" sizes="(max-width: 860px) 100vw, 860px" alt="HomecareOS rota grid with drag-and-drop scheduling" class="desktop-gallery-img" data-index="1" width="1400" height="840" decoding="async" aria-hidden="true">
-                  <img src="images/photos/mapping.webp" alt="Visit Flow Map with live carer locations" class="desktop-gallery-img" data-index="2" width="1400" height="840" decoding="async" aria-hidden="true">
-                  <img src="images/photos/carers.webp" alt="Carers list with staff details and DBS tracking" class="desktop-gallery-img" data-index="3" width="1400" height="840" decoding="async" aria-hidden="true">
-                  <img src="images/photos/compliance.webp" alt="The new HomecareOS Quality overview with audits, incidents and safeguarding" class="desktop-gallery-img" data-index="4" width="1400" height="840" decoding="async" aria-hidden="true">
-                  <img src="images/photos/care-plan-about.webp" srcset="images/photos/care-plan-about-800.webp 800w, images/photos/care-plan-about.webp 1400w" sizes="(max-width: 860px) 100vw, 860px" alt="Albert Hughes’s HomecareOS care plan, About me section" class="desktop-gallery-img" data-index="5" width="1400" height="840" decoding="async" aria-hidden="true">
-                  <img src="images/photos/app-emar-chart.webp" alt="HomecareOS eMAR chart for Gladys Thomas" class="desktop-gallery-img" data-index="6" width="1400" height="840" decoding="async" aria-hidden="true">
-                  <img src="images/photos/recruitment-pipeline.webp" alt="HomecareOS recruitment pipeline from application to onboarding" class="desktop-gallery-img" data-index="7" width="1400" height="840" decoding="async" aria-hidden="true">
-                  <img src="images/photos/app-finance-overview.webp" alt="HomecareOS Money overview" class="desktop-gallery-img" data-index="8" width="1400" height="840" decoding="async" aria-hidden="true">
-                </div>
-              </div>
-            </figure>
-            <figure class="desk-phone">
-              <img class="desk-phone-shot is-on" alt="" data-callout="Today’s visits, on the carer’s phone" src="images/photos/visits-390.webp" srcset="images/photos/visits-390.webp 390w, images/photos/visits.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="Check-in and notes, at the door" src="images/photos/observations-390.webp" srcset="images/photos/observations-390.webp 390w, images/photos/observations.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="Messages with the office, from the run" src="images/photos/messaging-390.webp" srcset="images/photos/messaging-390.webp 390w, images/photos/messaging.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="The same carers, with the day on their phone" src="images/photos/visits-390.webp" srcset="images/photos/visits-390.webp 390w, images/photos/visits.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="What was recorded on the visit" src="images/photos/observations-390.webp" srcset="images/photos/observations-390.webp 390w, images/photos/observations.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="The plan, in the carer’s hand at the door" src="images/photos/observations-390.webp" srcset="images/photos/observations-390.webp 390w, images/photos/observations.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="Medication recorded on the visit" src="images/photos/emar-phone-390.webp" srcset="images/photos/emar-phone-390.webp 390w, images/photos/emar-phone.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="Hired carers open the same app" src="images/photos/visits-390.webp" srcset="images/photos/visits-390.webp 390w, images/photos/visits.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-              <img class="desk-phone-shot" alt="" aria-hidden="true" data-callout="Projected pay, on the carer’s phone" src="images/photos/pay-390.webp" srcset="images/photos/pay-390.webp 390w, images/photos/pay.webp 780w" sizes="200px" width="390" height="844" decoding="async">
-            </figure>
-            <p class="desk-callout"><span data-desk-callout>Today’s visits, on the carer’s phone</span></p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         MOBILE APP SECTION
-         ============================================ -->
-    <section class="section section-gray" id="mobile-app" aria-labelledby="mobile-heading">
-      <div class="container">
-        <div class="feature-grid">
-          <div class="feature-content" data-reveal>
-            <span class="section-label">ON THE ROUND</span>
-            <h2 id="mobile-heading">The visit gets done, even with no signal</h2>
-            <p>Carers have the plan, the notes and the medicines on the phone. The office hears if a visit is late. iOS and Android.</p>
-            <div class="mobile-features-grid">
-              <div class="mobile-feature-card">
-                <div class="mobile-feature-icon">
-                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
-                </div>
-                <h3>Logged, with no signal</h3>
-                <p>Check in, write the notes and record the MAR. It syncs when the phone is back online.</p>
-              </div>
-              <div class="mobile-feature-card">
-                <div class="mobile-feature-icon">
-                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
-                </div>
-                <h3>The office hears about a late visit</h3>
-                <p>Late visits, a changed time, and a new assignment, on the carer’s phone.</p>
-              </div>
-              <div class="mobile-feature-card">
-                <div class="mobile-feature-icon">
-                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                </div>
-                <h3>A check-in you can show</h3>
-                <p>The time and the place of the visit, without a paper timesheet.</p>
-              </div>
-              <div class="mobile-feature-card">
-                <div class="mobile-feature-icon">
-                  <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-                </div>
-                <h3>Carers can see what they will be paid</h3>
-                <p>Projected pay, payslips and mileage, on the phone.</p>
-              </div>
-            </div>
-            <div class="app-store-badges">
-              <a href="https://apps.apple.com/gb/app/homecareos-carer/id6763616793" class="app-store-badge" rel="noopener" aria-label="Download HomecareOS Carer on the App Store">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-                <div>
-                  <span class="app-store-label">Download on the</span>
-                  <span class="app-store-name">App Store</span>
-                </div>
-              </a>
-              <a href="https://play.google.com/store/apps/details?id=com.psychemeta.homecareos.carer" class="app-store-badge" rel="noopener" aria-label="Get HomecareOS Carer on Google Play">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.49c.17.08.38.12.59.08.18-.04.35-.13.49-.26l10.41-6.01-2.93-2.93L3.18 23.49zM1.55 2.22C1.2 2.58 1 3.14 1 3.87v16.26c0 .73.2 1.29.55 1.65l.08.08 9.11-9.11v-.21L1.63 2.14l-.08.08zM20.16 11.5l-3.26-1.88-3.21 3.21 3.21 3.21 3.27-1.89c.93-.53.93-1.38 0-1.91v-.74zM4.56.55l11.85 6.84 2.93-2.93L4.93.14c-.14-.13-.31-.22-.49-.26-.21-.04-.42 0-.59.08L4.56.55z"/></svg>
-                <div>
-                  <span class="app-store-label">Get it on</span>
-                  <span class="app-store-name">Google Play</span>
-                </div>
-              </a>
-            </div>
-          </div>
-          <div class="feature-image feature-image-phone">
-            <div class="phone-cluster frame-stage" data-scroll-frame>
-              <figure class="frame-piece frame-piece--phone frame-piece--phone-left">
-                <img src="images/photos/observations-390.webp" srcset="images/photos/observations-390.webp 1x, images/photos/observations.webp 2x" alt="HomecareOS carer app, observations on a visit" width="390" height="844" loading="lazy" decoding="async">
-              </figure>
-              <figure class="frame-center-phone">
-                <img src="images/photos/visits-390.webp" srcset="images/photos/visits-390.webp 1x, images/photos/visits.webp 2x" alt="HomecareOS carer app, today’s visits schedule" width="390" height="844" loading="lazy" decoding="async">
-              </figure>
-              <figure class="frame-piece frame-piece--phone frame-piece--phone-right">
-                <img src="images/photos/emar-phone-390.webp" srcset="images/photos/emar-phone-390.webp 1x, images/photos/emar-phone.webp 2x" alt="HomecareOS carer app, medication record on a visit" width="390" height="844" loading="lazy" decoding="async">
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         TRUSTPILOT REVIEWS
-         All three Trustpilot reviews as of 17 November 2026,
-         quoted verbatim. Update this block when the Trustpilot
-         profile changes, or replace it with a live review TrustBox
-         if the business plan allows one.
-         ============================================ -->
     <section class="section" id="trustpilot-reviews" aria-labelledby="trustpilot-heading">
       <div class="container">
         <div class="section-header" data-reveal>
@@ -1591,85 +1244,13 @@ body.look-heroes .nav-toggle span{width:24px}
     <!-- ============================================
          6. TESTIMONIALS
          ============================================ -->
-    <section class="section section-gray" id="testimonials" aria-labelledby="testimonials-heading">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="section-label">IN THEIR WORDS</span>
-          <h2 id="testimonials-heading">Notes from people who use HomecareOS</h2>
-          <p>Owners, managers and carers, in their own words.</p>
-        </div>
-        <div class="card-grid card-grid-3">
-          <div class="card testimonial-card" data-reveal data-reveal-delay="0">
-            <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-            </div>
-            <blockquote class="testimonial-quote">
-              <p>"HomecareOS has so many features, but for us the care plans was a huge improvement over manually typing everything. Profit/Loss reports were a big help to ensure we are looking at every possible angle for our finances."</p>
-            </blockquote>
-            <div class="testimonial-author">
-              <div>
-                <strong>Queenta</strong>
-                <span>Agency Owner</span>
-              </div>
-            </div>
-          </div>
-          <div class="card testimonial-card" data-reveal data-reveal-delay="100">
-            <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-            </div>
-            <blockquote class="testimonial-quote">
-              <p>"HomecareOS has made the agency run so much smoother. In our office the heads up display works wonders to keep the team informed and the real-time alerts have been a huge blessing."</p>
-            </blockquote>
-            <div class="testimonial-author">
-              <div>
-                <strong>Leslie</strong>
-                <span>Manager</span>
-              </div>
-            </div>
-          </div>
-          <div class="card testimonial-card" data-reveal data-reveal-delay="200">
-            <div class="testimonial-stars" role="img" aria-label="5 out of 5 stars">
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-              <svg width="18" height="18" fill="#E8A14A" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
-            </div>
-            <blockquote class="testimonial-quote">
-              <p>"The mobile app is easy to use and now I can book holidays and get alerted to this straight away. The pay section allows me to be in control with personal finances and even makes me want to do more work so I can see it increase."</p>
-            </blockquote>
-            <div class="testimonial-author">
-              <div>
-                <strong>Sarah</strong>
-                <span>Carer</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         7. ABOUT / CREDIBILITY
-         ============================================ -->
     <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container">
         <div class="feature-grid feature-grid-reverse">
           <div class="feature-content" data-reveal>
             <span class="section-label">WHO MADE IT</span>
             <h2 id="about-heading">Built by someone who has sat in the office</h2>
-            <p>HomecareOS was created by Philip Martin, who brings over 13 years of hands-on experience in home care software and operations. Having worked alongside agencies of all sizes, Philip understands the real challenges you face every day.</p>
-            <p>That is why it is built for UK home care, not adapted from a generic tool: CQC, CIW, the Care Inspectorate and RQIA, local authority reporting, and the way a visit actually runs.</p>
-            <p>The team puts that care-sector experience next to the software, so the day in the product matches the day in the agency.</p>
-            <a href="about.html" class="btn btn-outline">Learn More About Us</a>
+            <p>Philip Martin brings over 13 years in home care software and operations to HomecareOS. Our team builds for UK agencies and the four national regulators.</p><a href="/about.html" class="btn btn-outline">Meet the team</a> <a href="/roadmap.html" class="btn btn-outline">See what we’re building</a>
           </div>
           <div class="feature-image" data-reveal>
             <img src="images/photos/carer-helping-elderly-man.webp" alt="Carer providing compassionate support to an elderly gentleman at home" width="700" height="500" loading="lazy" decoding="async">
