@@ -208,7 +208,7 @@
     .feature-hero.rota-cover-hero{grid-template-columns:5fr 7fr;padding:0}
     @media (max-width:1024px){.feature-hero.rota-cover-hero{grid-template-columns:1fr;gap:32px}}
   </style>
-</head>
+<link rel="stylesheet" href="/journeys.css?v=20261216"><script defer src="/js/journeys.js?v=20261216"></script></head>
 <body class="look-heroes">
 
   <!-- Skip Link -->
@@ -335,19 +335,22 @@
   <main id="main-content" tabindex="-1">
 
     <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="features.html">Features</a>
-          <span aria-hidden="true">/</span>
-          <span class="current" aria-current="page">Scheduling & Rota</span>
-        </nav>
-        <h1>Care rota and scheduling software for domiciliary care</h1>
-        <p>Care rota software for UK home care agencies, the home of the HomecareOS rota. Repeating visits roll forward automatically. Coordinators see the week, move visits, and send uncovered calls to the <a href="features-ai-rota.html">rota cover finder</a>. For the method rather than the product, see <a href="blog/how-to-build-a-home-care-rota.html">how to build a home care rota</a>.</p>
-      </div>
-    </header>
+    <div class="jr" data-topic="scheduling">
+<nav aria-label="Product journeys" class="jr-nav"><div class="jr-wrap"><a href="/features.html">All features ↗</a><a href="/features-compliance.html" data-tab="0" >Compliance</a><a href="/features-recruitment.html" data-tab="1" >People</a><a href="/features-finance.html" data-tab="2" >Profit</a><a href="/features-scheduling.html" data-tab="3" aria-current="page">Scheduling</a></div></nav>
+<header class="jr-hero"><div class="jr-wrap jr-grid"><div>
+<h1>Care rota and scheduling software for domiciliary care</h1>
+<h2>A sick call at 6:58.<br><em>Who can cover?</em></h2>
+<p>Look at travel time, continuity and available hours together. Your coordinator chooses who covers the visit.</p>
+<div class="jr-buttons"><button class="jr-watch" type="button">Watch 14 seconds ↗</button><a href="/booking.html">Plan a rota with us →</a></div>
+</div><div class="jr-card"><div class="jr-top"><span>04 / 04 &nbsp; Scheduling</span>Fictional example</div><div class="jr-title">08:30 · Morning visit</div><div class="jr-line">30 minutes · Two available, qualified carers</div>
+<div class="jr-options"><button type="button" aria-pressed="true">Asha M. <b>12 min away</b><small>6 previous visits · 3 contract hours left</small></button><button type="button" aria-pressed="false">Jo L. <b>5 min away</b><small>1 previous visit · 5 contract hours left</small></button></div>
+<div class="jr-note" role="status">Asha knows the person best. Allow seven more minutes for travel.</div>
+<button type="button" class="jr-go">Choose Asha for this visit →</button></div></div></header>
+<dialog aria-label="Scheduling film"><form method="dialog"><button>Close ×</button></form><video controls playsinline preload="none" data-media="/video/films/heroes-double-up.mp4" poster="/images/video/heroes-double-up.webp"></video></dialog>
+<section class="jr-wrap jr-grid jr-proof"><div><div class="jr-label">Inside HomecareOS</div><h2>Visit rota</h2><details><summary>Does Cover Finder assign a carer automatically?</summary><p>Your coordinator reviews the suggestions and applies the assignment.</p></details><details><summary>Why might the nearest carer rank below another?</summary><p>Travel is one factor. Continuity, availability, qualifications and remaining contract hours also matter.</p></details><div class="jr-links"><a href="/features-ai-rota.html">Explore Cover Finder</a><a href="/blog/how-to-build-a-home-care-rota.html">Build a home care rota</a></div></div>
+<button type="button" class="jr-picture" aria-label="Enlarge Visit rota"><img alt="HomecareOS Visit rota" src="/images/photos/rota-800.webp" loading="lazy"><span>View full screen ↗</span></button></section>
+<dialog aria-label="Visit rota"><form method="dialog"><button>Close ×</button></form><div class="jr-zoom"></div></dialog>
+</div>
 
     <!-- Audience disambiguation: home care vs care homes -->
     <div class="audience-callout-wrap">
@@ -363,7 +366,7 @@
         <div class="feature-hero" data-reveal>
           <div class="feature-hero-content">
             <span class="label">SCHEDULING & ROTA</span>
-            <h2>The Home Care Rota Where Nothing Drops Silently</h2>
+            <h2>Track unallocated visits</h2>
             <p>The visual drag-and-drop rota gives coordinators complete control over every visit, every carer, and every hour of the day. See availability at a glance, move visits in seconds, and let the system handle the complexity of travel times, contract hours, and regulatory constraints, so you can focus on delivering outstanding care. Travel between visits gets its own tools too, see our <a href="features-route-planning.html">route planning and mapping features</a>. And if you're building your first schedule from scratch, our step-by-step guide on <a href="blog/how-to-build-a-home-care-rota.html">how to build a home care rota</a> walks through the whole process.</p>
           </div>
           <div class="feature-hero-visual has-screenshot">
