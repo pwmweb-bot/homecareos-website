@@ -629,7 +629,7 @@ body.look-heroes .owner .pk-brand h2{text-align:left;color:white;font-size:clamp
 .pk-brand .o-wrap>div:first-child p,.owner .pk-brand a{color:#dbf3b8}
 .pk-brand .o-wrap>div+div p{font-size:clamp(17px,1.6vw,22px);margin-bottom:24px}
 @media(min-height:601px) and (prefers-reduced-motion:no-preference){
-.pocket.pk-ready{height:210svh}
+.pocket.pk-ready{height:225svh}
 .pk-ready .pk-stage{position:sticky;top:72px;height:calc(100svh - 72px)}
 }
 @media(max-width:719px){
@@ -789,6 +789,24 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
 }
 @media(max-width:960px){#one-visit .o-wrap{display:block}.join-demo{margin-top:34px}}
 @media(max-width:530px){.join-board{padding:14px}.join-card{padding:10px;font-size:13px}.join-top strong{font-size:15px}.join-top{font-size:12px}.join-card b{font-size:15px}#one-visit button{font-size:13px;padding:10px}.join-result{font-size:16px}}
+</style><style>
+.pk-switch[inert]{visibility:hidden}
+.pk-controls{display:grid;place-items:center;width:100%}
+.pk-controls>*{grid-area:1/1}
+.owner .pk-skip{border:1px solid #a4bcb1;background:#fffdfa;color:#2f5b4c;font-weight:700;border-radius:40px;padding:10px 20px;font-size:15px;z-index:1}
+.owner .pk-skip:hover{background:#e4ede8}
+.owner .pk-skip[hidden]{display:none}
+.pk-items li{padding:0;gap:0;overflow:hidden;border:0;background:#fffdfa;box-sizing:border-box}
+.pk-items li span{padding-left:12px}
+.pk-items li svg{flex:none;box-sizing:border-box}
+.pk-items{pointer-events:none}
+.pk-stage .pk-canvas{overflow:visible}
+.pk-stage{overflow:clip}
+.pk-device img{opacity:var(--screen,1)}
+.pk-device{background:#f4f0ea}
+@media(max-width:719px){.pk-items li span{padding-left:6px}}
+@media(max-width:359px){.pk-items li{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.pk-ready .pk-switch{transition:none}}
 </style></head>
 <body class="look-heroes">
 
@@ -980,7 +998,7 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
 </details><section class="pocket" id="mobile-app" aria-labelledby="p-title">
 <div class="pk-stage"><div class="pk-intro"><p>THE HOMECAREOS CARER APP</p>
 <h2 id="p-title">Six jobs. <em>One pocket.</em></h2></div>
-<div class="pk-canvas"><div class="pk-device"><img src="/images/photos/observations-390.webp" loading="lazy" alt="HomecareOS Visit check-in" ><img src="/images/photos/emar-phone-390.webp" loading="lazy" alt="HomecareOS Medication" hidden><img src="/images/photos/obs-390.webp" loading="lazy" alt="HomecareOS Observations" hidden><img src="/images/photos/bodymap-390.webp" loading="lazy" alt="HomecareOS Body maps" hidden><img src="/images/photos/messaging-390.webp" loading="lazy" alt="HomecareOS Messages" hidden><img src="/images/photos/pay-390.webp" loading="lazy" alt="HomecareOS Projected pay" hidden></div><ul class="pk-items"><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Visit check-in</li><li style="--tone:#9a5a3c"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>Medication</li><li style="--tone:#4f6690"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>Observations</li><li style="--tone:#8a4a6f"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="5" r="1"/><path d="m9 20 3-6 3 6"/><path d="m6 8 6 2 6-2"/><path d="M12 10v4"/></svg>Body maps</li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Messages</li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>Projected pay</li></ul></div><div class="pk-switch" role="group" aria-label="Explore carer app screens"><button type="button" aria-pressed="true">Visit check-in</button><button type="button" aria-pressed="false">Medication</button><button type="button" aria-pressed="false">Observations</button><button type="button" aria-pressed="false">Body maps</button><button type="button" aria-pressed="false">Messages</button><button type="button" aria-pressed="false">Projected pay</button></div><a href="/features-mobile-app.html#visit-example">Try a visit ↗</a></div></section>
+<div class="pk-canvas"><div class="pk-device"><img src="/images/photos/observations-390.webp" loading="lazy" alt="HomecareOS Visit check-in" ><img src="/images/photos/emar-phone-390.webp" loading="lazy" alt="HomecareOS Medication" hidden><img src="/images/photos/obs-390.webp" loading="lazy" alt="HomecareOS Observations" hidden><img src="/images/photos/bodymap-390.webp" loading="lazy" alt="HomecareOS Body maps" hidden><img src="/images/photos/messaging-390.webp" loading="lazy" alt="HomecareOS Messages" hidden><img src="/images/photos/pay-390.webp" loading="lazy" alt="HomecareOS Projected pay" hidden></div><ul class="pk-items"><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span>Visit check-in</span></li><li style="--tone:#9a5a3c"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg><span>Medication</span></li><li style="--tone:#4f6690"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg><span>Observations</span></li><li style="--tone:#8a4a6f"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="5" r="1"/><path d="m9 20 3-6 3 6"/><path d="m6 8 6 2 6-2"/><path d="M12 10v4"/></svg><span>Body maps</span></li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Messages</span></li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg><span>Projected pay</span></li></ul></div><div class="pk-controls"><button hidden class="pk-skip" type="button">Bring them together ↓</button><div class="pk-switch" role="group" aria-label="Explore carer app screens"><button type="button" aria-pressed="true">Visit check-in</button><button type="button" aria-pressed="false">Medication</button><button type="button" aria-pressed="false">Observations</button><button type="button" aria-pressed="false">Body maps</button><button type="button" aria-pressed="false">Messages</button><button type="button" aria-pressed="false">Projected pay</button></div></div><a href="/features-mobile-app.html#visit-example">Try a visit ↗</a></div></section>
 <section class="pk-brand linked" id="one-visit" aria-labelledby="join-title">
 <div class="o-wrap"><div><p>THE HOMECAREOS DIFFERENCE</p>
 <h2 id="join-title">Home care has changed.<br><em>Why hasn’t the software?</em></h2>
@@ -1066,31 +1084,64 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
  const device=pocket.querySelector('.pk-device');
  const cards=[...pocket.querySelectorAll('li')];
  const screens=[...device.querySelectorAll('img')];
- const picks=[...pocket.querySelectorAll('button')];
+ const picks=[...pocket.querySelectorAll('.pk-switch button')];
+ const skip=pocket.querySelector('.pk-skip');
+ const picker=pocket.querySelector('.pk-switch');
+ const stage=pocket.firstElementChild;
+ skip.onclick=()=>{
+   window.scrollTo({top:scrollY+pocket.getBoundingClientRect().bottom-stage.offsetHeight-72,behavior:'instant'});
+   drawPocket();
+   picker.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+ };
  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
  const compact=matchMedia('(max-height: 600px)');
- let pending=false;
+ let pending=false,lastFrame;
  function drawPocket(){
    pending=false;
    const box=pocket.getBoundingClientRect();
    const animated=!reduce.matches&&!compact.matches&&CSS.supports('overflow','clip');
-   const travel=box.height-pocket.firstElementChild.offsetHeight;
+   const travel=box.height-stage.offsetHeight;
    const progress=animated&&travel>0?Math.min(1,Math.max(0,(72-box.top)/travel)):1;
    const ease=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};
-   const t=ease((progress-.25)/.58);
-   pocket.classList.toggle("assembled", progress>.59);
-   device.style.transform='scale('+(.77+.23*t)+') rotate('+(-6+6*t)+'deg)';
-   device.style.opacity=.48+.52*t;
-   const narrow=box.width<720;
-   const span=Math.min(box.width*(narrow?.24:.29),390);
+   const key=[progress,box.width,box.height,travel].join();
+   if(lastFrame===key)return;
+   lastFrame=key;
    const height=device.offsetHeight;
+   // Gather six labelled features into a two-column icon grid before the frame appears.
+   const assembled=progress>=.85;
+   pocket.classList.toggle('assembled',assembled);
+   picker.inert=!assembled;
+   skip.hidden=assembled;
+   const frame=ease((progress-.58)/.22);
+   const screen=ease((progress-.72)/.15);
+   device.style.opacity=frame;
+   device.style.setProperty('--screen',screen);
+   device.style.transform='perspective(950px) rotateX('+(1-frame)*12+'deg) scale('+(.68+.32*frame)+')';
+   device.style.visibility=frame?'visible':'hidden';
+   const mobile=box.width<720;
+   const size=mobile?30:44;
+   const pad=mobile?7:12;
+   const width=Math.min(mobile?176:264,box.width*.46);
+   const span=Math.min(box.width*.246,320);
+   const pitch=Math.min(height*.30,mobile?98:140);
+   const grid=Math.min(height*.19,mobile?62:84);
    cards.forEach((card,i)=>{
      const row=i%3,side=i<3?-1:1;
-     const k=ease((progress-.065*(i%3)-.035*(i>2))/.58);
-     const x=side*(span*(row===1?1:.88)*(1-k)+Math.sin(k*Math.PI)*22);
-     const y=(row-1)*height*.31*(1-k)+side*height*.06*(1-k)-Math.sin(Math.PI*k)*height*.12;
-     card.style.transform='translate(-50%,-50%) translate('+x+'px,'+y+'px) scale('+(1-.78*k)+')';
-     card.style.opacity=1-ease((k-.63)/.36);
+     const delay=.024*(row*2+(side>0?1:0));
+     const fold=ease((progress-.065-delay)/.23);
+     const gather=ease((progress-.14-delay)/.31);
+     const land=ease((progress-.66-delay*.5)/.14);
+     const arc=Math.sin(Math.PI*gather);
+     const x=side*((span-(row===1?0:Math.min(32,span-width/2)))*(1-gather)+grid*.5*gather);
+     const y=(row-1)*(pitch*(1-gather)+grid*gather)+side*arc*height*.055;
+     const inset=pad*(1-fold);
+     card.style.backgroundColor='rgba(255,253,250,'+(1-ease(fold/.84))+')';
+     card.style.width=(width*(1-fold)+size*fold)+'px';
+     card.style.padding=inset+'px';
+     card.style.borderRadius=(mobile?13:20)-fold*(mobile?4:6)+'px';
+     card.lastElementChild.style.opacity=1-ease(fold/.7);
+     card.style.transform='translate(-50%,-50%) translate3d('+x*(1-land)+'px,'+y*(1-land)+'px,0) rotate('+side*arc*7+'deg) scale('+(1+.14*arc-.65*land)+')';
+     card.style.opacity=1-land;
    });
  }
  function schedulePocket(){if(!pending){pending=true;requestAnimationFrame(drawPocket)}}
