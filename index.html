@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="UTF-8">
   <!-- Favicons (light mark by default, dark variant for dark mode) -->
@@ -148,7 +148,7 @@
 
   <!-- Preload LCP fonts (parallel with HTML parse) -->
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
-  <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="/images/photos/office-hud.webp" fetchpriority="high">
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Render-blocking stylesheets: the previous async-onload pattern painted
@@ -181,7 +181,7 @@
       "name": "HomecareOS",
       "url": "https://www.homecareos.co.uk",
       "logo": "https://www.homecareos.co.uk/images/brand/mark-logo.png",
-      "description": "Hours back in the office for UK home care agencies: rotas covered, carers paid on time, invoices out, and inspection-ready for CQC, CIW, the Care Inspectorate and RQIA. From £99 a month, including 5 carers, then £10 a month for each additional carer.",
+      "description": "HomecareOS is software for UK domiciliary care agencies. It connects recruitment, referrals, care plans, scheduling, inspection evidence, invoicing and carer pay calculations. From £99 a month, including 5 carers, then £10 a month for each additional carer.",
       "legalName": "PsycheMeta Ltd",
       "alternateName": ["HomecareOS", "Homecare OS"],
       "disambiguatingDescription": "HomecareOS (homecareos.co.uk) is UK domiciliary care software made by PsycheMeta Ltd in Worcester. It is a separate product and company from CareOS (careos.uk) and is not connected to it.",
@@ -261,8 +261,8 @@
           "description": "Optional telephone support and training add-on."
         }
       ],
-      "description": "Hours back in the office for UK home care agencies: rotas covered, carers paid on time, invoices out, and inspection-ready for CQC, CIW, the Care Inspectorate and RQIA.",
-      "featureList": "Drag-and-drop scheduling, Digital care records, eMAR, CQC/CIW/Care Inspectorate/RQIA compliance, cover finder, Bradford Factor, Mobile carer app, Family portal, Commissioner portal, Finance and billing, Reporting and analytics, Pre-built UK policy library with one-click adopt and version control, VoIP phone system with IVR voicemail transcription and SMS, PPE inventory and vehicle MOT tracking",
+      "description": "HomecareOS is software for UK domiciliary care agencies. It connects recruitment, referrals, care plans, scheduling, inspection evidence, invoicing and carer pay calculations.",
+      "featureList": "Office dashboard and alerts, Recruitment, Referrals, Care plans, Carer pay calculations, Drag-and-drop scheduling, Digital care records, eMAR, CQC/CIW/Care Inspectorate/RQIA compliance, cover finder, Bradford Factor, Mobile carer app, Family portal, Commissioner portal, Finance and billing, Reporting and analytics, Pre-built UK policy library with one-click adopt and version control, VoIP phone system with IVR voicemail transcription and SMS, PPE inventory and vehicle MOT tracking",
       "screenshot": "https://www.homecareos.co.uk/images/photos/og-rota.jpg",
       "provider": {"@id": "https://www.homecareos.co.uk/#organization"}
     },
@@ -287,6 +287,16 @@
         "@type": "BusinessAudience",
         "audienceType": "Home care workers / domiciliary carers"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.homecareos.co.uk/#webpage",
+      "url": "https://www.homecareos.co.uk/",
+      "name": "Home Care Software for UK Domiciliary Agencies | HomecareOS",
+      "inLanguage": "en-GB",
+      "isPartOf": {"@id":"https://www.homecareos.co.uk/#website"},
+      "mainEntity": {"@id":"https://www.homecareos.co.uk/#software"},
+      "publisher": {"@id":"https://www.homecareos.co.uk/#organization"}
     },
     {
       "@type": "WebSite",
@@ -834,7 +844,48 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
 :is(.o-steps details[open],.o-steps article.current,.jr) .hc-pair .hc-step:not([data-pending]){animation:care-path .35s both;animation-delay:var(--wait,0s)}
 :is(.o-steps details[open],.o-steps article.current,.jr) .hc-pair .hc-meet:not([data-pending]){animation:care-path .42s .18s both}
 .owner .hc-pair .hc-meet{animation-delay:.94s!important}}
-</style></head>
+</style><style>
+#overview{background:#102119;color:white;position:relative;isolation:isolate;display:grid;align-items:center;min-height:44vw;padding:5vw 6%}
+#overview img{position:absolute;z-index:-1;inset:0;height:100%;width:100%;object-fit:cover;object-position:79% top}
+body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02;letter-spacing:-.056em;color:white;margin:19px 0;font-weight:700}
+#overview h1 span{color:#d1ebdc}
+#overview small,.st-story .overview-label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:#d1ebdc}
+#overview p{color:#fffdfa;max-width:min(36vw,490px);font-size:clamp(17px,1.4vw,23px);margin:0 0 28px;line-height:1.45}
+#overview a{color:white;font-size:16px;display:inline-block;margin:5px 18px 5px 0}
+#overview .o-button{background:#e4ede8;color:#2c5044}
+#films{scroll-margin-top:74px}.st-story .overview-label{margin-bottom:20px}
+@media(max-width:1050px){#overview{padding:4vw}body.look-heroes #overview h1{font-size:3.95vw}#overview a{font-size:14px;margin-right:9px}#overview p{font-size:16px}}
+@media(max-width:900px){#overview{display:block;padding:0 0 34px}#overview img{position:relative;width:100%;height:64vw;object-position:100% top;mask-image:linear-gradient(black 83%,transparent)}#overview>div{padding:0 6%}#overview p{max-width:530px}body.look-heroes #overview h1{font-size:clamp(27px,8.35vw,62px)}}
+</style><style>
+.owner .partners-bar{padding:24px 0;background:#fffdfa;text-align:center}
+.owner .partners-bar .label{display:block;margin:0 0 16px;color:#4f4841;font-size:12px;letter-spacing:.07em}
+.owner .partners-logos{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;max-width:1130px;margin:auto}
+.owner .partners-logos a{opacity:.88;justify-content:center}
+.owner .partners-logos img{width:100%;max-width:144px;height:auto;aspect-ratio:3}
+@media(max-width:900px){.owner .partners-logos{grid-template-columns:repeat(3,1fr);gap:14px}}
+@media(max-width:480px){.owner .partners-logos{grid-template-columns:repeat(2,1fr);gap:12px 20px}.owner .partners-logos img{max-width:112px}}
+</style>
+<style>
+#overview .overview-jumps{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px}
+#overview .overview-jumps a{margin:0;font-size:15px;text-decoration-thickness:1px;padding:8px 0}
+#overview .o-button{background:#fffdfa;color:#2c5044}
+#overview .o-button:hover{background:#d1ebdc}
+#overview a:focus-visible,#films :focus-visible{outline:3px solid #fffdfa;outline-offset:4px}
+#overview h1{max-width:47vw}
+#overview .o-button,#agency-cost .value-links .o-button{display:inline-flex;min-height:46px;border-radius:12px;text-decoration:none;align-items:center;font-weight:700}
+#agency-cost .value-links{align-items:center}
+#agency-cost .value-links .o-button{background:#3e6b5c;color:#fffdfa;font-size:16px;padding:12px 18px}
+#agency-cost .value-links .o-button:hover{background:#2c5044}
+#agency-cost .value-links a{font-size:15px}
+#agency-cost .quote-link{display:block;margin-top:16px;text-align:center;font-size:15px}
+#agency-tour .agency-answer{font-size:17px}
+#films .overview-label{display:block}
+@media(min-width:901px) and (max-width:1170px){#overview{padding:4vw}#overview>div{max-width:42vw}#overview .overview-jumps a{font-size:14px}#overview p{font-size:16px;max-width:40vw}}
+@media(max-width:900px){#overview h1{max-width:none}#overview .overview-jumps a{font-size:14px}#overview .overview-jumps{gap:0 14px}#overview img{height:min(64vw,460px);object-position:right top}}
+@media(max-width:390px){#overview .overview-jumps a{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){#overview .o-button:hover,#agency-cost .value-links .o-button:hover{transform:translateY(-2px)}}
+</style>
+</head>
 <body class="look-heroes">
 
   
@@ -847,7 +898,7 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
        ============================================ -->
   <nav class="nav" role="navigation" aria-label="Main navigation">
     <div class="nav-inner">
-      <a href="/index.html" class="nav-logo" aria-label="HomecareOS home">
+      <a href="/" class="nav-logo" aria-label="HomecareOS home">
         <img src="/images/brand/mark.svg" width="36" height="36" alt="" aria-hidden="true" style="display:block;" loading="eager" decoding="async">
         Homecare<span>OS</span>
       </a>
@@ -938,17 +989,43 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
          1. HERO / HEADER
          ============================================ -->
     <div class="owner">
-<header class="stories">
-<div class="st-art" aria-hidden="true"><img src="/images/video/heroes-inspection.webp" width="960" height="540" alt="" class="selected" fetchpriority="high">
+<section id="overview"><img src="/images/photos/office-hud.webp" width="1902" height="827" fetchpriority="high" alt="Care coordinators working beside an illustrative HomecareOS office dashboard"><div><small>HomecareOS · UK home care software</small><h1>Your whole agency.<br><span>One operating system.</span></h1>
+<p>Run your home care agency from one place. Manage recruitment, care plans, rotas, compliance and billing. Spot late visits and gaps in cover as they happen.</p><a class="o-button" href="/booking.html" data-track-placement="overview">Book a 15-minute demo ↗︎</a><div class="overview-jumps"><a href="#films">Explore the four pillars ↓</a><a href="#office-hud">Try the dashboard ↓</a></div></div></section><section class="partners-bar" aria-label="Care organisations and regulatory bodies">
+      <div class="container">
+        <span class="label">Care organisations and regulators across the UK and Ireland</span>
+        <div class="partners-logos">
+          <a href="https://www.homecareassociation.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Homecare Association">
+            <img src="/images/partners/homecare-association-288.webp" alt="Homecare Association logo" height="48" width="144" loading="lazy" decoding="async">
+          </a>
+          <a href="https://www.cqc.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Care Quality Commission">
+            <img src="/images/partners/cqc-288.webp" alt="Care Quality Commission (CQC) logo" height="48" width="144" loading="lazy" decoding="async">
+          </a>
+          <a href="https://www.rqia.org.uk/" target="_blank" rel="noopener noreferrer" aria-label="Regulation and Quality Improvement Authority">
+            <img src="/images/partners/rqia-288.webp" alt="RQIA, Regulation and Quality Improvement Authority logo" height="48" width="144" loading="lazy" decoding="async">
+          </a>
+          <a href="https://www.careinspectorate.com/" target="_blank" rel="noopener noreferrer" aria-label="Care Inspectorate Scotland">
+            <img src="/images/partners/care-inspectorate-288.webp" alt="Care Inspectorate Scotland logo" height="48" width="144" loading="lazy" decoding="async">
+          </a>
+          <a href="https://www.careinspectorate.wales/" target="_blank" rel="noopener noreferrer" aria-label="Care Inspectorate Wales">
+            <img src="/images/partners/care-inspectorate-wales-288.webp" alt="Care Inspectorate Wales logo" height="48" width="144" loading="lazy" decoding="async">
+          </a>
+          <a href="https://www.hiqa.ie/" target="_blank" rel="noopener noreferrer" aria-label="Health Information and Quality Authority">
+            <img src="/images/partners/hiqa-288.webp" alt="HIQA, Health Information and Quality Authority logo" height="48" width="144" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
+    </section>
+<header class="stories" id="films">
+<div class="st-art" aria-hidden="true"><img src="/images/video/heroes-inspection.webp" width="960" height="540" alt="" class="selected" fetchpriority="auto">
 <img src="/video/recruitment-portal/recruitment-portal-hero-poster-960.webp" width="960" height="540" alt="" class="" fetchpriority="low">
 <img src="/images/video/heroes-finance.webp" width="960" height="540" alt="" class="" fetchpriority="low">
 <img src="/images/video/heroes-double-up.webp" width="960" height="540" alt="" class="" fetchpriority="low">
 </div><div class="o-wrap st-stage">
 <div class="st-story">
-<h1>HomecareOS <span> / </span> UK home care software</h1>
+<div class="overview-label">Inside HomecareOS · Four films</div>
 <div aria-live="polite" id="st-text"><h2>Inspection day.<br><em>Can you show<br>the evidence?</em></h2>
 <p>An inspector asks how you know a carer was ready for their first visit. Show the checks, training and sign-off.</p></div>
-<div class="st-controls"><button aria-haspopup="dialog" id="st-play" type="button"><span aria-hidden="true">▶︎</span> Watch film · 0:19</button><a href="#agency-tour" id="st-see">See how it works ↓</a></div>
+<div class="st-controls"><button aria-haspopup="dialog" id="st-play" type="button"><span aria-hidden="true">▶︎</span> Watch film · 0:19</button><a href="#agency-tour" id="st-see">Explore compliance ↓</a></div>
 </div>
 <div role="group" class="st-track" aria-label="Choose a story"><button type="button" aria-pressed="true" data-story="0"><small class="hc-symbol" style="--glyph:#2f6f86;--tint:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></small>Compliance<span>0:19</span></button>
 <button type="button" aria-pressed="false" data-story="1"><small class="hc-symbol" style="--glyph:#6a5797;--tint:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></svg></small>People<span>0:16</span></button>
@@ -961,7 +1038,7 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
 <div class="st-row"><a id="st-alt" href="https://www.youtube.com/watch?v=ArKcu_13Lok" target="_blank" rel="noopener">YouTube ↗</a><button type="button" id="st-product">Explore the software ↓</button><button type="button" id="st-next">People →</button></div></dialog>
 <div class="st-offer"><div class="o-wrap"><span>New agencies from <b>£99/month</b> for five carers</span><a href="#agency-cost">Compare costs ↓</a><a class="o-button" href="/booking.html">Book a 15-minute demo ↗</a></div></div>
 <section class="o-wrap o-tour" id="agency-tour">
-<p class="o-label">Inside HomecareOS</p><h2>Four decisions. One agency.</h2><p class="agency-answer">HomecareOS is software for UK domiciliary care agencies. It connects recruitment and care plans with scheduling, compliance, invoicing and carer pay.</p>
+<p class="o-label">Inside HomecareOS</p><h2>Four decisions. One agency.</h2><p class="agency-answer">See how a UK domiciliary care agency prepares for inspection, welcomes a new client, checks a bill and plans the morning round.</p>
 <div class="o-grid"><div class="o-steps">
 <details open><summary><small class="hc-symbol" style="--glyph:#2f6f86;--tint:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></small>Compliance</summary><p><strong>“How did you know this carer was ready?”</strong></p><div class="o-flow" aria-hidden="true"><span><span class="jr-chip" style="--tone:#2f6f86;--wash:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"/><path d="m9 18-1.5-1.5"/><circle cx="5" cy="14" r="3"/></svg></span>Checks</span><span><span class="jr-chip" style="--tone:#4f6690;--wash:#e7ebf4"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#4f6690" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Training</span><span><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Sign-off</span></div><p>Trace the evidence from recruitment checks to induction and manager sign-off before the first visit.</p><a href="/features-compliance.html">Try an inspection ↗</a> &nbsp; <a href="/features-training.html">Training ↗</a></details>
 <details ><summary><small class="hc-symbol" style="--glyph:#6a5797;--tint:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></svg></small>People</summary><p><strong>Two journeys. One first visit.</strong></p><div class="hc-pair"><div class="hc-lane"><b>Alex · Carer</b><div class="hc-step" style="--wash:#ece8f5;--wait:0.0s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"/><path d="m9 18-1.5-1.5"/><circle cx="5" cy="14" r="3"/></svg>Application</div><div class="hc-step" style="--wash:#ece8f5;--wait:0.22s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>Interview</div><div class="hc-step" style="--wash:#ece8f5;--wait:0.44s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>Checks</div><div class="hc-step" style="--wash:#ece8f5;--wait:0.66s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/><circle cx="12" cy="12" r="10"/></svg>Induction</div></div><div class="hc-lane"><b>Joan · Service user</b><div class="hc-step" style="--wash:#dfeef3;--wait:0.0s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>Referral</div><div class="hc-step" style="--wash:#dfeef3;--wait:0.22s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"/><path d="m9 18-1.5-1.5"/><circle cx="5" cy="14" r="3"/></svg>Assessment</div><div class="hc-step" style="--wash:#dfeef3;--wait:0.44s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>Care plan</div><div class="hc-step" style="--wash:#dfeef3;--wait:0.66s"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg>Carer match</div></div><div class="hc-meet">First visit together · 08:30</div></div><p>Track recruitment checks alongside referrals, assessments and care plans. Recruitment is included.</p><a href="/features-recruitment.html">Follow both journeys ↗</a> &nbsp; <a href="/features-care-planning.html#service-users">Care planning ↗</a></details>
@@ -1136,7 +1213,7 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
 @media(max-width:480px){#agency-cost .value-fields{grid-template-columns:1fr}#agency-cost .value-top strong{font-size:20px}}
 </style><section id="agency-cost"><div class="o-wrap o-grid">
 <div><p class="o-label">New agency pricing</p><h2>One plan.<br>£99 a month.</h2><p>Includes five carers. Each extra carer costs £10 a month. Add office staff and service users at no extra charge.</p>
-<ul class="value-list"><li><span class="jr-chip" style="--tone:#6a5797;--wash:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></svg></span><div><strong>Recruitment</strong><small>Applications, references and onboarding</small></div></li><li><span class="jr-chip" style="--tone:#2f6f86;--wash:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg></span><div><strong>Scheduling</strong><small>Rotas, travel and visit cover</small></div></li><li><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span><div><strong>Care records</strong><small>Care plans, medication records and the carer app</small></div></li><li><span class="jr-chip" style="--tone:#4f6690;--wash:#e7ebf4"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#4f6690" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Compliance</strong><small>Inspection evidence and incident reviews</small></div></li><li><span class="jr-chip" style="--tone:#8a4a6f;--wash:#f5e6ee"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#8a4a6f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M15.8 9.2a2.5 2.5 0 0 0-3.5 0l-.3.4-.35-.3a2.42 2.42 0 1 0-3.2 3.6l3.6 3.5 3.6-3.5c1.2-1.2 1.1-2.7.2-3.7"/></svg></span><div><strong>Family portal</strong><small>Updates for families</small></div></li><li><span class="jr-chip" style="--tone:#9a5a3c;--wash:#f6e9e0"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#9a5a3c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 13h5"/><path d="M10 17V9.5a2.5 2.5 0 0 1 5 0"/><path d="M8 17h7"/></svg></span><div><strong>Billing and pay</strong><small>Invoices and carer pay calculations</small></div></li></ul><p>Live data migration, email and chat support are included. Telephone support, live training, call and text bundles and bespoke services cost extra.</p><div class="value-links"><a href="/pricing.html">See everything included ↗</a><a href="/compare.html">Compare providers ↗</a><a href="#how-it-works">How switching works ↓</a></div></div>
+<ul class="value-list"><li><span class="jr-chip" style="--tone:#6a5797;--wash:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></svg></span><div><strong>Recruitment</strong><small>Applications, references and onboarding</small></div></li><li><span class="jr-chip" style="--tone:#2f6f86;--wash:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg></span><div><strong>Scheduling</strong><small>Rotas, travel and visit cover</small></div></li><li><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span><div><strong>Care records</strong><small>Care plans, medication records and the carer app</small></div></li><li><span class="jr-chip" style="--tone:#4f6690;--wash:#e7ebf4"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#4f6690" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><div><strong>Compliance</strong><small>Inspection evidence and incident reviews</small></div></li><li><span class="jr-chip" style="--tone:#8a4a6f;--wash:#f5e6ee"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#8a4a6f" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M15.8 9.2a2.5 2.5 0 0 0-3.5 0l-.3.4-.35-.3a2.42 2.42 0 1 0-3.2 3.6l3.6 3.5 3.6-3.5c1.2-1.2 1.1-2.7.2-3.7"/></svg></span><div><strong>Family portal</strong><small>Updates for families</small></div></li><li><span class="jr-chip" style="--tone:#9a5a3c;--wash:#f6e9e0"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#9a5a3c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 13h5"/><path d="M10 17V9.5a2.5 2.5 0 0 1 5 0"/><path d="M8 17h7"/></svg></span><div><strong>Billing and pay</strong><small>Invoices and carer pay calculations</small></div></li></ul><p>Live data migration, email and chat support are included. Telephone support, live training, call and text bundles and bespoke services cost extra.</p><div class="value-links"><a class="o-button" href="/booking.html" data-track-placement="pricing">Talk through your costs ↗︎</a><a href="/pricing.html">See everything included ↗</a><a href="/compare.html">Compare providers ↗</a><a href="#how-it-works">How switching works ↓</a></div></div>
 <div class="o-calc"><div class="value-top"><strong>Compare your monthly bills</strong><button type="button" id="o-reset">Reset</button></div>
 <label>Carers who deliver visits<input id="o-count" type="number" min="1" step="1" value="5" inputmode="numeric"></label>
 <label>Main software per month (£) <small>Optional</small><input id="o-spend" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Enter your spend"></label>
@@ -1266,6 +1343,7 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
    get('text').innerHTML='<h2>'+title+'<br><em>'+sub+'</em></h2><p>'+copy+'</p>';
    get('play').innerHTML='<span aria-hidden="true">▶︎</span> Watch film · 0:'+secs;
    get('name').textContent=name;
+   get('see').textContent=['Explore compliance','Follow both journeys','Try the billing rules','Plan a visit'][i]+' ↓';
    get('alt').href='https://www.youtube.com/watch?v='+yt;
    get('next').textContent=stories[(i+1)%4][1]+' →';
    steps[i].open=true;
@@ -1543,7 +1621,7 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="/index.html" class="nav-logo" style="margin-bottom:16px" aria-label="HomecareOS home">
+          <a href="/" class="nav-logo" style="margin-bottom:16px" aria-label="HomecareOS home">
             <img src="/images/brand/mark.svg" width="36" height="36" alt="" aria-hidden="true" style="display:block;" loading="lazy" decoding="async">
             Homecare<span>OS</span>
           </a>
@@ -1592,7 +1670,7 @@ body.look-heroes .owner #across-devices h2{font-size:clamp(27px,2.8vw,40px);line
             <li><a href="/about.html">About Us</a></li>
             <li><a href="/team.html">Our Team</a></li>
             <li><a href="/blog.html">Blog</a></li>
-            <li><a href="/testimonials.html">Early Access</a></li><li><a href="/press.html">Press</a></li>
+            <li><a href="#trustpilot-reviews">Agency reviews</a></li><li><a href="/press.html">Press</a></li>
           </ul>
         </div>
         <div>
