@@ -16,7 +16,12 @@ document.querySelectorAll('.jr').forEach(root=>{
   };
   const note=one('.jr-note'), go=one('.jr-go'), range=one('input');
   if(range){
-    range.oninput=()=>{
+    const count=one('[aria-label="Visits like this per month"]');
+    range.oninput=count.oninput=()=>{
+      const visits=Number(count.value);
+      one('[data-count]').textContent=visits;
+      const extra=(Number(range.value)-60)*visits/4;
+      one('.jr-impact').textContent='£'+extra.toFixed(2)+' extra pay across '+visits+(visits===1?' visit':' visits');
       const minutes=Number(range.value),cost=minutes/4;
       one('output').textContent=minutes+' min';
       one('[data-pay]').textContent='£'+cost.toFixed(2);
@@ -33,27 +38,40 @@ document.querySelectorAll('.jr').forEach(root=>{
       const carer=choice?'Jo':'Asha';
       options.forEach((button,i)=>{button.disabled=assigned;button.setAttribute('aria-pressed',String(choice===i))});
       note.textContent=assigned?carer+' is on the example rota for 08:30–09:00.':choice?'Jo is seven minutes closer and has visited once before.':initial;
+      const slot=one('.jr-slot');
+      slot.classList.toggle('covered',assigned);
+      slot.lastElementChild.textContent=(assigned?'Covered by '+carer:'Cover needed')+' · 08:30–09:00';
       go.textContent=assigned?'Reset example ↻':'Choose '+carer+' for this visit →';
     }
     options.forEach((b,i)=>b.onclick=()=>{choice=i;paint()});
     go.onclick=()=>{assigned=!assigned;if(!assigned)choice=0;paint()};
     return;
   }
-  const log=one('.jr-log'),original=log.innerHTML,label=go.textContent;
+
+  const rows=[...root.querySelectorAll('.jr-log li')];
   const steps=root.dataset.topic==='compliance'?[
-    ['Action complete','Rota check added to the handover sheet','Closure locked. Record the lesson and share it with the team.','Record and share learning →'],
-    ['Learning shared','Coordinators briefed on checking rota changes','All follow-up recorded. The manager can now close the incident.','Close the incident →'],
-    ['Closed by Sam Patel','Investigation, action and briefing retained','Evidence ready for review. The timeline shows what changed and who acted.','Replay example ↻']
+    [initial,go.textContent],
+    ['Rota check added. Closure stays locked until the team has been briefed.','Record the team briefing →','Rota check added to the handover sheet.'],
+    ['The team knows what changed. Sam can now close the incident.','Close the incident →','Coordinators briefed on the new check.'],
+    ['Closed by Sam Patel. The report, change and briefing are ready to review.','Replay example ↻','Sam reviewed the evidence and closed the incident.']
   ]:[
-    ['Second reference checked','Manager recorded the outcome','All checks in this example are complete. The hiring decision stays with your manager.','Record the decision to hire →'],
-    ['Hired','Application linked to staff file','Alex’s details and references are on file. The manager can now plan induction.','Replay example ↻']
+    [initial,go.textContent],
+    ['All checks in this example are complete. The manager makes the hiring decision.','Record the decision to hire →','Manager reviewed the second reference.'],
+    ['Alex’s application and references are on file. The manager can now record induction.','Mark induction complete →','Hired. Application linked to the staff file.'],
+    ['Induction recorded. Alex can now shadow Jo on Monday morning.','Plan the first shadow shift →','Manager recorded Alex’s induction.'],
+    ['Monday, 08:00. Alex joins Jo for a first shift. Their recruitment records are on the staff file.','Replay example ↻','Monday, 08:00 · Shadowing Jo.']
   ];
+  const details=rows.map(row=>row.querySelector('small').textContent);
   let stage=0;
-  go.onclick=()=>{
-    if(stage===steps.length){log.innerHTML=original;note.textContent=initial;go.textContent=label;stage=0;return}
-    const [title,description,message,action]=steps[stage++];
-    const row=document.createElement('li'),detail=document.createElement('small');
-    detail.textContent=description;row.append(title,detail);log.append(row);
-    note.textContent=message;go.textContent=action;
-  };
+  function render(){
+    rows.forEach((row,i)=>{
+      row.dataset.state=i<=stage?'done':i===stage+1?'next':'due';
+      row.querySelector('strong').textContent=i<=stage?'Done':i===stage+1?'Next':'Due';
+      row.querySelector('small').textContent=i && i<=stage?steps[i][2]:details[i];
+    });
+    note.textContent=steps[stage][0];
+    go.textContent=steps[stage][1];
+  }
+  go.onclick=()=>{stage=(stage+1)%steps.length;render()};
+  render();
 });
