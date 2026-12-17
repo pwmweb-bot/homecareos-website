@@ -175,7 +175,7 @@
   <style>
     .lottie-cap{margin:16px auto 0;max-width:560px}
   </style>
-</head>
+<link rel="stylesheet" href="/journeys.css?v=20261217people"><style>#joan-route button{display:block;width:100%;background:#f7f4ef;text-align:left;padding:14px;border:2px solid transparent;border-radius:14px;margin:15px 0;font-size:15px}#joan-route button[aria-pressed=true],#joan-route button:hover{border-color:#3e6b5c;background:#e4ede8}#joan-route button:focus-visible{outline:3px solid #526895}#rounds{scroll-margin-top:90px}</style></head>
 <body class="look-heroes">
 
   <!-- Skip Link -->
@@ -302,19 +302,15 @@
   <main id="main-content" tabindex="-1">
 
     <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="features.html">Features</a>
-          <span aria-hidden="true">/</span>
-          <span class="current" aria-current="page">Route Planning & Mapping</span>
-        </nav>
-        <h1>Route planning and mapping software for domiciliary care</h1>
-        <p>Your rota is a map whether you look at it that way or not. See every visit and every carer on one map, plan runs that keep each carer's day in one area, and have check-in and check-out recorded with GPS on the carer app.</p>
-      </div>
-    </header>
+    <div class="jr"><nav aria-label="Product journeys" class="jr-nav"><div class="jr-wrap"><a href="/features.html">All features ↗</a><a href="/features-compliance.html" data-tab="0" >Compliance</a><a href="/features-recruitment.html" data-tab="1" >People</a><a href="/features-finance.html" data-tab="2" >Profit</a><a href="/features-scheduling.html" data-tab="3" aria-current="true">Scheduling</a></div></nav><header class="jr-hero"><div class="jr-wrap jr-grid"><div>
+<h1>Route planning software for domiciliary care</h1>
+<h2>Keep Joan’s 09:35.<br><em>Cut the drive.</em></h2>
+<p>Joan’s usual carer is off sick. Two carers she knows are free at 09:15. Compare their journeys in HomecareOS and decide who can get there on time.</p>
+<div class="jr-buttons"><a href="#rounds">See how runs work ↓</a><a href="/booking.html">Book a 15-minute demo →</a></div></div>
+<div class="jr-card" id="joan-route"><div class="jr-top"><span>Cover needed · 09:35</span>Example</div><div class="jr-title">Who would you send?</div>
+<button type="button" aria-pressed="false"><b>Sam · 25 min drive</b><span style="display:block;height:9px;border-radius:8px;margin:10px 0;background:linear-gradient(to right,#b76540 100%,#e9e5dc 0)"></span>Arrives 09:40</button><button type="button" aria-pressed="false"><b>Priya · 10 min drive</b><span style="display:block;height:9px;border-radius:8px;margin:10px 0;background:linear-gradient(to right,#407662 40%,#e9e5dc 0)"></span>Arrives 09:25</button>
+<div class="jr-note" role="status">Choose a carer to check the timing. The coordinator makes the decision.</div></div></div></header></div>
+<script>(()=>{const card=document.querySelector('#joan-route'),options=card.querySelectorAll('button');options.forEach((btn,i)=>btn.onclick=()=>{options.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));card.querySelector('[role=status]').textContent=i?'Priya drives 15 minutes less and has 10 minutes to spare before Joan’s 09:35 visit.':'Sam would be five minutes late. Check Priya’s journey before changing Joan’s time.'})})()</script>
 
     <!-- Audience disambiguation: home care vs care homes -->
     <div class="audience-callout-wrap">
@@ -341,7 +337,7 @@
     </section>
 
     <!-- GEO citable answer block -->
-    <section class="section motion-band" aria-label="From scattered visits to a protected run">
+    <section id="rounds" class="section motion-band" aria-label="From scattered visits to a protected run">
       <div class="container" style="max-width:720px;text-align:center">
         <h2 data-reveal style="margin-bottom:10px">From scattered visits to a protected run</h2>
         <div class="lottie-stage" style="max-width:560px"><div id="run-anim" data-lottie="/lottie/homecareos-run.json" style="aspect-ratio:48/34" role="img" aria-label="Six scattered visits are gathered into one suggested run, each next stop the nearest call that can still be reached in time"></div></div>
