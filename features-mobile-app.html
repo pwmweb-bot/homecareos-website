@@ -284,7 +284,7 @@
 
     <!-- Hero Section -->
     <section id="visit-example" aria-labelledby="vx-heading">
-<div class="vx-layout"><div><small>Carer app &nbsp; / &nbsp; Design preview</small>
+<div class="vx-layout"><div><small>Carer app &nbsp; / &nbsp; Example visit</small>
 <h2 id="vx-heading">What changed since yesterday?</h2>
 <p>Last night, Joan’s knee was sore. This morning, a different carer is at the door.</p>
 <p id="vx-copy" aria-live="polite">The handover puts that change in front of the next carer before they clock in. Try clocking in below.</p></div>
@@ -309,31 +309,7 @@
   if(button.getBoundingClientRect().bottom>innerHeight)button.scrollIntoView({block:'nearest'});
  });
 })();
-</script><section id="office-mobile" aria-labelledby="om-title">
-<div class="om-wrap"><div><small>Office web app · Desktop, tablet and phone</small>
-<h2 id="om-title">A shift needs cover. You’re miles from your desk.</h2>
-<p>Open the rota on your phone. Check who’s available, see who’s visited before and assign cover before the morning round.</p><p>Add the office web app to your Home Screen and turn on mobile notifications on supported devices.</p>
-<details><summary>Keep the office on your Home Screen</summary><p>Open your HomecareOS office dashboard in your phone’s browser. Choose Add to Home Screen from the browser or share menu. Open the new shortcut to get back to your dashboard.</p></details>
-<details><summary>Get office alerts on your phone</summary><p>Open the office web app from your Home Screen, enable notifications and allow them on your device. Mobile alerts depend on device and browser support.</p></details></div>
-<figure><div class="om-scene">
-<img src="/images/photos/rota-800.webp" alt="HomecareOS office rota on a desktop display" loading="lazy">
-<div class="om-tablet"><img src="/images/photos/care-plan-overview-800.webp" alt="Service user care plan shown on a tablet" loading="lazy"></div>
-<div class="om-handset"><b>Morning visit</b>08:30 – 09:00
-<div class="om-status" role="status"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.5"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h5"/><path d="M17.5 17.5 16 16.3V14"/><circle cx="16" cy="16" r="6"/></svg><span>Needs cover</span></div>
-<div class="om-person"><b>Asha M.</b>Available · Qualified<br>6 previous visits<br>12 minutes away</div>
-<button type="button" aria-describedby="om-caption">Assign Asha</button></div></div>
-<figcaption id="om-caption">Try the phone demo. This example uses a fictional visit.</figcaption></figure></div></section>
-<script>
-(()=>{
- const phone=document.querySelector('#office-mobile .om-handset'), action=phone.querySelector('button');
- action.onclick=()=>{
-   const covered=phone.classList.toggle('covered');
-   phone.querySelector('.om-status span').textContent=covered?'Asha assigned':'Needs cover';
-   action.textContent=covered?'Reset example':'Assign Asha';
- };
-})();
-</script>
-<section class="section" aria-label="Carer Mobile App overview">
+</script><section class="section" aria-label="Carer Mobile App overview">
       <div class="container">
         <div class="feature-hero" data-reveal>
           <div class="feature-hero-content">
