@@ -37,10 +37,10 @@ document.querySelectorAll('.jr').forEach(root=>{
     function paint(){
       const carer=choice?'Jo':'Asha';
       options.forEach((button,i)=>{button.disabled=assigned;button.setAttribute('aria-pressed',String(choice===i))});
-      note.textContent=assigned?carer+' is on the example rota for 08:30–09:00.':choice?'Jo is seven minutes closer and has visited once before.':initial;
+      note.textContent=assigned?(choice?'Joan keeps her 08:30 breakfast with Jo. The drive takes 5 minutes instead of 12.':'Joan keeps her 08:30 breakfast with Asha, her most frequent carer. Allow 12 minutes for travel.'):choice?'Jo knows Joan’s routine and can keep the 08:30 start. That saves seven minutes on this journey.':initial;
       const slot=one('.jr-slot');
       slot.classList.toggle('covered',assigned);
-      slot.lastElementChild.textContent=(assigned?'Covered by '+carer:'Cover needed')+' · 08:30–09:00';
+      slot.lastElementChild.textContent=(assigned?'With '+carer:'Preferred time')+' · 08:30–09:00';
       go.textContent=assigned?'Reset example ↻':'Choose '+carer+' for this visit →';
     }
     options.forEach((b,i)=>b.onclick=()=>{choice=i;paint()});
@@ -51,9 +51,9 @@ document.querySelectorAll('.jr').forEach(root=>{
   const rows=[...root.querySelectorAll('.jr-log li')];
   const steps=root.dataset.topic==='compliance'?[
     [initial,go.textContent],
-    ['Rota check added. Closure stays locked until the team has been briefed.','Record the team briefing →','Rota check added to the handover sheet.'],
-    ['The team knows what changed. Sam can now close the incident.','Close the incident →','Coordinators briefed on the new check.'],
-    ['Closed by Sam Patel. The report, change and briefing are ready to review.','Replay example ↻','Sam reviewed the evidence and closed the incident.']
+    ['Recruitment checks were complete on 3 May. Now compare training dates with the first visit.','Show training records →','3 May · Checks and references recorded.'],
+    ['Induction finished three days before the visit. Who agreed Alex was ready to work alone?','Show manager sign-off →','9 May · Training and induction complete.'],
+    ['Alex’s records show checks, training and approval before the first solo visit on 12 May.','Replay inspection ↻','10 May · Sam Patel approved solo visits.']
   ]:[
     [initial,go.textContent],
     ['All checks in this example are complete. The manager makes the hiring decision.','Record the decision to hire →','Manager reviewed the second reference.'],
