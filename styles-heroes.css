@@ -2734,10 +2734,54 @@ body.look-heroes .nav:has(.pillars) .nav-dropdown-toggle[aria-expanded=true]{bac
 }
 @media(prefers-reduced-motion:reduce){.nav:has(.pillars) *{transition:none!important}}
 .nav:has(.pillars) .nav-dropdown.open .nav-dropdown-menu{transition:none}
-#nav-platform.pillars a[href$="care-conversations"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#ece8f5 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%236a5797%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M7.9%2020A9%209%200%201%200%204%2016.1L2%2022Z%22/%3E%3C/svg%3E") center/18px no-repeat}
+#nav-platform.pillars a[href$="care-planning.html#service-users"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#f5e6ee url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%238a4a6f%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M11%2014h2a2%202%200%201%200%200-4h-3c-.6%200-1.1.2-1.4.6L3%2016%22/%3E%3Cpath%20d%3D%22m7%2020%201.6-1.4c.3-.4.8-.6%201.4-.6h4c1.1%200%202.1-.4%202.8-1.2l4.6-4.4a2%202%200%200%200-2.75-2.91l-4.2%203.9%22/%3E%3Cpath%20d%3D%22m2%2015%206%206%22/%3E%3Cpath%20d%3D%22M19.5%208.5c.7-.7%201.5-1.6%201.5-2.7A2.73%202.73%200%200%200%2016%204a2.78%202.78%200%200%200-5%201.8c0%201.2.8%202%201.5%202.8L16%2012Z%22/%3E%3C/svg%3E") center/18px no-repeat}
 #nav-platform.pillars a[href$="reporting.html"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#dfeef3 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%232f6f86%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M3%203v16a2%202%200%200%200%202%202h16%22/%3E%3Cpath%20d%3D%22M18%2017V9%22/%3E%3Cpath%20d%3D%22M13%2017V5%22/%3E%3Cpath%20d%3D%22M8%2017v-3%22/%3E%3C/svg%3E") center/18px no-repeat}
 #nav-platform.pillars a[href$="commissioner-portal.html"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#e5efe9 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%233f7563%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M6%2022V4a2%202%200%200%201%202-2h8a2%202%200%200%201%202%202v18Z%22/%3E%3Cpath%20d%3D%22M6%2012H4a2%202%200%200%200-2%202v6a2%202%200%200%200%202%202h2%22/%3E%3Cpath%20d%3D%22M18%209h2a2%202%200%200%201%202%202v9a2%202%200%200%201-2%202h-2%22/%3E%3Cpath%20d%3D%22M10%206h4%22/%3E%3Cpath%20d%3D%22M10%2010h4%22/%3E%3Cpath%20d%3D%22M10%2014h4%22/%3E%3Cpath%20d%3D%22M10%2018h4%22/%3E%3C/svg%3E") center/18px no-repeat}
 #nav-platform.pillars a[href$="ai-rota.html"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#f5edd6 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%237a5d14%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M2%2021a8%208%200%200%201%2013.292-6%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%228%22%20r%3D%225%22/%3E%3Cpath%20d%3D%22M19%2016v6%22/%3E%3Cpath%20d%3D%22M22%2019h-6%22/%3E%3C/svg%3E") center/18px no-repeat}
 
 @media(min-width:1241px){.nav:has(.pillars) #nav-links{position:static}.nav:has(.pillars) .nav-inner{position:relative}}
 #nav-platform.pillars .pillar i{font-style:normal}
+
+#service-users,#office-mobile{scroll-margin-top:88px}
+#office-mobile{background:#e4ede8;padding:clamp(52px,7vw,104px) 5%;color:#2b2723;font:500 17px/1.5 "Hanken Grotesk",sans-serif;text-align:left}
+#office-mobile .om-wrap{max-width:1250px;margin:auto;display:grid;grid-template-columns:38% 57%;gap:5%;align-items:center}
+#office-mobile h2{font-size:clamp(38px,4.4vw,68px);line-height:1.02;letter-spacing:-.055em;color:#2b2723;margin:14px 0 20px}
+#office-mobile p{font-size:18px;line-height:1.5;color:#4f4841;margin:0 0 18px}
+#office-mobile small{display:block;font-size:12px;font-weight:700;color:#2f5b4c;letter-spacing:.09em;text-transform:uppercase}
+#office-mobile summary{cursor:pointer;font-weight:700;color:#2f5b4c;padding:14px 0;border-top:1px solid #3e6b5c44}
+#office-mobile details p{font-size:16px}
+.om-scene{position:relative;padding:0 9% 19% 0;min-width:0}
+#office-mobile img{display:block;width:100%;border:6px solid #2b302f;border-radius:15px;box-shadow:0 20px 36px -18px #15392e77;margin:0}
+.om-tablet{position:absolute;width:54%;left:4%;bottom:0;transform:rotate(-4deg)}
+#office-mobile .om-tablet img{border-width:8px;border-radius:20px}
+.om-handset{position:absolute;right:0;bottom:0;width:clamp(182px,34%,236px);border:5px solid #2b302f;background:#f4f0ea;border-radius:26px;padding:14px 10px;box-shadow:0 24px 44px -15px #203e3477;font-size:14px;line-height:1.35}
+.om-handset:before{content:'';display:block;width:33%;height:7px;border-radius:10px;background:#2b302f;margin:-5px auto 14px}
+.om-handset b{display:block;font-size:16px;margin-bottom:4px}
+.om-status{background:#f5edd6;color:#7a5d14;border-radius:10px;padding:10px;margin:10px 0;font-weight:700}
+.om-status svg{vertical-align:middle;margin-right:4px}
+.om-handset.covered .om-status{background:#e4ede8;color:#2f5b4c}
+.om-person{background:#fffdfa;border:1px solid #e7e1d8;padding:10px;border-radius:10px}
+#office-mobile button{border:0;border-radius:11px;margin-top:12px;padding:12px 4px;width:100%;font:700 15px/1.3 "Hanken Grotesk",sans-serif;background:#3e6b5c;color:white;cursor:pointer}
+#office-mobile button:hover{background:#2c5044}
+#office-mobile :focus-visible{outline:3px solid #4f6690;outline-offset:3px}
+#office-mobile figure{margin:0;min-width:0}
+#office-mobile figcaption{margin:20px 0 0;font-size:14px;color:#4f4841;text-align:center}
+@media(max-width:1000px){#office-mobile .om-wrap{display:block;max-width:670px}#office-mobile figure{margin-top:32px}}
+@media(max-width:540px){.om-scene{padding:0 0 230px}.om-tablet{left:0;width:61%;bottom:56px}.om-handset{width:51%;min-width:155px;font-size:13px;padding:12px 7px}.om-handset b{font-size:14px}.om-status,.om-person{padding:7px}}
+.pk-device{container-type:inline-size}
+.pk-device .om-visit{height:100%;width:100%;padding:10% 4%;text-align:left;background:#f4f0ea;color:#2b2723;font-size:4cqw;line-height:1.4;opacity:var(--screen,1)}
+.om-visit header{background:#fffdfa;border-radius:3cqw;padding:4cqw;margin:4cqw 0}
+.om-visit header b{display:block;font-size:6cqw}
+.om-visit header span{display:block;color:#2f5b4c;margin-top:3cqw}
+.om-visit .vx-grid{display:grid;grid-template-columns:1fr 1fr;gap:2cqw;margin:2cqw 0 5cqw}
+.om-visit .vx-grid div{background:var(--wash);display:flex;align-items:center;gap:1.6cqw;padding:3cqw 1.5cqw;border-radius:3cqw;font-size:3.6cqw;font-weight:700}
+.om-visit .vx-grid svg{background:var(--chip);padding:2cqw;flex:none;width:10cqw;height:10cqw;border-radius:3cqw}
+.om-visit .vx-grid:last-of-type{grid-template-columns:repeat(3,1fr)}
+.om-visit .vx-grid:last-of-type div{flex-direction:column}
+.om-visit footer{padding:4cqw;background:#3e6b5c;color:#fffdfa;text-align:center;border-radius:3cqw;font-weight:700}
+.pk-device .om-visit[hidden]{display:none!important}
+#office-mobile button,.pk-device,.pk-switch{scroll-margin-bottom:88px}
+@media(max-width:719px) and (min-height:601px) and (prefers-reduced-motion:no-preference){
+ .owner .pk-ready .pk-stage{padding:12px 0 72px}
+ .owner .pk-ready .pk-device{height:min(42svh,calc(100svh - 375px))}
+}
