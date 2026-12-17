@@ -757,6 +757,38 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
 .owner .guided article{border-left:3px solid #e7e1d8;padding:28px 0 28px 28px;min-height:49vh;transition:border-color .3s}
 .owner .guided article.current{border-color:#3e6b5c}
 .owner .guided h3{display:flex;align-items:center;gap:14px;font-size:27px;color:#2b2723;letter-spacing:-.035em}
+</style><style>
+#one-visit{background:radial-gradient(ellipse at 78% 54%,#3e6b5c,transparent 53%),#2c5044}
+#one-visit .o-wrap{grid-template-columns:1fr 1fr;gap:7%}
+#one-visit h2{font-size:clamp(38px,4.65vw,70px);letter-spacing:-.055em;line-height:1.04;padding:0}
+#one-visit h2 em{color:#c8e2d6}
+#one-visit .join-copy{font-size:clamp(17px,1.45vw,21px);line-height:1.5;max-width:440px;margin:24px 0}
+#one-visit a,#one-visit .o-wrap p,#one-visit small{color:#e4ede8}
+.join-switch:not([hidden]){display:flex;border-radius:40px;padding:4px;background:#203f36;width:fit-content;margin:0 auto 22px}
+#one-visit button{background:none;border:0;font-size:14px;font-weight:700;color:#fffdfa;padding:10px 16px;border-radius:28px}
+#one-visit button[aria-pressed=true]{background:#fffdfa;color:#2f5b4c}
+#one-visit button:focus-visible{outline:3px solid #f5edd6;outline-offset:3px}
+.join-board{border-radius:24px;padding:24px;background:#f4f0ea;color:#2b2723;box-shadow:0 20px 45px -25px #142e28}
+.join-top{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin-bottom:16px}
+.join-top strong{font-size:18px}
+.join-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative}
+.join-card{background:#fffdfa;border-radius:14px;border:1px solid #e7e1d8;padding:16px;font-size:15px;display:flex;flex-direction:column;align-items:start;color:#4f4841}
+.join-card b{font-size:clamp(16px,1.5vw,22px);letter-spacing:-.03em;color:#2b2723;line-height:1.25;margin-top:3px;min-height:2.5em}
+.join-card .jr-chip{background:var(--wash);padding:9px;border-radius:11px;display:flex;margin-bottom:10px}
+.join-result{font-size:17px;margin:22px 0 8px;line-height:1.42;min-height:4.26em}
+#one-visit small{font-size:13px}
+.linked .apart,#one-visit:not(.linked) .together{display:none}
+#one-visit:not(.linked) .join-board{background:transparent;box-shadow:none}
+#one-visit:not(.linked) .join-top{color:#fffdfa}
+#one-visit:not(.linked) .join-card:nth-child(odd){transform:translate(-6%,4%) rotate(-3deg)}
+#one-visit:not(.linked) .join-card:nth-child(even){transform:translate(6%,-3%) rotate(3deg)}
+@media(prefers-reduced-motion:no-preference){
+.join-card{transition:transform .65s cubic-bezier(.22,1,.36,1)}
+.join-board,.join-top{transition:background .5s,color .5s,box-shadow .5s}
+.linked .join-card .together{display:block;animation:arrive .45s .2s both}
+}
+@media(max-width:960px){#one-visit .o-wrap{display:block}.join-demo{margin-top:34px}}
+@media(max-width:530px){.join-board{padding:14px}.join-card{padding:10px;font-size:13px}.join-top strong{font-size:15px}.join-top{font-size:12px}.join-card b{font-size:15px}#one-visit button{font-size:13px;padding:10px}.join-result{font-size:16px}}
 </style></head>
 <body class="look-heroes">
 
@@ -949,7 +981,45 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
 <div class="pk-stage"><div class="pk-intro"><p>THE HOMECAREOS CARER APP</p>
 <h2 id="p-title">Six jobs. <em>One pocket.</em></h2></div>
 <div class="pk-canvas"><div class="pk-device"><img src="/images/photos/observations-390.webp" loading="lazy" alt="HomecareOS Visit check-in" ><img src="/images/photos/emar-phone-390.webp" loading="lazy" alt="HomecareOS Medication" hidden><img src="/images/photos/obs-390.webp" loading="lazy" alt="HomecareOS Observations" hidden><img src="/images/photos/bodymap-390.webp" loading="lazy" alt="HomecareOS Body maps" hidden><img src="/images/photos/messaging-390.webp" loading="lazy" alt="HomecareOS Messages" hidden><img src="/images/photos/pay-390.webp" loading="lazy" alt="HomecareOS Projected pay" hidden></div><ul class="pk-items"><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Visit check-in</li><li style="--tone:#9a5a3c"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>Medication</li><li style="--tone:#4f6690"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>Observations</li><li style="--tone:#8a4a6f"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="5" r="1"/><path d="m9 20 3-6 3 6"/><path d="m6 8 6 2 6-2"/><path d="M12 10v4"/></svg>Body maps</li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Messages</li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>Projected pay</li></ul></div><div class="pk-switch" role="group" aria-label="Explore carer app screens"><button type="button" aria-pressed="true">Visit check-in</button><button type="button" aria-pressed="false">Medication</button><button type="button" aria-pressed="false">Observations</button><button type="button" aria-pressed="false">Body maps</button><button type="button" aria-pressed="false">Messages</button><button type="button" aria-pressed="false">Projected pay</button></div><a href="/features-mobile-app.html#visit-example">Try a visit ↗</a></div></section>
-<section class="pk-brand"><div class="o-wrap"><div><p>THE HOMECAREOS PROMISE</p><h2>Why pay extra<br>to hire your team?</h2></div><div><p>Why pay for a second system to hire the people who deliver care? Recruitment is included from day one. Applications become staff files when you hire.</p><a href="/compare.html">Compare providers ↗</a> &nbsp; <a href="/roadmap.html">See what’s next ↗</a></div></div></section><section id="agency-cost"><div class="o-wrap o-grid">
+<section class="pk-brand linked" id="one-visit" aria-labelledby="join-title">
+<div class="o-wrap"><div><p>THE HOMECAREOS DIFFERENCE</p>
+<h2 id="join-title">Home care has changed.<br><em>Why hasn’t the software?</em></h2>
+<div class="join-copy">A visit runs eight minutes over. Why should your team have to enter the same times again just to pay the carer?</div>
+<a href="#agency-cost">Compare your software costs ↓</a></div>
+<div class="join-demo">
+<div class="join-switch" role="group" aria-label="Compare ways of managing one visit" hidden>
+<button type="button" aria-pressed="false">Separate systems</button><button type="button" aria-pressed="true">HomecareOS</button></div>
+<div class="join-board"><div class="join-top"><strong>Morning visit</strong><span>Example · 09:00</span></div>
+<div class="join-cards"><div class="join-card"><span class="jr-chip" style="--tone:#2f6f86;--wash:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg></span><span>Rota</span><b><span class="apart">09:00–10:00</span><span class="together">60 min booked</span></b></div><div class="join-card"><span class="jr-chip" style="--tone:#6a5797;--wash:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"/></svg></span><span>Visit record</span><b><span class="apart">09:00–10:08</span><span class="together">68 min worked</span></b></div><div class="join-card"><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 13h5"/><path d="M10 17V9.5a2.5 2.5 0 0 1 5 0"/><path d="M8 17h7"/></svg></span><span>Invoice</span><b><span class="apart">Check booked time</span><span class="together">£30.00 billed</span></b></div><div class="join-card"><span class="jr-chip" style="--tone:#9a5a3c;--wash:#f6e9e0"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#9a5a3c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span><span>Carer pay</span><b><span class="apart">Check actual time</span><span class="together">£17.00 earned</span></b></div></div></div>
+<div class="join-result" role="status"><span class="apart">The rota says an hour. The carer worked 68 minutes. Which figure goes where?</span><span class="together">One visit supplies both figures. Bill the booked hour and pay all 68 minutes under these example rules.</span></div>
+<small>Illustrative rates of £30/hour billed and £15/hour paid.</small>
+</div></div></section>
+<script>
+(()=>{
+ const panel=document.getElementById('one-visit');
+ const group=panel.querySelector('.join-switch');
+ const buttons=[...group.querySelectorAll('button')];
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ let timer,observer;
+ function choose(linked){
+   clearTimeout(timer);
+   panel.classList.toggle('linked',linked);
+   buttons.forEach((button,i)=>button.setAttribute('aria-pressed',String(Boolean(i)===linked)));
+ }
+ group.hidden=false;
+ buttons.forEach((button,i)=>button.onclick=()=>{observer?.disconnect();choose(Boolean(i))});
+ if(!reduced.matches && 'IntersectionObserver' in window){
+   choose(false);
+   observer=new IntersectionObserver(entries=>{
+     if(!entries.some(e=>e.isIntersecting))return;
+     observer.disconnect();
+     timer=setTimeout(()=>choose(true),1600);
+   },{threshold:.6});
+   observer.observe(panel.querySelector('.join-board'));
+   reduced.addEventListener('change',()=>{observer.disconnect();choose(true)});
+ }
+})();
+</script><section id="agency-cost"><div class="o-wrap o-grid">
 <div><p class="o-label">New agency pricing</p><h2>£99 a month.<br>Five carers.</h2><p>£10 a month for each extra carer. No extra charge for office-only staff or service users. Recruitment and live data migration are included.</p><p>Compare equivalent software costs. Telephone support and live training, call and text bundles, and bespoke services are extra.</p><a href="/pricing.html">See everything included ↗</a> &nbsp; <a href="/compare.html">Compare providers ↗</a></div>
 <div class="o-calc">
 <label>Carers who deliver visits<input id="o-count" type="number" min="1" step="1" value="20" inputmode="numeric"></label>
