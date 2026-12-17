@@ -1,30 +1,30 @@
-body.look-heroes .jr{font:500 17px/1.55 "DM Sans",Arial,sans-serif;color:#153c32;background:#faf9f4}
+body.look-heroes .jr{font:500 17px/1.55 "Hanken Grotesk",Arial,sans-serif;color:#2b2723;background:#f4f0ea}
 .jr .jr-wrap{width:min(1200px,90%);margin:auto}
-.jr-nav{background:#103a31;border-bottom:1px solid #ffffff29}
+.jr-nav{background:#2f5b4c;border-bottom:1px solid #ffffff29}
 .jr-nav>div{display:flex;gap:clamp(14px,3vw,45px);align-items:center}
 .jr a,.jr button,.jr summary{cursor:pointer;font:inherit;font-weight:700;color:inherit;text-underline-offset:5px}
 .jr .jr-nav a{font-size:15px;color:#f7f6ef;padding:17px 0;text-decoration:none}
 .jr .jr-nav a:first-child{margin-right:auto}
-.jr .jr-nav a[aria-current],.jr .jr-nav a:hover{color:#ddf6b8;box-shadow:inset 0 -3px #ddf6b8}
-.jr-hero{color:#fff;background:radial-gradient(ellipse at 88% 85%,#336652,transparent 55%),#102e29}
+.jr .jr-nav a[aria-current],.jr .jr-nav a:hover{color:#e4ede8;box-shadow:inset 0 -3px #e4ede8}
+.jr-hero{color:#fff;background:radial-gradient(ellipse at 88% 85%,#336652,transparent 55%),#2c5044}
 .jr-grid{display:grid;grid-template-columns:1.14fr 1fr;align-items:center;gap:7%;padding-block:clamp(55px,6vw,100px)}
-body.look-heroes .jr h1,.jr-label,.jr-top{font:700 12px/1.55 "DM Sans",Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;text-align:left;margin:0 0 22px;color:#d9f4b8}
+body.look-heroes .jr h1,.jr-label,.jr-top{font:700 12px/1.55 "Hanken Grotesk",Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;text-align:left;margin:0 0 22px;color:#d9f4b8}
 body.look-heroes .jr h2{font:650 clamp(40px,5.4vw,78px)/1.02 "Hanken Grotesk",sans-serif;letter-spacing:-.06em;color:inherit;text-align:left;margin:0 0 24px}
-.jr em{font:italic 1em Georgia,serif;color:#dcf5b5;letter-spacing:-.06em}
+.jr em{font:600 1em "Hanken Grotesk",sans-serif;color:#e4ede8;letter-spacing:-.06em}
 .jr .jr-hero p{font-size:clamp(17px,1.4vw,21px);max-width:480px;color:#f1f4ec}
 .jr-buttons,.jr-links{margin-top:30px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;font-size:15px}
 .jr button{border:none}
-.jr .jr-watch,.jr .jr-go,.jr dialog button{padding:14px 20px;background:#dcf5b5;color:#102e29;border-radius:30px}
-.jr .jr-card{padding:clamp(20px,2.5vw,36px);color:#153c32;background:#fffcf6;border-radius:26px;box-shadow:0 26px 70px #08191440}
+.jr .jr-watch,.jr .jr-go,.jr dialog button{padding:14px 20px;background:#e4ede8;color:#2c5044;border-radius:30px}
+.jr .jr-card{padding:clamp(20px,2.5vw,36px);color:#2b2723;background:#fffdfa;border-radius:26px;box-shadow:0 26px 70px #08191440}
 .jr .jr-top{display:flex;justify-content:space-between;gap:10px;color:#456254;letter-spacing:.07em;font-size:11px;border-bottom:1px solid #dce3da;padding-bottom:14px;margin-bottom:15px}
 .jr-title{font:700 clamp(22px,2vw,30px)/1.22 "Hanken Grotesk",sans-serif;letter-spacing:-.035em}
-.jr-line,.jr small{display:block;color:#53695f;font-size:14px;font-weight:500}
+.jr-line,.jr small{display:block;color:#6c645c;font-size:14px;font-weight:500}
 .jr-line{margin-top:6px}
 .jr .jr-log{margin:18px 0;padding:0;list-style:none}
 .jr-log li{font-weight:700;font-size:16px;position:relative;padding:6px 0 6px 30px}
 .jr-log li:before{content:'✓';position:absolute;left:0;top:9px;background:#d6ebd4;border-radius:50%;width:20px;text-align:center;font-size:13px}
-.jr-note{background:#e5efdf;padding:15px;border-radius:13px;margin:16px 0;font-size:15px}
-.jr .jr-go{background:#164b3b;color:white;width:100%;border-radius:12px;font-size:16px}
+.jr-note{background:#e4ede8;padding:15px;border-radius:13px;margin:16px 0;font-size:15px}
+.jr .jr-go{background:#3e6b5c;color:white;width:100%;border-radius:12px;font-size:16px}
 .jr-options{margin-top:20px}
 .jr .jr-options button{display:block;width:100%;text-align:left;background:white;border:1px solid #c2cec5;padding:14px;border-radius:14px;margin:9px 0}
 .jr .jr-options button[aria-pressed=true]{border-color:#265b41;background:#edf6e9;box-shadow:inset 0 0 0 1px #265b41}
@@ -42,7 +42,7 @@ body.look-heroes .jr-proof h2{font-size:clamp(34px,4vw,55px)}
 .jr-proof details p{font-size:16px;margin:0 0 18px}
 .jr .jr-picture{background:#e2ecdf;padding:clamp(16px,2vw,32px);border-radius:22px;font-size:14px}
 .jr-picture img{width:100%;display:block;border-radius:9px;box-shadow:0 9px 24px #14382920;margin-bottom:17px}
-.jr dialog{margin:auto;width:min(94vw,1100px);border:0;border-radius:16px;background:#102e29;padding:12px}
+.jr dialog{margin:auto;width:min(94vw,1100px);border:0;border-radius:16px;background:#2c5044;padding:12px}
 .jr dialog::backdrop{background:#071813df}
 .jr dialog form{text-align:right;margin:0 0 10px}
 .jr dialog button{padding:7px 16px;font-size:14px}
@@ -51,8 +51,8 @@ body.look-heroes .jr-proof h2{font-size:clamp(34px,4vw,55px)}
 .jr-zoom img{min-width:800px;width:100%;display:block}
 .jr :focus-visible{outline:3px solid #de9a43;outline-offset:3px}
 @media(prefers-reduced-motion:no-preference){.jr-log li:last-child,.jr dialog[open]{animation:jr-in .32s ease-out}@keyframes jr-in{from{transform:translateY(8px);opacity:.3}}}
-@media(max-width:860px){.jr .jr-wrap{max-width:620px}.jr-grid{grid-template-columns:100%;gap:34px;padding-block:40px}.jr-nav a:first-child{display:none}.jr-nav>div{gap:0;justify-content:space-between}.jr .jr-nav a{font-size:clamp(12px,3.4vw,15px)}.jr-buttons{gap:14px;margin-top:20px}.jr .jr-watch{padding:11px 14px}body.look-heroes .jr h2{font-size:clamp(34px,9vw,54px)}.jr .jr-top{font-size:10px}.jr .jr-card{padding:18px}.jr .jr-go{font-size:15px}.jr-options b{font-size:12px}.jr .jr-nav a[aria-current]{color:#dcf5b5}}body.look-heroes .jr .jr-hero h2{font-size:clamp(42px,4.75vw,68px)}
+@media(max-width:860px){.jr .jr-wrap{max-width:620px}.jr-grid{grid-template-columns:100%;gap:34px;padding-block:40px}.jr-nav a:first-child{display:none}.jr-nav>div{gap:0;justify-content:space-between}.jr .jr-nav a{font-size:clamp(12px,3.4vw,15px)}.jr-buttons{gap:14px;margin-top:20px}.jr .jr-watch{padding:11px 14px}body.look-heroes .jr h2{font-size:clamp(34px,9vw,54px)}.jr .jr-top{font-size:10px}.jr .jr-card{padding:18px}.jr .jr-go{font-size:15px}.jr-options b{font-size:12px}.jr .jr-nav a[aria-current]{color:#e4ede8}}body.look-heroes .jr .jr-hero h2{font-size:clamp(42px,4.75vw,68px)}
 @media(max-width:860px){body.look-heroes .jr .jr-hero h2{font-size:clamp(34px,9vw,54px)}}
 body.look-heroes .jr .jr-buttons a{color:#fff;text-decoration:underline}
-body.look-heroes .jr .jr-buttons a:hover{color:#ddf6b8}
-body.look-heroes .jr .jr-links a{color:#154c3c;text-decoration:underline}
+body.look-heroes .jr .jr-buttons a:hover{color:#e4ede8}
+body.look-heroes .jr .jr-links a{color:#3e6b5c;text-decoration:underline}
