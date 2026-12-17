@@ -21,8 +21,8 @@ body.look-heroes .jr h2{font:650 clamp(40px,5.4vw,78px)/1.02 "Hanken Grotesk",sa
 .jr-line,.jr small{display:block;color:#6c645c;font-size:14px;font-weight:500}
 .jr-line{margin-top:6px}
 .jr .jr-log{margin:18px 0;padding:0;list-style:none}
-.jr-log li{font-weight:700;font-size:16px;position:relative;padding:6px 0 6px 30px}
-.jr-log li:before{content:'✓';position:absolute;left:0;top:9px;background:#d6ebd4;border-radius:50%;width:20px;text-align:center;font-size:13px}
+
+
 .jr-note{background:#e4ede8;padding:15px;border-radius:13px;margin:16px 0;font-size:15px}
 .jr .jr-go{background:#3e6b5c;color:white;width:100%;border-radius:12px;font-size:16px}
 .jr-options{margin-top:20px}
@@ -56,3 +56,24 @@ body.look-heroes .jr-proof h2{font-size:clamp(34px,4vw,55px)}
 body.look-heroes .jr .jr-buttons a{color:#fff;text-decoration:underline}
 body.look-heroes .jr .jr-buttons a:hover{color:#e4ede8}
 body.look-heroes .jr .jr-links a{color:#3e6b5c;text-decoration:underline}
+
+.jr-chip{display:inline-grid;vertical-align:middle;place-items:center;background:var(--wash);border-radius:10px;width:36px;height:36px;flex:none;margin-right:10px}
+.jr .jr-log li{display:flex;align-items:center;padding:8px 0;border-bottom:1px solid #e7e1d8;line-height:1.25;font-weight:700;font-size:15px}
+.jr-log li small{margin-top:3px}
+.jr-log strong{margin-left:auto;padding:4px 8px;border-radius:20px;font-size:12px;color:#6c645c;background:#f4f0ea}
+.jr-log li[data-state=done] strong,.jr-slot.covered{background:#e5efe9;color:#2f5b4c}
+.jr-log li[data-state=next] strong,.jr-slot{background:#f5edd6;color:#7a5d14}
+.jr-log li>div{padding-right:6px;flex:1}
+.jr-slot{display:flex;align-items:center;margin-top:20px;padding:10px;border-radius:12px;font-size:15px;font-weight:700}
+.jr-slot:not(.covered) .jr-chip:nth-child(2),.jr-slot.covered .jr-chip:first-child{display:none}
+.jr-impact{font-size:19px;letter-spacing:-.02em;font-weight:700;color:#2f5b4c;margin-bottom:8px}
+.jr-fin{align-items:center;font-size:15px}
+.jr-fin .jr-chip{width:27px;height:27px;margin-right:6px;border-radius:7px}
+.jr-fin svg{width:18px}
+.jr .jr-bars i{background:#3f7563}
+.jr .jr-bars i:last-child{background:#2f6f86}
+.jr .jr-go:focus-visible,.jr-options button:focus-visible{outline:3px solid #4f6690;outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){
+.jr-bars i{transition:width .16s}
+.jr-slot.covered,.jr-log li[data-state=done] .jr-chip{animation:jr-in .32s ease-out}}
+@media(max-width:400px){.jr-fin,.jr-log li small{font-size:13px}.jr .jr-log li{font-size:14px}.jr-log .jr-chip{width:29px;height:29px;margin-right:7px}}
