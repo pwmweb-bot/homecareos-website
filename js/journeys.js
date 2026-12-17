@@ -15,6 +15,29 @@ document.querySelectorAll('.jr').forEach(root=>{
     zoom.showModal();
   };
   const note=one('.jr-note'), go=one('.jr-go'), range=one('input');
+  const rule=one('[data-band]');
+  if(range && rule){
+    const count=one('[data-count]').parentElement.querySelector('input');
+    const money=value=>'£'+value.toLocaleString('en-GB',{minimumFractionDigits:2,maximumFractionDigits:2});
+    function calculate(){
+      const minutes=Number(range.value), visits=Number(count.value);
+      const band=minutes===45||minutes===60?minutes:
+        rule.value==='up'||(rule.value==='nearest'&&minutes>=53)?60:45;
+      const invoice=band===60?30:23, pay=minutes/4, left=invoice-pay;
+      one('output').textContent=minutes+' min';
+      one('[data-count]').textContent=visits;
+      one('[data-minutes]').textContent=band+'-minute band';
+      one('[data-bill]').textContent=money(invoice);
+      one('[data-pay]').textContent=money(pay);
+      one('.jr-bars i:first-child').style.width=invoice/30*100+'%';
+      one('.jr-bars i:last-child').style.width=pay/30*100+'%';
+      note.textContent='Invoice '+money(invoice)+' less '+money(pay)+' direct pay leaves '+money(left)+'.';
+      one('.jr-impact').textContent=money(left*visits)+' after direct pay for '+visits+(visits===1?' visit':' visits');
+    }
+    rule.onchange=range.oninput=count.oninput=calculate;
+    calculate();
+    return;
+  }
   if(range){
     const count=one('[aria-label="Visits like this per month"]');
     range.oninput=count.oninput=()=>{
