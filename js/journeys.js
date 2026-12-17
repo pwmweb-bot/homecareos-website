@@ -71,6 +71,26 @@ document.querySelectorAll('.jr').forEach(root=>{
     return;
   }
 
+  const pair=one('.hc-pair');
+  if(pair){
+    const story=[
+      [initial,go.textContent],
+      ['Alex discusses morning rounds at interview. Joan explains that she likes breakfast at 08:30.','Review checks and care plan →'],
+      ['The manager reviews Alex’s references and checks. Joan agrees a care plan that keeps her breakfast routine.','See the carer match →'],
+      ['Alex completes induction. With Joan’s agreement, the coordinator pairs Alex with Jo, an experienced colleague.','Show the first visit →'],
+      ['Monday, 08:30. Alex shadows Jo at Joan’s first breakfast visit. Joan chooses how she wants to be supported.','Replay both journeys ↻']
+    ];
+    let stage=0;
+    function show(){
+      pair.querySelectorAll('.hc-lane').forEach(lane=>lane.querySelectorAll('.hc-step').forEach((step,i)=>step.toggleAttribute('data-pending',i>stage)));
+      pair.querySelector('.hc-meet').toggleAttribute('data-pending',stage<4);
+      note.textContent=story[stage][0];
+      go.textContent=story[stage][1];
+    }
+    go.onclick=()=>{stage=(stage+1)%story.length;show()};
+    show();
+    return;
+  }
   const rows=[...root.querySelectorAll('.jr-log li')];
   const steps=root.dataset.topic==='compliance'?[
     [initial,go.textContent],
