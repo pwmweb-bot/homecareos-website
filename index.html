@@ -728,6 +728,35 @@ body.look-heroes :is(a,summary,button):focus-visible{outline:3px solid #b66b11;o
 html{scroll-padding-top:78px;scroll-behavior:auto}
 .owner :is(section,details)[id],.owner .st-try,.owner #agency-cost,.owner #agency-tour{scroll-margin-top:12px}
 @media(prefers-reduced-motion:no-preference){.owner a,.owner button{transition:color .2s,background-color .2s}}
+</style><style>
+.owner .o-flow{display:flex;align-items:center;justify-content:space-between;max-width:390px;margin:20px 0}
+.owner .o-flow>span{display:grid;gap:5px;justify-items:center;font-weight:700;font-size:14px;position:relative;flex:1}
+.o-flow>span+span:before{content:"→";position:absolute;left:0;top:8px;color:#6c645c}
+.o-flow .jr-chip{background:var(--wash);display:grid;place-items:center;width:44px;height:44px;border-radius:13px}
+.owner .bill-more{border-block:1px solid #e7e1d8;margin-bottom:18px}
+.owner .bill-more summary{padding:12px 0;cursor:pointer;font-weight:700;color:#2f5b4c}
+#o-compare b{float:right}
+#o-compare{font-size:15px;margin:18px 0}
+.bill-bar{background:#f4f0ea;border-radius:8px;margin:5px 0 12px}
+.bill-bar i{display:block;height:10px;background:#6a5797;border-radius:8px}
+.bill-bar:last-child i{background:#3e6b5c}
+.owner .o-tour figure{background:#e4ede8}
+.owner .o-calc{background:#fffdfa;border:1px solid #e7e1d8}
+@media(prefers-reduced-motion:no-preference){
+.bill-bar i{transition:width .32s}
+@keyframes arrive{from{opacity:0;transform:translateY(10px)}}
+@keyframes drift{from{transform:scale(1.05)}to{transform:scale(1)}}
+.st-art img.selected{animation:drift 4.8s ease-out both}
+.owner .o-steps :is(details[open],article.current) .o-flow>span,.owner .o-tour figure>img:not([hidden]){animation:arrive .42s ease-out both}
+.owner .o-steps .o-flow>span:nth-child(2){animation-delay:.12s!important}
+.owner .o-steps .o-flow>span:nth-child(3){animation-delay:.24s!important}
+}
+.owner .guided .o-grid{align-items:flex-start}
+.owner .guided figure{position:sticky;top:13vh;padding:22px}
+.owner .guided figure>img{max-height:37vh;object-fit:contain}
+.owner .guided article{border-left:3px solid #e7e1d8;padding:28px 0 28px 28px;min-height:49vh;transition:border-color .3s}
+.owner .guided article.current{border-color:#3e6b5c}
+.owner .guided h3{display:flex;align-items:center;gap:14px;font-size:27px;color:#2b2723;letter-spacing:-.035em}
 </style></head>
 <body class="look-heroes">
 
@@ -873,8 +902,8 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
 </div><div class="o-wrap st-stage">
 <div class="st-story">
 <h1>HomecareOS <span> / </span> UK home care software</h1>
-<div aria-live="polite" id="st-text"><h2>Care deserves<br><em>better software.</em></h2>
-<p>An inspector asks what changed after a late visit. Show who acted, what they did and what your team learned.</p></div>
+<div aria-live="polite" id="st-text"><h2>A late visit.<br><em>Can you prove<br>what changed?</em></h2>
+<p>When an inspector asks, follow the record from the first report to the change your team made.</p></div>
 <div class="st-controls"><button aria-haspopup="dialog" id="st-play" type="button"><span aria-hidden="true">▶︎</span> Watch film · 0:19</button><a href="#agency-tour" id="st-see">See how it works ↓</a></div>
 </div>
 <div role="group" class="st-track" aria-label="Choose a story"><button type="button" aria-pressed="true" data-story="0"><small class="hc-symbol" style="--glyph:#2f6f86;--tint:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></small>Compliance<span>0:19</span></button>
@@ -888,12 +917,12 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
 <div class="st-row"><a id="st-alt" href="https://www.youtube.com/watch?v=ArKcu_13Lok" target="_blank" rel="noopener">YouTube ↗</a><button type="button" id="st-product">Explore the software ↓</button><button type="button" id="st-next">People →</button></div></dialog>
 <div class="st-offer"><div class="o-wrap"><span>New agencies from <b>£99/month</b> for five carers</span><a href="#agency-cost">Compare costs ↓</a><a class="o-button" href="/booking.html">Book a 15-minute demo ↗</a></div></div>
 <section class="o-wrap o-tour" id="agency-tour">
-<p class="o-label">Inside HomecareOS</p><h2>What happens next?</h2><p class="agency-answer">HomecareOS is software for UK domiciliary care agencies. It connects recruitment and care plans with scheduling, compliance, invoicing and carer pay.</p>
+<p class="o-label">Inside HomecareOS</p><h2>Four decisions. One agency.</h2><p class="agency-answer">HomecareOS is software for UK domiciliary care agencies. It connects recruitment and care plans with scheduling, compliance, invoicing and carer pay.</p>
 <div class="o-grid"><div class="o-steps">
-<details open><summary><small class="hc-symbol" style="--glyph:#2f6f86;--tint:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></small>Compliance</summary><p><strong>An inspector asks what happened after a late visit.</strong></p><p>Track each action and who took it. An incident stays open until the team has shared the learning.</p><a href="/features-compliance.html">Compliance tools ↗</a> &nbsp; <a href="/features-training.html">Training ↗</a></details>
-<details ><summary><small class="hc-symbol" style="--glyph:#6a5797;--tint:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></svg></small>People</summary><p><strong>From first application to first shift.</strong></p><p>See who applied, chase missing checks and turn a successful application into a staff file. The recruitment portal is included in your plan.</p><a href="/features-recruitment.html">Recruitment ↗</a> &nbsp; <a href="/features-care-planning.html">Care planning ↗</a></details>
-<details ><summary><small class="hc-symbol" style="--glyph:#3f7563;--tint:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 13h5"/><path d="M10 17V9.5a2.5 2.5 0 0 1 5 0"/><path d="M8 17h7"/></svg></small>Profit</summary><p><strong>You planned an hour, but the visit took 68 minutes.</strong></p><p>Compare planned, actual, paid and charged time. Generate invoices and calculate carer pay from the same visits, using separate rules. See where extra time eats into your margin.</p><a href="/features-finance.html">Invoicing ↗</a> &nbsp; <a href="/features-carer-payroll.html">Pay calculations ↗</a></details>
-<details ><summary><small class="hc-symbol" style="--glyph:#2f6f86;--tint:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg></small>Scheduling</summary><p><strong>A carer calls in sick before the morning round.</strong></p><p>Compare available carers by distance, qualifications and continuity. Your coordinator chooses who covers the visit and updates the rota without starting from a blank sheet.</p><a href="/features-scheduling.html">Scheduling ↗</a> &nbsp; <a href="/features-mobile-app.html">Carer app ↗</a></details>
+<details open><summary><small class="hc-symbol" style="--glyph:#2f6f86;--tint:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></small>Compliance</summary><p><strong>An inspector asks what happened after a late visit.</strong></p><div class="o-flow" aria-hidden="true"><span><span class="jr-chip" style="--tone:#8e332d;--wash:#f8e5e1"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#8e332d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg></span>Report</span><span><span class="jr-chip" style="--tone:#4f6690;--wash:#e7ebf4"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#4f6690" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect x="3" y="5" width="6" height="6" rx="1"/><path d="m3 17 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg></span>Action</span><span><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span>Review</span></div><p>See who investigated, what changed and whether the team has been briefed.</p><a href="/features-compliance.html">Close an incident ↗</a> &nbsp; <a href="/features-training.html">Training ↗</a></details>
+<details ><summary><small class="hc-symbol" style="--glyph:#6a5797;--tint:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></svg></small>People</summary><p><strong>From first application to first shift.</strong></p><div class="o-flow" aria-hidden="true"><span><span class="jr-chip" style="--tone:#2f6f86;--wash:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4.268 21a2 2 0 0 0 1.727 1H18a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"/><path d="m9 18-1.5-1.5"/><circle cx="5" cy="14" r="3"/></svg></span>Apply</span><span><span class="jr-chip" style="--tone:#6a5797;--wash:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#6a5797" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 12a2 2 0 0 0 2-2V8H8"/><path d="M14 12a2 2 0 0 0 2-2V8h-2"/></svg></span>Check</span><span><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="10" cy="7" r="4"/><path d="M10.3 15H7a4 4 0 0 0-4 4v2"/><circle cx="17" cy="17" r="3"/><path d="m21 21-1.9-1.9"/></svg></span>Hire</span></div><p>Check references and carry the application into the staff file. Recruitment is included.</p><a href="/features-recruitment.html">Try hiring a carer ↗</a> &nbsp; <a href="/features-care-planning.html">Care planning ↗</a></details>
+<details ><summary><small class="hc-symbol" style="--glyph:#3f7563;--tint:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 13h5"/><path d="M10 17V9.5a2.5 2.5 0 0 1 5 0"/><path d="M8 17h7"/></svg></small>Profit</summary><p><strong>You planned an hour, but the visit took 68 minutes.</strong></p><div class="o-flow" aria-hidden="true"><span><span class="jr-chip" style="--tone:#4f6690;--wash:#e7ebf4"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#4f6690" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span>Visit</span><span><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 13h5"/><path d="M10 17V9.5a2.5 2.5 0 0 1 5 0"/><path d="M8 17h7"/></svg></span>Invoice</span><span><span class="jr-chip" style="--tone:#2f6f86;--wash:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#2f6f86" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span>Pay</span></div><p>Compare what you invoiced with what you paid. See the cost of those eight minutes.</p><a href="/features-finance.html">Test your margin ↗</a> &nbsp; <a href="/features-carer-payroll.html">Pay calculations ↗</a></details>
+<details ><summary><small class="hc-symbol" style="--glyph:#2f6f86;--tint:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg></small>Scheduling</summary><p><strong>A carer calls in sick before the morning round.</strong></p><div class="o-flow" aria-hidden="true"><span><span class="jr-chip" style="--tone:#7a5d14;--wash:#f5edd6"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7a5d14" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path d="M19 16v6"/><path d="M22 19h-6"/></svg></span>Gap</span><span><span class="jr-chip" style="--tone:#4f6690;--wash:#e7ebf4"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#4f6690" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></svg></span>Match</span><span><span class="jr-chip" style="--tone:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#3f7563" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M8 14h.01"/><path d="M12 14h.01"/><path d="M16 14h.01"/><path d="M8 18h.01"/><path d="M12 18h.01"/><path d="M16 18h.01"/></svg></span>Cover</span></div><p>Weigh travel time against familiar faces. Choose a qualified carer and update the rota.</p><a href="/features-scheduling.html">Find cover ↗</a> &nbsp; <a href="/features-mobile-app.html">Carer app ↗</a></details>
 </div><figure>
 <img  src="/images/photos/app-compliance-hub.webp" alt="HomecareOS Quality overview" loading="lazy"><img hidden src="/images/photos/recruitment-pipeline.webp" alt="HomecareOS Recruitment pipeline" loading="lazy"><img hidden src="/images/photos/app-finance-overview-800.webp" alt="HomecareOS Finance overview" loading="lazy"><img hidden src="/images/photos/rota-800.webp" alt="HomecareOS Visit rota" loading="lazy"><img hidden src="/images/photos/care-plan-overview-800.webp" alt="HomecareOS Service user care plan" loading="lazy">
 <figcaption>01 / 04 · Quality overview</figcaption>
@@ -921,10 +950,16 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
 <h2 id="p-title">Six jobs. <em>One pocket.</em></h2></div>
 <div class="pk-canvas"><div class="pk-device"><img src="/images/photos/observations-390.webp" loading="lazy" alt="HomecareOS Visit check-in" ><img src="/images/photos/emar-phone-390.webp" loading="lazy" alt="HomecareOS Medication" hidden><img src="/images/photos/obs-390.webp" loading="lazy" alt="HomecareOS Observations" hidden><img src="/images/photos/bodymap-390.webp" loading="lazy" alt="HomecareOS Body maps" hidden><img src="/images/photos/messaging-390.webp" loading="lazy" alt="HomecareOS Messages" hidden><img src="/images/photos/pay-390.webp" loading="lazy" alt="HomecareOS Projected pay" hidden></div><ul class="pk-items"><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Visit check-in</li><li style="--tone:#9a5a3c"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>Medication</li><li style="--tone:#4f6690"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>Observations</li><li style="--tone:#8a4a6f"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="5" r="1"/><path d="m9 20 3-6 3 6"/><path d="m6 8 6 2 6-2"/><path d="M12 10v4"/></svg>Body maps</li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Messages</li><li style="--tone:#3f7563"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>Projected pay</li></ul></div><div class="pk-switch" role="group" aria-label="Explore carer app screens"><button type="button" aria-pressed="true">Visit check-in</button><button type="button" aria-pressed="false">Medication</button><button type="button" aria-pressed="false">Observations</button><button type="button" aria-pressed="false">Body maps</button><button type="button" aria-pressed="false">Messages</button><button type="button" aria-pressed="false">Projected pay</button></div><a href="/features-mobile-app.html#visit-example">Try a visit ↗</a></div></section>
 <section class="pk-brand"><div class="o-wrap"><div><p>THE HOMECAREOS PROMISE</p><h2>Why pay extra<br>to hire your team?</h2></div><div><p>Why pay for a second system to hire the people who deliver care? Recruitment is included from day one. Applications become staff files when you hire.</p><a href="/compare.html">Compare providers ↗</a> &nbsp; <a href="/roadmap.html">See what’s next ↗</a></div></div></section><section id="agency-cost"><div class="o-wrap o-grid">
-<div><p class="o-label">New agency pricing</p><h2>What changes your bill?</h2><p>Recruitment and live data migration are included. Five carers for £99 a month, then £10 per additional carer. Add an office coordinator or take on more clients and your software price stays the same if your carer count stays the same.</p><p>Compare equivalent software costs. Telephone support and live training, call and text bundles, and bespoke services are extra.</p><a href="/pricing.html">See everything included ↗</a> &nbsp; <a href="/compare.html">Compare providers ↗</a></div>
+<div><p class="o-label">New agency pricing</p><h2>£99 a month.<br>Five carers.</h2><p>£10 a month for each extra carer. No extra charge for office-only staff or service users. Recruitment and live data migration are included.</p><p>Compare equivalent software costs. Telephone support and live training, call and text bundles, and bespoke services are extra.</p><a href="/pricing.html">See everything included ↗</a> &nbsp; <a href="/compare.html">Compare providers ↗</a></div>
 <div class="o-calc">
 <label>Carers who deliver visits<input id="o-count" type="number" min="1" step="1" value="20" inputmode="numeric"></label>
-<label>Current monthly software cost (£) <small>Optional</small><input id="o-spend" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Enter your spend"></label>
+<label>Main software per month (£) <small>Optional</small><input id="o-spend" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Enter your spend"></label>
+<details class="bill-more"><summary>Add separate subscriptions</summary>
+<p>Only include tools you would replace. Leave anything already in your main bill out.</p>
+<label>Recruitment per month (£)<input type="number" min="0" step="0.01" inputmode="decimal" id="o-hiring" placeholder="0"></label>
+<label>Other software per month (£)<input type="number" min="0" step="0.01" inputmode="decimal" id="o-other" placeholder="0"></label>
+</details>
+<div id="o-compare" hidden><div>Your software <b id="o-total"></b></div><div class="bill-bar"><i></i></div><div>HomecareOS <b id="o-ours"></b></div><div class="bill-bar"><i></i></div></div>
 <div aria-live="polite"><small>HomecareOS software</small><div id="o-price">£249 / month</div><p id="o-diff">£2,988 over 12 months at this rate.</p></div>
 <fieldset class="bill-test"><legend>Try adding someone</legend>
 <button type="button" aria-pressed="true" data-role="0">Coordinator</button>
@@ -956,7 +991,7 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
  };
  const steps=[...document.querySelectorAll('.o-steps details')];
  const shots=[...document.querySelectorAll('.o-tour img')];
- const stories=[["inspection", "Compliance", "Care deserves", "better software.", "An inspector asks what changed after a late visit. Show who acted, what they did and what your team learned.", 19, "ArKcu_13Lok"], ["dawn-risk", "People", "Hire a carer.", "Skip the retyping.", "Track applications, references and checks in one place. When you hire, the staff file is already started.", 16, "IASoxf7VT0w"], ["finance", "Profit", "An hour becomes", "68 minutes.", "See what you billed, what you paid and how those eight minutes affect your margin.", 11, "wMJMlJfc0ME"], ["double-up", "Scheduling", "One visit. Two carers.", "Same time.", "Plan a double-up and see who can cover a gap without losing sight of the rest of the rota.", 14, "Ztgo1W4_578"]];
+ const stories=[["inspection", "Compliance", "A late visit.", "Can you prove<br>what changed?", "When an inspector asks, follow the record from the first report to the change your team made.", 19, "ArKcu_13Lok"], ["dawn-risk", "People", "Hire a carer.", "Skip the retyping.", "Track applications, references and checks in one place. When you hire, the staff file is already started.", 16, "IASoxf7VT0w"], ["finance", "Profit", "An hour becomes", "68 minutes.", "See what you billed, what you paid and how those eight minutes affect your margin.", 11, "wMJMlJfc0ME"], ["double-up", "Scheduling", "One visit. Two carers.", "Same time.", "Plan a double-up and see who can cover a gap without losing sight of the rest of the rota.", 14, "Ztgo1W4_578"]];
  const pocket=document.querySelector('.pocket');
  const device=pocket.querySelector('.pk-device');
  const cards=[...pocket.querySelectorAll('li')];
@@ -1031,8 +1066,12 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
  get('close').onclick=()=>cinema.close();
  cinema.onclose=()=>player.pause();
  get('next').onclick=()=>{selectStory((current+1)%4);watch()};
- get('see').onclick=()=>steps[current].open=true;
- get('product').onclick=()=>{cinema.close();steps[current].open=true;document.getElementById('agency-tour').scrollIntoView({behavior:'instant'})};
+ function visitChapter(){
+   steps[current].open=true;
+   (chapters[current]||document.getElementById('agency-tour')).scrollIntoView({block:chapters.length?'center':'start',behavior:'instant'});
+ }
+ get('see').onclick=e=>{e.preventDefault();visitChapter()};
+ get('product').onclick=()=>{cinema.close();visitChapter()};
  player.onended=()=>get('product').focus();
 
  el('enlarge').onclick=()=>{
@@ -1047,15 +1086,56 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
    el('people').textContent=shots[1].hidden?'View recruitment →':'View the service user’s care plan →';
    document.querySelector('.o-tour figcaption').textContent='02 / 04 · '+(shots[1].hidden?'Service user care plan':'Recruitment pipeline');
  };
- steps.forEach((step,i)=>step.ontoggle=()=>{
-   if(!step.open)return;
-   steps.forEach(other=>{if(other!==step)other.open=false});
+ const tour=document.getElementById('agency-tour');
+ const list=tour.querySelector('.o-steps');
+ const guided=matchMedia('(min-width:961px) and (min-height:760px) and (prefers-reduced-motion:no-preference)');
+ let chapters=[],active=-1;
+ function showChapter(i){
+   if(active===i)return;
+   active=i;
+   chapters.forEach((chapter,j)=>chapter.classList.toggle('current',i===j));
    el('people').hidden=i!==1;
    el('people').textContent='View the service user’s care plan →';
    el('margin').hidden=i!==2;
    shots.forEach((img,j)=>img.hidden=i!==j);
    document.querySelector('.o-tour figcaption').textContent='0'+(i+1)+' / 04  ·  '+['Quality overview','Recruitment pipeline','Finance overview','Visit rota'][i];
+ }
+ steps.forEach((step,i)=>step.ontoggle=()=>{
+   if(!step.open||chapters.length)return;
+   steps.forEach(other=>{if(other!==step)other.open=false});
+   showChapter(i);
  });
+ function follow(){
+   if(!chapters.length)return;
+   const box=list.getBoundingClientRect();
+   if(box.bottom<0||box.top>innerHeight)return;
+   let i=0;
+   chapters.forEach((c,j)=>{if(c.getBoundingClientRect().top<innerHeight*.46)i=j});
+   showChapter(i);
+ }
+ function layout(){
+   tour.classList.toggle('guided',guided.matches);
+   if(guided.matches){
+     chapters=steps.map(step=>{
+       const article=document.createElement('article');
+       const heading=document.createElement('h3');
+       heading.innerHTML=step.querySelector('summary').innerHTML;
+       article.append(heading,...[...step.children].slice(1).map(el=>el.cloneNode(true)));
+       return article;
+     });
+     list.replaceChildren(...chapters);
+     active=-1;showChapter(0);follow();
+   }else{
+     chapters=[];
+     list.replaceChildren(...steps);
+     const selected=Math.max(0,active);
+     steps.forEach((s,i)=>s.open=i===selected);
+     active=-1;showChapter(selected);
+   }
+ }
+ layout();
+ guided.addEventListener('change',layout);
+ window.addEventListener('scroll',follow,{passive:true});
  const pricing=window.HomecareOSPricing;
  const people=[...document.querySelectorAll('.bill-test button')];
  let role=0;
@@ -1069,11 +1149,19 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
    const spend=el('spend'), money=pricing.formatPounds;
    el('price').textContent=price===null?'Check carer count':money(price)+' / month';
    let message='';
+   const inputs=[spend,el('hiring'),el('other')];
+   el('compare').hidden=true;
    if(price===null) message='Enter a whole number of carers, at least one.';
-   else if(!spend.validity.valid) message='Enter a cost of £0 or more, to the nearest penny.';
+   else if(inputs.some(input=>!input.validity.valid || input.valueAsNumber>Number.MAX_SAFE_INTEGER/3600)) message='Enter a cost of £0 or more, to the nearest penny.';
+   else if(!spend.value && inputs.slice(1).some(input=>input.value)) message='Enter your main software cost, or £0 if there is no main bill.';
    else if(!spend.value) message=money(price*12)+' over 12 months at this rate.';
    else {
-     const diff=Math.round(spend.valueAsNumber*100)-price*100;
+     const total=inputs.reduce((sum,input)=>sum+Math.round(Number(input.value)*100),0);
+     const diff=total-price*100;
+     el('compare').hidden=false;
+     el('total').textContent=money(total/100);
+     el('ours').textContent=money(price);
+     el('compare').querySelectorAll('i').forEach((bar,i)=>bar.style.width=100*(i?price*100:total)/Math.max(total,price*100)+'%');
      message=diff===0?'The same monthly software cost.':money(Math.abs(diff)*12/100)+(diff>0?' less':' more')+' over 12 months at these rates.';
    }
    el('diff').textContent=message;
@@ -1083,7 +1171,7 @@ html{scroll-padding-top:78px;scroll-behavior:auto}
      ['One more office-only coordinator','One more service user','One more carer delivering visits'][role]+
      ' adds '+money(next-price)+' a month. Your new total would be '+money(next)+'.';
  }
- if(pricing){el('count').oninput=el('spend').oninput=update;update()}
+ if(pricing){el('count').oninput=el('spend').oninput=el('hiring').oninput=el('other').oninput=update;update()}
 })();
 </script>
 <div class="owner finish">
