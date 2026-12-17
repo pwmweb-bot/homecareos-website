@@ -43,7 +43,7 @@
   <!-- AOS CSS -->
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="/styles-heroes.css?v=20261121p3"><noscript></noscript>
+  <link rel="stylesheet" href="/styles-heroes.css?v=20261217ui"><noscript></noscript>
   <link rel="stylesheet" href="/styles-film.css?v=20261203c"><!-- hcos:gtag -->
 <script>
   // Consent Mode v2. Defaults stay denied until cookie-consent.js updates them.
@@ -152,7 +152,29 @@
     .anim-legend{margin:16px 0 0}
     @media (max-width:640px){.legend-3{grid-template-columns:1fr}}
   </style>
-</head>
+<style>
+#visit-example{background:#e4ede8;color:#2b2723;padding:clamp(48px,7vw,110px) 5%;scroll-margin-top:90px;font:500 16px/1.45 'Hanken Grotesk',sans-serif}
+#visit-example .vx-layout{display:grid;grid-template-columns:1fr minmax(360px,410px);gap:7%;max-width:1050px;margin:auto;align-items:center}
+#visit-example h2{color:#2b2723;font-size:clamp(36px,5vw,68px);line-height:1.01;letter-spacing:-.055em;margin:20px 0}
+#visit-example p{color:#4f4841;font-size:19px;max-width:410px;margin:18px 0}
+#visit-example small{font-weight:700;font-size:12px;letter-spacing:.1em;color:#2f5b4c;text-transform:uppercase}
+#visit-example .vx-screen{background:#f4f0ea;padding:16px;border:5px solid #fffdfa;border-radius:32px;box-shadow:0 26px 60px -32px #2c504473;font-size:15px;text-align:left}
+#visit-example .vx-box{border:1px solid #ded4c6;background:#fffdfa;padding:14px;border-radius:11px;margin-bottom:12px}
+#visit-example .vx-status{float:right;font-size:12px;color:#4f6690;background:#e7ebf4;padding:5px 9px;border-radius:30px}
+#visit-example .vx-alert{background:#f5edd6;color:#7a5d14;display:inline-block;margin:9px 0 0;padding:3px 9px;border-radius:20px;font-size:13px}
+#visit-example .vx-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:6px 0 12px}
+#visit-example .vx-grid div{background:var(--wash);display:flex;align-items:center;gap:7px;padding:9px;font-weight:700;font-size:14px;border-radius:12px;border:1px solid color-mix(in srgb,var(--chip) 28%,white)}
+#visit-example svg{vertical-align:middle}
+#visit-example .vx-grid svg{background:var(--chip);border-radius:10px;padding:7px;width:35px;height:35px;box-sizing:border-box;flex:none}
+#visit-example .vx-grid:last-child{grid-template-columns:repeat(3,1fr)}
+#visit-example .vx-grid:last-child div{flex-direction:column}
+#visit-example button{background:#3e6b5c;color:white;border:none;border-radius:12px;font:700 17px/1.4 'Hanken Grotesk',sans-serif;padding:14px;cursor:pointer;width:100%}
+#visit-example button:hover{background:#2c5044}
+#visit-example button:focus-visible{outline:3px solid #4f6690;outline-offset:3px}
+#visit-example [hidden]{display:none!important}
+@media(max-width:780px){#visit-example .vx-layout{grid-template-columns:100%;gap:20px;max-width:430px}#visit-example .vx-screen{padding:10px}#visit-example .vx-grid div{padding:7px 3px;gap:4px;font-size:13px}}
+@media(max-width:370px){#visit-example .vx-grid div{flex-direction:column}}
+</style></head>
 <body class="look-heroes">
 
   <!-- Skip Link -->
@@ -294,7 +316,33 @@
     </header>
 
     <!-- Hero Section -->
-    <section class="section" aria-label="Carer Mobile App overview">
+    <section id="visit-example" aria-labelledby="vx-heading">
+<div class="vx-layout"><div><small>Carer app &nbsp; / &nbsp; Example visit</small>
+<h2 id="vx-heading">What changed since yesterday?</h2>
+<p>Last night, Joan’s knee was sore. This morning, a different carer is at the door.</p>
+<p id="vx-copy" aria-live="polite">The handover puts that change in front of the next carer before they clock in. Try clocking in below.</p></div>
+<div class="vx-screen"><div class="vx-box"><b class="vx-status">Scheduled</b><strong style="font-size:21px">Joan M.</strong><br>Personal care · 09:35 to 10:20<br><b class="vx-alert">Falls: high risk</b></div>
+<div id="vx-before"><div class="vx-box"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7a5d14" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg> <strong>At the door</strong><br>Key safe · 2 risks · 2 documents</div>
+<div class="vx-box" style="background:#fcf6eb;border-color:#dfb464"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7a5d14" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M13 8H7"/><path d="M17 12H7"/></svg> <strong>Handover</strong><br>Joan’s left knee was sore last night. Please go slowly on the stairs and tell the office if it’s worse.<br><small>Yesterday · 18:45</small></div></div>
+<div id="vx-during" hidden><b>To do</b><div class="vx-grid"><div style="--chip:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m3 17 2 2 4-4"/><path d="m3 7 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg>Tasks</div><div style="--chip:#9a5a3c;--wash:#f6e9e0"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"/><path d="m8.5 8.5 7 7"/></svg>Medicines</div></div><b>Record</b><div class="vx-grid"><div style="--chip:#4f6690;--wash:#e7ebf4"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg>Observations</div><div style="--chip:#8a4a6f;--wash:#f5e6ee"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="5" r="1"/><path d="m9 20 3-6 3 6"/><path d="m6 8 6 2 6-2"/><path d="M12 10v4"/></svg>Body map</div><div style="--chip:#2f6f86;--wash:#dfeef3"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>Photo</div><div style="--chip:#6a5797;--wash:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.375 2.625a1 1 0 0 1 3 3l-9.013 9.014a2 2 0 0 1-.853.505l-2.873.84a.5.5 0 0 1-.62-.62l.84-2.873a2 2 0 0 1 .506-.852z"/></svg>Note</div></div><b>Read</b><div class="vx-grid"><div style="--chip:#3f7563;--wash:#e5efe9"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg>Care plan</div><div style="--chip:#7a5d14;--wash:#f5edd6"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>Risks</div><div style="--chip:#6a5797;--wash:#ece8f5"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>Goals</div></div></div>
+<button type="button" aria-controls="vx-before vx-during" hidden>Clock in</button></div></div></section>
+<script>
+(()=>{
+ const panel=document.querySelector('#visit-example'), button=panel.querySelector('button'), copy=panel.querySelector('#vx-copy'), initial=copy.textContent;
+ const status=panel.querySelector('.vx-status'), before=panel.querySelector('#vx-before'), during=panel.querySelector('#vx-during');
+ button.hidden=false;
+ button.addEventListener('click',()=>{
+  const active=during.hidden;
+  before.hidden=active;
+  during.hidden=!active;
+  status.textContent=active?'In progress':'Scheduled';
+  status.classList.toggle('vx-alert',active);
+  copy.textContent=active?'The carer can check Joan’s care plan, record how she’s feeling and leave a note. Your team can see what happened during the visit.':initial;
+  button.textContent=active?'Replay handover':'Clock in';
+  if(button.getBoundingClientRect().bottom>innerHeight)button.scrollIntoView({block:'nearest'});
+ });
+})();
+</script><section class="section" aria-label="Carer Mobile App overview">
       <div class="container">
         <div class="feature-hero" data-reveal>
           <div class="feature-hero-content">
