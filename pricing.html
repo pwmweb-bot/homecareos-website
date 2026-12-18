@@ -36,14 +36,11 @@
   <meta name="twitter:image" content="https://www.homecareos.co.uk/images/photos/rota-og.png">
 
   <!-- Google Fonts -->
-  <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
-
   <!-- AOS CSS -->
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="styles-heroes.css?v=20261121p3">
+  <link rel="stylesheet" href="styles-heroes.css?v=20261218access">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -392,8 +389,7 @@
           <span aria-hidden="true">/</span>
           <span class="current" aria-current="page">Pricing</span>
         </nav>
-        <h1 data-reveal>UK home care software pricing, from <span class="accent-text">£99 a month</span>, including 5 carers</h1>
-        <p>For new agencies. Existing customers keep their agreed price.</p>
+        <h1 data-reveal>UK home care software pricing, from <span class="accent-text">£99 a month</span>, including 5 carers</h1><p class="hero-subtitle">For new agencies. Existing customers keep their agreed pricing.</p>
         <p data-reveal data-reveal-delay="100">HomecareOS is <strong>from £99 a month, including 5 carers, then £10 a month for each additional carer</strong>. Telephone support and training is an <strong>optional add-on</strong>. The <a href="features-recruitment.html">recruitment portal</a> is part of the plan. Your coordinators, managers and back-office team are always unmetered, and there is no cap on service users.</p>
         <p data-reveal data-reveal-delay="150">From £99 a month, including 5 carers, then £10 a month for each additional carer. Office staff who do not deliver visits and service users do not increase that price. Other suppliers price differently. CareLineLive also publishes office users as unmetered. The software includes records for CQC, CIW, the Care Inspectorate and RQIA. That is product support, not a claim that HomecareOS is deployed in every nation, and it is not an NHS England Assured Solutions listing.</p>
       </div>
@@ -453,7 +449,7 @@
 
           <div class="calculator-staff-input">
             <label for="staff-number">Carers who deliver visits</label>
-            <input type="range" id="staff-slider" class="calculator-slider" min="1" max="200" value="10" aria-valuemin="1" aria-valuemax="200" aria-valuenow="10" aria-describedby="staff-hint">
+            <input type="range" id="staff-slider" aria-label="Number of carers" class="calculator-slider" min="1" max="200" value="10" aria-valuemin="1" aria-valuemax="200" aria-valuenow="10" aria-describedby="staff-hint">
             <input type="number" id="staff-number" value="10" inputmode="numeric" aria-describedby="staff-hint">
             <p class="calculator-hint" id="staff-hint">Count carers who deliver visits. The fields below do not change the software price.</p>
             <label for="office-number">Office staff who do not deliver visits</label>
@@ -635,8 +631,8 @@
       <div class="container">
         <div class="section-header" data-reveal>
           <span class="label">Getting Going</span>
-          <h2 id="support-heading">Support and training, and what costs extra</h2>
-          <p>Software you cannot get started with is not cheap at any price. Here is what comes with each plan, and what sits outside the licence so there are no surprises later.</p>
+          <h2 id="support-heading">What’s included in support?</h2>
+          <p>Email and chat come with the software. We quote separately for telephone support and live training.</p>
         </div>
         <div class="feature-grid extras-grid">
           <div class="feature-content" data-reveal>
@@ -1279,15 +1275,14 @@
       targets.forEach(function(t){ io.observe(t); });
     })();
   </script>
-  <script src="/js/pricing.js?v=20261218a"></script>
+  <script src="/js/pricing.js?v=20261218a" data-plan="new-agency"></script>
   <script>
     /* Pricing calculator and billing toggle.
        Plain JS on purpose: the site sends a Content-Security-Policy without
        'unsafe-eval', which blocks Alpine's expression evaluation entirely. */
     (function () {
       /* From £99 a month, including 5 carers, then £10 a month for each
-         additional carer (Philip, 4 Dec 2026). Annual is 20% off, the same as
-         the app (packages/utils platform-pricing.ts). */
+         additional carer for new agencies. Confirm billing parity before release. */
       function t(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; }
       function show(id, on) { var el = document.getElementById(id); if (el) el.style.display = on ? '' : 'none'; }
       /* Annual 20% matches the app today. It is not part of the verified monthly formula. */

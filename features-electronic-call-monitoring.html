@@ -36,14 +36,12 @@
   <meta name="twitter:image" content="https://www.homecareos.co.uk/images/photos/rota.png">
 
   <!-- Google Fonts -->
-  <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
 
   <!-- AOS CSS -->
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="/styles-heroes.css?v=20261121p3"><noscript></noscript><!-- hcos:gtag -->
+  <link rel="stylesheet" href="/styles-heroes.css?v=20261218access"><noscript></noscript><!-- hcos:gtag -->
 <script>
   // Consent Mode v2. Defaults stay denied until cookie-consent.js updates them.
   window.dataLayer = window.dataLayer || [];
@@ -109,8 +107,18 @@
     .related-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
     @media (max-width:768px){.phone-split{grid-template-columns:1fr;gap:28px;text-align:center}}
   </style>
-</head>
-<body class="look-heroes">
+<link rel="stylesheet" href="/journeys.css?v=20261217people"><style>.watch-demo{scroll-margin-top:82px}</style><style>body.look-heroes .footer-brand .nav-logo span,body.look-heroes .footer-address{color:#dcf7ed!important}body.look-heroes :is(.mobile-cta-bar,.mobile-cta-bar a,.btn-primary,.soon-tag,.jr-nav){background:#254c40!important;color:white!important}body.look-heroes .mobile-cta-bar a span,body.look-heroes .jr-nav a{color:white!important}body.look-heroes #main-content .contact-strip a span,body.look-heroes :is(.film-summary,.film-playbar-len,.film-links a:not(.btn),.compare-pill,.contact-strip a span){color:#203f36!important}body.look-heroes .compare-pill:hover{background:#e4ede8!important}body.look-heroes :is(.jr-buttons a,.watch-box a,.pick button){min-height:44px;min-width:44px}body.look-heroes :is(.jr-buttons a,.watch-box a){display:inline-flex;align-items:center}body.look-heroes :focus-visible{outline:3px solid #fff!important;box-shadow:0 0 0 6px #10263c!important;outline-offset:0!important;scroll-margin-block:100px} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body.look-heroes *{animation:none!important;transition:none!important}}</style><noscript><style>.watch-demo .pick,.watch-demo [role=status]{display:none}</style></noscript><link rel="stylesheet" href="/feature-pages.css?v=20261218a">
+<style>
+#demo-electronic-call-monitoring .pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:none;padding:0;margin:18px 0}
+#demo-electronic-call-monitoring .pick button{display:flex;align-items:center;gap:10px;text-align:left;padding:12px;border:1px solid #d6e0d9;background:white;line-height:1.25}
+#demo-electronic-call-monitoring .pick button[aria-pressed=true]{background:#e9f3ed;border-color:#356251;box-shadow:inset 0 0 0 1px #356251}
+#demo-electronic-call-monitoring .pick small{margin:3px 0 0;font-size:12px}
+#demo-electronic-call-monitoring svg{flex:none}
+#demo-electronic-call-monitoring [role=status] span{display:block}
+#demo-electronic-call-monitoring [role=status] span+span{margin-top:10px}
+@media(max-width:480px){#demo-electronic-call-monitoring .pick button{flex-direction:column;padding:10px 3px;gap:6px;text-align:center;font-size:14px}}
+</style></head>
+<body class="look-heroes feature-page">
 
   <!-- Skip Link -->
   <a href="#main-content" class="skip-link" id="skip-link">Skip to main content</a>
@@ -236,35 +244,34 @@
   <main id="main-content" tabindex="-1">
 
     <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="features.html">Features</a>
-          <span aria-hidden="true">/</span>
-          <span class="current" aria-current="page">Electronic Call Monitoring</span>
-        </nav>
-        <h1>Electronic call monitoring for home care: GPS, NFC and QR clock in</h1>
-        <p>HomecareOS electronic call monitoring (ECM) is a domiciliary care call monitoring system that runs on the carer&rsquo;s own phone. Know that each visit happened, when it started and how long it lasted, with the arrival checked automatically against the address. No landline calls from the client&rsquo;s home, and a record that says how arrival was established.</p>
-        <div class="cta-actions" style="margin-top:20px">
-          <a href="/booking.html" class="btn btn-primary">Book a 15-minute demo</a>
-        </div>
-        <div class="contact-strip">
-          <a href="tel:01905674704" aria-label="Call 01905 674704"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><span>01905 674704</span></a>
-          <a href="mailto:hello@homecareos.co.uk" aria-label="Email hello@homecareos.co.uk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>hello@homecareos.co.uk</span></a>
-        </div>
-      </div>
-    </header>
+    <div class="jr watch-demo" id="demo-electronic-call-monitoring"><nav aria-label="Product journeys" class="jr-nav"><div class="jr-wrap"><a href="/features.html">All features ↗</a><a href="/features-compliance.html" data-tab="0" >Compliance</a><a href="/features-recruitment.html" data-tab="1" >People</a><a href="/features-finance.html" data-tab="2" >Profit</a><a href="/features-scheduling.html" data-tab="3" aria-current="true">Scheduling</a></div></nav><header class="jr-hero"><div class="jr-wrap jr-grid"><div>
+<h1>Electronic call monitoring for home care</h1>
+<h2>How was the visit<br><em>recorded?</em></h2>
+<p>Priya arrives at Joan’s at 09:35. Choose a method to see how the office can check her arrival.</p>
+<div class="jr-buttons"><a href="/#office-hud">See the office dashboard →</a><a href="/booking.html">Book a 15-minute demo →</a></div></div>
+<div class="watch-box"><div class="jr-top"><span>Visit record</span>Simulation</div><strong>J.M. · 09:35 – 10:20</strong>
+<noscript><p><b>GPS</b> Priya clocks in on her phone at Joan’s home. The office sees the clock-in time and a flag if the phone was too far from Joan’s registered address.</p><p><b>NFC</b> Priya holds her phone against a small tag inside Joan’s home. The visit record shows when Priya tapped the tag and identifies the check-in as NFC.</p><p><b>QR</b> Priya uses her phone’s camera to scan a printed QR code in Joan’s home. The office sees the time of the scan and that Priya used the QR code.</p><p><b>Office</b> A coordinator enters Priya’s arrival time manually. The record marks the time as a manual office entry. It doesn’t confirm Priya’s location.</p></noscript><div class="pick" role="group" aria-label="Compare clock-in methods"><button type="button" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Check location<small>GPS</small></span></button>
+<button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="10" height="18" rx="2"/><path d="M6 18h2m7-10q3 4 0 8m3-11q6 7 0 14"/></svg><span>Tap a tag<small>NFC</small></span></button>
+<button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zm11 0h3v3h4m-7 3h2m5-7v1"/></svg><span>Scan a code<small>QR code</small></span></button>
+<button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6M9 12 19 2l3 3-10 10-4 1zM16 5l3 3"/></svg><span>Enter a time<small>Office</small></span></button></div>
+<div role="status" aria-atomic="true" style="--tone:#25604c"><b>09:35 · GPS</b><span>Priya clocks in on her phone at Joan’s home.</span><span>The office sees the clock-in time and a flag if the phone was too far from Joan’s registered address.</span></div>
+<small>No signal? The phone saves the clock-in and sends it when it reconnects.</small>
+<a href="/features-carer-payroll.html">Follow visit times into payroll →</a></div></div></header></div>
+<script>(()=>{const root=document.getElementById('demo-electronic-call-monitoring'),steps=[["GPS","Check location","Priya clocks in on her phone at Joan’s home.","The office sees the clock-in time and a flag if the phone was too far from Joan’s registered address."],["NFC","Tap a tag","Priya holds her phone against a small tag inside Joan’s home.","The visit record shows when Priya tapped the tag and identifies the check-in as NFC."],["QR","Scan a code","Priya uses her phone’s camera to scan a printed QR code in Joan’s home.","The office sees the time of the scan and that Priya used the QR code."],["Office","Enter a time","A coordinator enters Priya’s arrival time manually.","The record marks the time as a manual office entry. It doesn’t confirm Priya’s location."]],buttons=root.querySelectorAll('.pick button'),status=root.querySelector('[role=status]');
+buttons.forEach((btn,j)=>btn.onclick=()=>{
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  status.style.setProperty('--tone',j===3?'#825100':'#25604c');
+  status.querySelector('b').textContent='09:35 · '+steps[j][0];
+  status.querySelectorAll('span').forEach((span,i)=>span.textContent=steps[j][i+2]);
+})})()</script>
 
     <!-- Hero Section -->
     <section class="section">
       <div class="container">
         <div class="feature-hero" data-reveal>
           <div class="feature-hero-content">
-            <span class="label">Electronic Call Monitoring</span>
-            <h2>Proof of Every Visit, Without the Landline</h2>
-            <p>Old call monitoring meant carers ringing an 0800 number from the client&rsquo;s landline. HomecareOS does it from the carer app. A carer clocks in by GPS, an NFC tag in the home, a printed QR code, or an office entry when something has gone wrong, and the method is stamped on the visit. Every GPS, NFC and QR clock in and clock out is checked against the person&rsquo;s registered address, and anything beyond 150 metres is flagged for a coordinator rather than blocked.</p>
+            <h2>Investigate a location flag</h2>
+            <p>If a check-in falls outside the expected area, your coordinator can review it.</p>
           </div>
           <!-- IMAGE SLOT: new preview Visits list with live status, laptop 1400x840 (add beside the phone shot) -->
           <div class="feature-hero-visual has-phone">
@@ -277,39 +284,15 @@
     <section class="section section-gray">
       <div class="container">
         <div class="text-center" style="margin-bottom:48px">
-          <h2 data-reveal>What You Get</h2>
+          <h2>Visit checks</h2>
         </div>
-        <div class="benefit-grid">
-          <div class="benefit-card" data-reveal>
-            <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 00-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
-            <h4>Four Ways to Clock In</h4>
-            <p>GPS, an NFC tag in the home, a printed QR code, or an office entry. Whichever was used is stamped on the visit, and an office entry is never dressed up as a verified one.</p>
-          </div>
-          <div class="benefit-card" data-reveal data-reveal-delay="100">
-            <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5l7 3v5c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9v-5z"/><path d="M8.7 12l2.3 2.3 4.3-4.6"/></svg></div>
-            <h4>Checked Against the Address</h4>
-            <p>Clock in and clock out are corroborated against the registered address. Past 150 metres the record flags itself for a coordinator, without locking an honest carer out.</p>
-          </div>
-          <div class="benefit-card" data-reveal data-reveal-delay="200">
-            <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0120 0"/><path d="M5 12.6a10 10 0 0114 0"/><path d="M8.5 16.4a5 5 0 017 0"/><line x1="12" y1="20" x2="12" y2="20"/></svg></div>
-            <h4>Works With No Signal</h4>
-            <p>Clock in and clock out are held on the phone and sent in order when a connection returns, so a dead zone costs nothing.</p>
-          </div>
-          <div class="benefit-card" data-reveal data-reveal-delay="300">
-            <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg></div>
-            <h4>Late and Missed, Your Thresholds</h4>
-            <p>Set how many minutes past the start a visit counts as late and then missed. The defaults are 15 and 45 minutes, and each agency can change them.</p>
-          </div>
-          <div class="benefit-card" data-reveal data-reveal-delay="400">
-            <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="9" y1="6" x2="20" y2="6"/><line x1="9" y1="12" x2="20" y2="12"/><line x1="9" y1="18" x2="20" y2="18"/><polyline points="4 6 5 7 7 5"/><polyline points="4 12 5 13 7 11"/><polyline points="4 18 5 19 7 17"/></svg></div>
-            <h4>Clock-Out Rules</h4>
-            <p>Optionally require tasks, a care note, medications or observations before clock out, and choose whether the app warns, asks for a reason or blocks.</p>
-          </div>
-          <div class="benefit-card" data-reveal data-reveal-delay="500">
-            <div class="benefit-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 20H7c2-1.5 2.5-4 2.5-6.5V8a3.5 3.5 0 016.5-1.8"/><line x1="6.5" y1="13" x2="14" y2="13"/></svg></div>
-            <h4>Actual Time Feeds Pay and Billing</h4>
-            <p>Actual visit times flow into timesheets, pay and invoices, kept separate from planned and charged time, so contract monitoring and payroll agree.</p>
-          </div>
+        <div class="feature-list">
+          <details><summary>Clock-in methods</summary><p>GPS, an NFC tag in the home, a printed QR code, or an office entry. Whichever was used is stamped on the visit, and an office entry is never dressed up as a verified one.</p></details>
+          <details><summary>Address checks</summary><p>Clock in and clock out are corroborated against the registered address. Past 150 metres the record flags itself for a coordinator, without locking an honest carer out.</p></details>
+          <details><summary>Offline visits</summary><p>Clock in and clock out are held on the phone and sent in order when a connection returns, so a dead zone costs nothing.</p></details>
+          <details><summary>Late and missed visits</summary><p>Set how many minutes past the start a visit counts as late and then missed. The defaults are 15 and 45 minutes, and each agency can change them.</p></details>
+          <details><summary>Clock-out rules</summary><p>Optionally require tasks, a care note, medications or observations before clock out, and choose whether the app warns, asks for a reason or blocks.</p></details>
+          <details><summary>Pay and billing</summary><p>Actual visit times flow into timesheets, pay and invoices, kept separate from planned and charged time, so contract monitoring and payroll agree.</p></details>
         </div>
       </div>
     </section>
