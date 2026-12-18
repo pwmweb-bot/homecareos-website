@@ -35,7 +35,7 @@ faqs:
   - q: Can I ask an older carer about their retirement plans in a stay interview?
     a: Be careful. Acas says that unless there is a good business reason, employers should not ask directly about retirement plans, and that it is best to leave it to workers to raise the subject. Ask every carer the same open question about how they see their work in the next year or two, and let them bring up anything personal themselves.
 cta_title: Replace leavers faster, without the paperwork chase
-cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £99 a month including 5 carers. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -209,7 +209,7 @@ Stay interviews help you keep the carers you have. When someone does leave, you 
 
 You track every applicant through seven stages: application, documents, references, DBS, interview, offer and onboarding, so you can see who is waiting on what. When you hire, the applicant becomes a carer record that is ready to add to the rota, with the details you collected already in place. If your stay interviews show that new starters struggle because the job was not what they expected, our guides to [writing a care worker job advert](/blog/care-worker-job-advert.html), [values-based recruitment](/blog/values-based-recruitment-social-care.html) and [how to recruit care workers in the UK](/blog/how-to-recruit-care-workers-uk.html) can help you fix that at the start.
 
-The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month including 5 carers**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £99 a month including 5 carers**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 

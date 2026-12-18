@@ -39,7 +39,7 @@ faqs:
   - q: What happens if we have a sponsor licence but no longer use it?
     a: From December 2026, UKVI's guidance treats a licence that has not been used for more than 12 months as inactive. You will be asked to surrender it or show you intend to sponsor a worker, normally within 3 months. If you do neither, UKVI says it will normally revoke the licence.
 cta_title: Keep every applicant's checks in one place
-cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £99 a month. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -132,4 +132,4 @@ Whether a carer is sponsored or not, the recruitment steps are the same, and the
 
 When you hire, the applicant becomes a carer record that is ready to add to your rota. Your office then adds them to the rota. For agencies that hold a licence, we also have a [visa sponsorship page](/features-visa-sponsorship.html).
 
-[See the HomecareOS recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free). It is part of the HomecareOS plan, from £49 a month. Or [book a 15-minute demo](https://www.homecareos.co.uk/booking.html), or call Phil on [01905 674704](tel:+441905674704).
+[See the HomecareOS recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free). It is part of the HomecareOS plan, from £99 a month. Or [book a 15-minute demo](https://www.homecareos.co.uk/booking.html), or call Phil on [01905 674704](tel:+441905674704).

@@ -37,7 +37,7 @@ faqs:
   - q: Who will enforce the Fair Pay Agreement?
     a: The government response says enforcement of pay terms will sit with the Fair Work Agency. Guidance on implementation and compliance will be published jointly by the Department of Health and Social Care and the negotiating body.
 cta_title: Recruit and track carers in one place
-cta_text: Whatever the 2028 pay deal brings, you still need to hire well. The HomecareOS recruitment portal is part of the HomecareOS plan, £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: Whatever the 2028 pay deal brings, you still need to hire well. The HomecareOS recruitment portal is part of the HomecareOS plan, £99 a month. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: See the recruitment portal
 cta_secondary_href: https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free
 ---
@@ -210,7 +210,7 @@ A national pay agreement should help the whole sector attract carers. You still 
 
 You then track each applicant through seven stages: application, documents, references, DBS, interview, offer and onboarding. When you hire someone, HomecareOS converts the applicant into a carer record, ready for you to add to the rota.
 
-The HomecareOS recruitment portal is **part of the HomecareOS plan, £49 a month**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, £99 a month**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 For more on hiring, see [how to recruit care workers in the UK](/blog/how-to-recruit-care-workers-uk.html), [writing a care worker job advert](/blog/care-worker-job-advert.html) and [employee engagement in home care](/blog/employee-engagement-home-care.html).
 

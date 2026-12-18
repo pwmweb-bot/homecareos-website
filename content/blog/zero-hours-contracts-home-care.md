@@ -35,7 +35,7 @@ faqs:
   - q: What is the fair pay agreement for care workers?
     a: The Employment Rights Act 2025 allows a negotiating body of employer and worker representatives to agree minimum pay and terms for adult social care in England. GOV.UK says negotiations begin in April 2027, with the first settlement introduced by April 2028. Terms and conditions are within its remit, so it is worth watching alongside the zero-hours reforms.
 cta_title: Recruit carers with a clear, tracked process
-cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £99 a month. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -137,7 +137,7 @@ Whatever contracts you settle on, you still need a steady flow of good applicant
 
 Read more about [applicant tracking for home care agencies](/blog/applicant-tracking-home-care-agencies.html).
 
-The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £99 a month**. [See the recruitment portal](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read about [recruitment features](/features-recruitment.html), [book a 15-minute demo](/booking.html), or call Phil on 01905 674704.
 
 ## Sources
 
