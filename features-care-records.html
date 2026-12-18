@@ -36,14 +36,11 @@
   <meta name="twitter:image" content="https://www.homecareos.co.uk/images/photos/rota-og.png">
 
   <!-- Google Fonts -->
-  <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
-
   <!-- AOS CSS -->
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="/styles-heroes.css?v=20261121p3"><noscript></noscript><!-- hcos:gtag -->
+  <link rel="stylesheet" href="/styles-heroes.css?v=20261218access"><noscript></noscript><!-- hcos:gtag -->
 <script>
   // Consent Mode v2. Defaults stay denied until cookie-consent.js updates them.
   window.dataLayer = window.dataLayer || [];
@@ -121,8 +118,9 @@
 </script>
 <script src="/js/book-demo.js?v=20261020" defer></script>
   <script src="/js/reveal.js?v=20260507" defer></script>
+<link rel="stylesheet" href="/journeys.css?v=20261217people"><style>.visitDemo .jr-card{font-size:16px}.visitDemo details{border-bottom:1px solid #ddd5ca;padding:14px 0}.visitDemo summary{color:#345e50}.visitDemo details[open] summary{margin-bottom:8px}.visitDemo summary:focus-visible{outline:3px solid #536b98}.visitDemo .entry{padding:15px;background:#e4ede8;border-radius:12px;margin:18px 0 4px}.visitDemo .entry b{display:block;color:#305947}.visitDemo .med{background:#f5edd6}.visitDemo .med b{color:#76581b}.visitDemo .jr-card a{display:block;margin-top:21px;color:#345e50}.visitDemo .gap{color:#982e27}.visitDemo{scroll-margin-top:74px}</style><link rel="stylesheet" href="/feature-pages.css?v=20261218a">
 </head>
-<body class="look-heroes">
+<body class="look-heroes feature-page">
 
   <!-- Skip Link -->
   <a href="#main-content" class="skip-link" id="skip-link">Skip to main content</a>
@@ -248,19 +246,18 @@
   <main id="main-content" tabindex="-1">
 
     <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="features.html">Features</a>
-          <span aria-hidden="true">/</span>
-          <span class="current" aria-current="page">Digital Care Records</span>
-        </nav>
-        <h1>Digital Care Records Where Every Change Leaves a Trail</h1>
-        <p>Care planning software for UK domiciliary agencies, with person-centred digital care records and complete audit trails. Dynamic care plans, electronic MAR, body maps, observations and outcome-focused goals, all linked to every visit, accessible from anywhere.</p>
-      </div>
-    </header>
+    <div class="jr visitDemo" id="story-care-records"><nav aria-label="Product journeys" class="jr-nav"><div class="jr-wrap"><a href="/features.html">All features ↗</a><a href="/features-compliance.html" data-tab="0" aria-current="true">Compliance</a><a href="/features-recruitment.html" data-tab="1" >People</a><a href="/features-finance.html" data-tab="2" >Profit</a><a href="/features-scheduling.html" data-tab="3" >Scheduling</a></div></nav><header class="jr-hero"><div class="jr-wrap jr-grid"><div>
+<h1>Digital care records for UK home care agencies</h1>
+<h2>Correct a note.<br><em>Keep the original.</em></h2>
+<p>Show an inspector what changed, who made the correction and why.</p>
+<div class="jr-buttons"><a href="/booking.html">Book a 15-minute demo →</a><a href="/features-mobile-app.html">See the carer app →</a></div></div>
+<div class="jr-card"><div class="jr-top"><span>Joan M. · Morning visit</span>Example</div>
+<div class="jr-title">Visit note history</div>
+<div class="entry"><b>10:12 · Corrected by Priya</b>“Joan made her own breakfast. I handed her a clean mug.”</div>
+<details><summary>Read the original note</summary><b>10:08 · Priya</b><br>“I made Joan’s breakfast and handed her a clean mug.”</details>
+<details><summary>Why did Priya correct it?</summary>“I wrote that I made breakfast, but Joan made it herself. I only handed her a mug.”</details>
+<a href="/features-emar.html#story-emar">See Joan’s medication record →</a>
+</div></div></header></div>
 
     <!-- Audience disambiguation: home care vs care homes -->
     <div class="audience-callout-wrap">
@@ -275,9 +272,8 @@
       <div class="container">
         <div class="feature-hero" data-reveal>
           <div class="feature-hero-content">
-            <span class="label">DIGITAL CARE RECORDS</span>
-            <h2>The record an inspector can trust, because nobody can edit it</h2>
-            <p>Filing cabinets overflowing with paper care plans. Illegible handwriting on MAR charts. Hours wasted searching for the right file before an inspection. Sound familiar? HomecareOS replaces it all with structured, searchable, real-time digital records that carers actually want to use, and regulators love to see.</p>
+            <h2>See the whole care record</h2>
+            <p>Read visit notes alongside care plans, observations and medication records.</p>
           </div>
           <div class="feature-hero-visual has-screenshot">
             <img src="images/photos/app-care-plan.webp" alt="HomecareOS digital care plan showing communication needs, preferences and review dates for a service user" width="1400" height="840" loading="lazy" decoding="async">
@@ -352,59 +348,23 @@
       <div class="container">
         <div class="section-header" data-reveal>
           <span class="label">Why Digital Records Matter</span>
-          <h2>What your carers record, and what it proves</h2>
+          <h2>What carers can record</h2>
           <p>Every feature is designed to improve outcomes for service users while making life easier for carers and managers.</p>
         </div>
 
-        <div class="card-grid" data-reveal>
+        <div class="feature-list">
 
-          <div class="benefit-card" data-reveal>
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            </div>
-            <h4>Person-Centred Care Plans</h4>
-            <p>The plan follows your nation, not England with the labels swapped: an English plan is built on CQC&rsquo;s quality statements, a Scottish one on the Care Inspectorate&rsquo;s themes. Risks, goals and medicines all link back to the section of the plan they belong to.</p>
-          </div>
+          <details><summary>Personal care plans</summary><p>The plan follows your nation, not England with the labels swapped: an English plan is built on CQC&rsquo;s quality statements, a Scottish one on the Care Inspectorate&rsquo;s themes. Risks, goals and medicines all link back to the section of the plan they belong to.</p></details>
 
-          <div class="benefit-card" data-reveal data-reveal-delay="50">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
-            </div>
-            <h4>Electronic MAR (eMAR)</h4>
-            <p>Nine outcome codes, not three. Refused and withheld are recorded as different events, because the person declining a dose and the carer deciding not to give it are clinically different things, and most systems collapse them into one. Controlled drugs and high-risk medicines carry their own flags and a witness field.</p>
-          </div>
+          <details><summary>Medication outcomes</summary><p>Nine outcome codes, not three. Refused and withheld are recorded as different events, because the person declining a dose and the carer deciding not to give it are clinically different things. Controlled drugs and high-risk medicines carry their own flags and a witness field.</p></details>
 
-          <div class="benefit-card" data-reveal data-reveal-delay="100">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M12 13v9"/><path d="M9 18h6"/></svg>
-            </div>
-            <h4>Body Map Documentation</h4>
-            <p>Tap the site on a body map and record what you found: bruising, redness, swelling, a skin tear, or where a patch went on. A patch record cannot be saved without a site, because rotation is the thing that gets audited.</p>
-          </div>
+          <details><summary>Body maps</summary><p>Tap the site on a body map and record what you found: bruising, redness, swelling, a skin tear, or where a patch went on. A patch record cannot be saved without a site, because rotation is the thing that gets audited.</p></details>
 
-          <div class="benefit-card" data-reveal>
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            </div>
-            <h4>Outcome-Focused Goals</h4>
-            <p>Goals carry a baseline, a measure and a review date, and progress is recorded at the visit rather than remembered at the review. They link to the care plan section they serve, so an outcome has somewhere to sit.</p>
-          </div>
+          <details><summary>Personal goals</summary><p>Goals carry a baseline, a measure and a review date, and progress is recorded at the visit rather than remembered at the review. They link to the care plan section they serve, so an outcome has somewhere to sit.</p></details>
 
-          <div class="benefit-card" data-reveal data-reveal-delay="50">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            </div>
-            <h4>A Trail Behind Every Change</h4>
-            <p>A medication record or care note can be corrected, but only one way: the correction needs a written reason, and the original wording, who changed it and when are kept in a history nobody can alter. A carer's visit note can never be deleted, so what was written at the door is always there to show an inspector.</p>
-          </div>
+          <details><summary>Changes to records</summary><p>A medication record or care note can be corrected, but only one way: the correction needs a written reason, and the original wording, who changed it and when are kept in a history nobody can alter. A carer's visit note can never be deleted, so what was written at the door is always there to show an inspector.</p></details>
 
-          <div class="benefit-card" data-reveal data-reveal-delay="100">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
-            </div>
-            <h4>Observation Tracking</h4>
-            <p>Ten observation types, from fluid and food intake to repositioning, mood, sleep and seizures. Anything outside the expected range raises an alert with an acknowledgement trail, so a rising temperature is chased rather than filed.</p>
-          </div>
+          <details><summary>Observations</summary><p>Ten observation types, from fluid and food intake to repositioning, mood, sleep and seizures. Anything outside the expected range raises an alert with an acknowledgement trail, so a rising temperature is chased rather than filed.</p></details>
 
         </div>
       </div>
@@ -956,3 +916,4 @@
   </script>
 </body>
 </html>
+
