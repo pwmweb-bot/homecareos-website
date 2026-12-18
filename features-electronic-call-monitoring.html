@@ -108,7 +108,16 @@
     @media (max-width:768px){.phone-split{grid-template-columns:1fr;gap:28px;text-align:center}}
   </style>
 <link rel="stylesheet" href="/journeys.css?v=20261217people"><style>.watch-demo{scroll-margin-top:82px}</style><style>body.look-heroes .footer-brand .nav-logo span,body.look-heroes .footer-address{color:#dcf7ed!important}body.look-heroes :is(.mobile-cta-bar,.mobile-cta-bar a,.btn-primary,.soon-tag,.jr-nav){background:#254c40!important;color:white!important}body.look-heroes .mobile-cta-bar a span,body.look-heroes .jr-nav a{color:white!important}body.look-heroes #main-content .contact-strip a span,body.look-heroes :is(.film-summary,.film-playbar-len,.film-links a:not(.btn),.compare-pill,.contact-strip a span){color:#203f36!important}body.look-heroes .compare-pill:hover{background:#e4ede8!important}body.look-heroes :is(.jr-buttons a,.watch-box a,.pick button){min-height:44px;min-width:44px}body.look-heroes :is(.jr-buttons a,.watch-box a){display:inline-flex;align-items:center}body.look-heroes :focus-visible{outline:3px solid #fff!important;box-shadow:0 0 0 6px #10263c!important;outline-offset:0!important;scroll-margin-block:100px} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body.look-heroes *{animation:none!important;transition:none!important}}</style><noscript><style>.watch-demo .pick,.watch-demo [role=status]{display:none}</style></noscript><link rel="stylesheet" href="/feature-pages.css?v=20261218a">
-</head>
+<style>
+#demo-electronic-call-monitoring .pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;background:none;padding:0;margin:18px 0}
+#demo-electronic-call-monitoring .pick button{display:flex;align-items:center;gap:10px;text-align:left;padding:12px;border:1px solid #d6e0d9;background:white;line-height:1.25}
+#demo-electronic-call-monitoring .pick button[aria-pressed=true]{background:#e9f3ed;border-color:#356251;box-shadow:inset 0 0 0 1px #356251}
+#demo-electronic-call-monitoring .pick small{margin:3px 0 0;font-size:12px}
+#demo-electronic-call-monitoring svg{flex:none}
+#demo-electronic-call-monitoring [role=status] span{display:block}
+#demo-electronic-call-monitoring [role=status] span+span{margin-top:10px}
+@media(max-width:480px){#demo-electronic-call-monitoring .pick button{flex-direction:column;padding:10px 3px;gap:6px;text-align:center;font-size:14px}}
+</style></head>
 <body class="look-heroes feature-page">
 
   <!-- Skip Link -->
@@ -237,15 +246,24 @@
     <!-- Page Header -->
     <div class="jr watch-demo" id="demo-electronic-call-monitoring"><nav aria-label="Product journeys" class="jr-nav"><div class="jr-wrap"><a href="/features.html">All features ↗</a><a href="/features-compliance.html" data-tab="0" >Compliance</a><a href="/features-recruitment.html" data-tab="1" >People</a><a href="/features-finance.html" data-tab="2" >Profit</a><a href="/features-scheduling.html" data-tab="3" aria-current="true">Scheduling</a></div></nav><header class="jr-hero"><div class="jr-wrap jr-grid"><div>
 <h1>Electronic call monitoring for home care</h1>
-<h2>Check how a visit<br><em>was logged.</em></h2>
-<p>See how each carer clocked in and which entries the office made manually.</p>
+<h2>How was the visit<br><em>recorded?</em></h2>
+<p>Priya arrives at Joan’s at 09:35. Choose a method to see how the office can check her arrival.</p>
 <div class="jr-buttons"><a href="/#office-hud">See the office dashboard →</a><a href="/booking.html">Book a 15-minute demo →</a></div></div>
 <div class="watch-box"><div class="jr-top"><span>Visit record</span>Simulation</div><strong>J.M. · 09:35 – 10:20</strong>
-<noscript><p>The record distinguishes GPS, NFC tag and QR code check-ins from manual office entries.</p></noscript><div class="pick" role="group" aria-label="Compare clock-in methods"><button type="button" aria-pressed="true">GPS</button><button type="button" aria-pressed="false">NFC</button><button type="button" aria-pressed="false">QR</button><button type="button" aria-pressed="false">Office</button></div>
-<div role="status" aria-atomic="true" style="--tone:#25604c"><b>09:35 · Location check</b><span>Priya clocks in on her phone. HomecareOS compares the location with Joan’s registered address and flags a mismatch for review.</span></div>
-<small>Compare four ways to record the same visit. Offline clock-ins sync when the phone reconnects.</small>
+<noscript><p><b>GPS</b> Priya clocks in on her phone at Joan’s home. The office sees the clock-in time and a flag if the phone was too far from Joan’s registered address.</p><p><b>NFC</b> Priya holds her phone against a small tag inside Joan’s home. The visit record shows when Priya tapped the tag and identifies the check-in as NFC.</p><p><b>QR</b> Priya uses her phone’s camera to scan a printed QR code in Joan’s home. The office sees the time of the scan and that Priya used the QR code.</p><p><b>Office</b> A coordinator enters Priya’s arrival time manually. The record marks the time as a manual office entry. It doesn’t confirm Priya’s location.</p></noscript><div class="pick" role="group" aria-label="Compare clock-in methods"><button type="button" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>Check location<small>GPS</small></span></button>
+<button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="10" height="18" rx="2"/><path d="M6 18h2m7-10q3 4 0 8m3-11q6 7 0 14"/></svg><span>Tap a tag<small>NFC</small></span></button>
+<button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zm11 0h3v3h4m-7 3h2m5-7v1"/></svg><span>Scan a code<small>QR code</small></span></button>
+<button type="button" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h13a2 2 0 0 0 2-2v-6M9 12 19 2l3 3-10 10-4 1zM16 5l3 3"/></svg><span>Enter a time<small>Office</small></span></button></div>
+<div role="status" aria-atomic="true" style="--tone:#25604c"><b>09:35 · GPS</b><span>Priya clocks in on her phone at Joan’s home.</span><span>The office sees the clock-in time and a flag if the phone was too far from Joan’s registered address.</span></div>
+<small>No signal? The phone saves the clock-in and sends it when it reconnects.</small>
 <a href="/features-carer-payroll.html">Follow visit times into payroll →</a></div></div></header></div>
-<script>(()=>{const root=document.getElementById('demo-electronic-call-monitoring'),steps=[["GPS","09:35 · Location check","Priya clocks in on her phone. HomecareOS compares the location with Joan’s registered address and flags a mismatch for review."],["NFC","09:35 · Tag scanned","Priya taps the tag in Joan’s home. The visit record shows when she clocked in and that she used NFC."],["QR","09:35 · Code scanned","Priya scans the printed code in Joan’s home. The visit record identifies QR as the clock-in method."],["Office","09:35 · Manual entry","A coordinator enters the time. The record identifies an office entry so reviewers can distinguish it from a carer’s check-in."]],buttons=root.querySelectorAll('.pick button'),status=root.querySelector('[role=status]');buttons.forEach((btn,j)=>btn.onclick=()=>{buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));status.style.setProperty('--tone',j===3?'#825100':'#25604c');status.querySelector('b').textContent=steps[j][1];status.querySelector('span').textContent=steps[j][2]})})()</script>
+<script>(()=>{const root=document.getElementById('demo-electronic-call-monitoring'),steps=[["GPS","Check location","Priya clocks in on her phone at Joan’s home.","The office sees the clock-in time and a flag if the phone was too far from Joan’s registered address."],["NFC","Tap a tag","Priya holds her phone against a small tag inside Joan’s home.","The visit record shows when Priya tapped the tag and identifies the check-in as NFC."],["QR","Scan a code","Priya uses her phone’s camera to scan a printed QR code in Joan’s home.","The office sees the time of the scan and that Priya used the QR code."],["Office","Enter a time","A coordinator enters Priya’s arrival time manually.","The record marks the time as a manual office entry. It doesn’t confirm Priya’s location."]],buttons=root.querySelectorAll('.pick button'),status=root.querySelector('[role=status]');
+buttons.forEach((btn,j)=>btn.onclick=()=>{
+  buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+  status.style.setProperty('--tone',j===3?'#825100':'#25604c');
+  status.querySelector('b').textContent='09:35 · '+steps[j][0];
+  status.querySelectorAll('span').forEach((span,i)=>span.textContent=steps[j][i+2]);
+})})()</script>
 
     <!-- Hero Section -->
     <section class="section">
