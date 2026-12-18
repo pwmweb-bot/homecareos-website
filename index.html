@@ -38,7 +38,7 @@
 
   <!-- Critical above-the-fold CSS (inlined to eliminate render-blocking) -->
   <style>
-    :root{--primary:#16323D;--primary-light:#24485A;--secondary:#0f172a;--accent:#E8A14A;--accent-hover:#CE8A2E;--bg:#f8fafc;--white:#fff;--gray-100:#f3f4f6;--gray-200:#e5e7eb;--gray-500:#6b7280;--gray-600:#4b5563;--gray-700:#374151;--radius-md:10px;--radius-lg:16px;--radius-full:9999px;--font-heading:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-body:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--container-wide:1400px}
+    :root{--primary:#16323D;--primary-light:#24485A;--secondary:#0f172a;--accent:#E8A14A;--accent-hover:#CE8A2E;--bg:#f8fafc;--white:#fff;--gray-100:#f3f4f6;--gray-200:#e5e7eb;--gray-500:#6b7280;--gray-600:#4b5563;--gray-700:#374151;--radius-md:10px;--radius-lg:16px;--radius-full:9999px;--font-heading:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--font-body:'Hanken Grotesk',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--container-wide:1400px}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%;overflow-x:hidden}
     body{font-family:var(--font-body);font-weight:400;line-height:1.7;color:var(--gray-700);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -148,16 +148,15 @@
 
   <!-- Preload LCP fonts (parallel with HTML parse) -->
   <link rel="preconnect" href="https://unpkg.com" crossorigin>
-  <link rel="preload" as="image" href="/images/photos/office-hud.webp" fetchpriority="high">
+  <link rel="preload" as="image" imagesrcset="/images/photos/office-hud-960.webp 960w, /images/photos/office-hud.webp 1902w" imagesizes="(max-width: 480px) 100vw, (max-width: 900px) 148vw, 100vw" href="/images/photos/office-hud.webp" fetchpriority="high">
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <!-- Render-blocking stylesheets: the previous async-onload pattern painted
        the compact critical CSS first, then reflowed the full nav and hero once
        styles.css arrived (desktop CLS ~0.5). Inner pages already load these
        blocking and score CLS 0. -->
-  <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="styles-heroes.css?v=20261217devices">
+  <link rel="stylesheet" href="styles-heroes.css?v=20261218access">
   
   
   
@@ -571,7 +570,7 @@ body.look-heroes .nav-toggle span{width:24px}
 .st-art img:nth-child(3){left:38%;object-position:25% 35%}
 .st-art:after{content:'';background:linear-gradient(90deg,#0b2422 18%,rgba(11,36,34,.93) 31%,rgba(11,36,34,.62) 47%,transparent 72%),linear-gradient(0deg,#081c1dfc,transparent 43%)}
 .st-stage{display:flex;flex-direction:column;justify-content:space-between;min-height:clamp(570px,76svh,830px);padding:clamp(64px,7vw,115px) 0 34px;gap:60px}
-body.look-heroes .owner .stories h1{color:#d7eabb;text-transform:uppercase;letter-spacing:.16em;font:700 12px "DM Sans",sans-serif;margin:0 0 27px}
+body.look-heroes .owner .stories h1{color:#d7eabb;text-transform:uppercase;letter-spacing:.16em;font:700 12px "Hanken Grotesk",sans-serif;margin:0 0 27px}
 .st-story h1 span{margin:0 9px;opacity:.6}
 body.look-heroes .owner .stories h2{font-size:clamp(52px,5.85vw,91px);color:white;line-height:1.02;letter-spacing:-.06em;margin-bottom:22px}
 .st-story em{font:italic 1.02em/1.04 "Hanken Grotesk",sans-serif;color:#e0f4bc;letter-spacing:-.062em}
@@ -668,7 +667,7 @@ body.look-heroes .owner .pk-brand h2{text-align:left;color:white;font-size:clamp
 </style><style>.owner .agency-answer{max-width:710px;font-size:clamp(17px,1.5vw,21px);color:#41564a}.owner .nation-links{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;padding:20px 0 32px;font-size:15px}@media(max-width:600px){.owner .nation-links{display:grid}}</style><style>body.look-heroes .nav{box-shadow:0 1px 0 #15392b10}
 body.look-heroes .nav.scrolled{box-shadow:0 6px 21px #133a3112}
 .owner :is(section,details)[id],.owner .st-try{scroll-margin-top:88px}
-.owner .stamp{font:750 12px/1.4 "DM Sans",sans-serif;color:#38604c;text-transform:uppercase;letter-spacing:.15em;margin-bottom:18px}
+.owner .stamp{font:750 12px/1.4 "Hanken Grotesk",sans-serif;color:#38604c;text-transform:uppercase;letter-spacing:.15em;margin-bottom:18px}
 .owner .desk{padding:clamp(18px,3vw,36px);border-radius:22px;background:#e5efe6;margin:20px auto 0}
 .desk-top,.desk-grid,.split,.voices{display:grid;align-items:center;gap:clamp(22px,4vw,60px)}
 .desk-top{grid-template-columns:auto 1fr;border-bottom:1px solid #bfd1c3;padding-bottom:18px;margin-bottom:24px}
@@ -989,7 +988,7 @@ body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02
          1. HERO / HEADER
          ============================================ -->
     <div class="owner">
-<section id="overview"><img src="/images/photos/office-hud.webp" width="1902" height="827" fetchpriority="high" alt="Care coordinators working beside an illustrative HomecareOS office dashboard"><div><small>HomecareOS · UK home care software</small><h1>Your whole agency.<br><span>One operating system.</span></h1>
+<section id="overview"><img srcset="/images/photos/office-hud-960.webp 960w, /images/photos/office-hud.webp 1902w" sizes="(max-width: 480px) 100vw, (max-width: 900px) 148vw, 100vw" src="/images/photos/office-hud.webp" width="1902" height="827" fetchpriority="high" alt="Care coordinators working beside an illustrative HomecareOS office dashboard"><div><small>HomecareOS · UK home care software</small><h1>Your whole agency.<br><span>One operating system.</span></h1>
 <p>Run your home care agency from one place. Manage recruitment, care plans, rotas, compliance and billing. Spot late visits and gaps in cover as they happen.</p><a class="o-button" href="/booking.html" data-track-placement="overview">Book a 15-minute demo ↗︎</a><div class="overview-jumps"><a href="#films">Explore the four pillars ↓</a><a href="#office-hud">Try the dashboard ↓</a></div></div></section><section class="partners-bar" aria-label="Care organisations and regulatory bodies">
       <div class="container">
         <span class="label">Care organisations and regulators across the UK and Ireland</span>
@@ -1017,9 +1016,9 @@ body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02
     </section>
 <header class="stories" id="films">
 <div class="st-art" aria-hidden="true"><img src="/images/video/heroes-inspection.webp" width="960" height="540" alt="" class="selected" fetchpriority="auto">
-<img src="/video/recruitment-portal/recruitment-portal-hero-poster-960.webp" width="960" height="540" alt="" class="" fetchpriority="low">
-<img src="/images/video/heroes-finance.webp" width="960" height="540" alt="" class="" fetchpriority="low">
-<img src="/images/video/heroes-double-up.webp" width="960" height="540" alt="" class="" fetchpriority="low">
+<img data-src="/video/recruitment-portal/recruitment-portal-hero-poster-960.webp" width="960" height="540" alt="" class="" fetchpriority="low">
+<img data-src="/images/video/heroes-finance.webp" width="960" height="540" alt="" class="" fetchpriority="low">
+<img data-src="/images/video/heroes-double-up.webp" width="960" height="540" alt="" class="" fetchpriority="low">
 </div><div class="o-wrap st-stage">
 <div class="st-story">
 <div class="overview-label">Inside HomecareOS · Four films</div>
@@ -1338,6 +1337,7 @@ body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02
    const [,name,title,sub,copy,secs,yt]=stories[i];
    tabs.forEach((t,j)=>{
      t.setAttribute('aria-pressed',String(i===j));
+     if(i===j && art[j].dataset.src && !art[j].hasAttribute("src")) art[j].src=art[j].dataset.src;
      art[j].classList.toggle('selected',i===j);
    });
    get('text').innerHTML='<h2>'+title+'<br><em>'+sub+'</em></h2><p>'+copy+'</p>';
@@ -1487,7 +1487,7 @@ body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02
   <div><p class="stamp">The agency film · 100 seconds</p><h2>It’s 6:58.<br><em>One carer is off sick.</em></h2>
   <p>Three visits need cover. Follow the team from the first phone call through to the last invoice.</p>
   <a href="https://www.youtube.com/watch?v=1yDxnCRYy_M">Watch on YouTube ↗</a></div>
-  <div><video controls playsinline preload="none" poster="/images/video/four-battles-100s.webp" aria-label="Four daily challenges in a home care agency" src="/video/films/four-battles-100s.mp4"><a href="/video/films/four-battles-100s.mp4">Open film</a></video><details><summary>Film transcript</summary><p>6:58. Monday morning. A carer&#x27;s off sick. Three visits. No cover. The clock is ticking. Every agency fights the same four battles. Every single day. One. Recruitment. Almost one in ten home care jobs is vacant. Nearly three in ten care workers leave every year. HomecareOS fights back. Online applications. Right to work, references and documents, all tracked. Approved? Straight onto your team. Two. Care planning. Paper plans go out of date. And then, the inspector calls. Record the assessment. HomecareOS drafts the plan. You check it. You sign it off. Every change, timestamped. Don&#x27;t wait for inspection week. See HomecareOS in action. Book your demo. Three. Scheduling. A sick call at seven. A missed visit by eight. And a phone that never stops ringing. The cover finder ranks who can step in. Who knows them. Who has the hours. Who&#x27;s close. Travel time, built in. And the phone system is live. Answer from any laptop. Divert to on-call out of hours. Four. Finance. Council rates sit around a quarter below the cost of care. Every lost minute hits your cash flow. Invoices from the visits that actually happened. Pay from actual times, minimum wage checked. The margin on every client. Four battles, one application. Most agencies are up and running within seven days of sending their data. Don&#x27;t wait for the next 6:58. Book a demo today, at homecareos.co.uk.</p></details></div>
+  <div><video controls playsinline preload="none" loading="lazy" poster="/images/video/four-battles-100s.webp" aria-label="Four daily challenges in a home care agency" src="/video/films/four-battles-100s.mp4"><a href="/video/films/four-battles-100s.mp4">Open film</a></video><details><summary>Film transcript</summary><p>6:58. Monday morning. A carer&#x27;s off sick. Three visits. No cover. The clock is ticking. Every agency fights the same four battles. Every single day. One. Recruitment. Almost one in ten home care jobs is vacant. Nearly three in ten care workers leave every year. HomecareOS fights back. Online applications. Right to work, references and documents, all tracked. Approved? Straight onto your team. Two. Care planning. Paper plans go out of date. And then, the inspector calls. Record the assessment. HomecareOS drafts the plan. You check it. You sign it off. Every change, timestamped. Don&#x27;t wait for inspection week. See HomecareOS in action. Book your demo. Three. Scheduling. A sick call at seven. A missed visit by eight. And a phone that never stops ringing. The cover finder ranks who can step in. Who knows them. Who has the hours. Who&#x27;s close. Travel time, built in. And the phone system is live. Answer from any laptop. Divert to on-call out of hours. Four. Finance. Council rates sit around a quarter below the cost of care. Every lost minute hits your cash flow. Invoices from the visits that actually happened. Pay from actual times, minimum wage checked. The margin on every client. Four battles, one application. Most agencies are up and running within seven days of sending their data. Don&#x27;t wait for the next 6:58. Book a demo today, at homecareos.co.uk.</p></details></div>
  </div><script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1564,9 +1564,9 @@ body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02
 </div>
 <div class="trust-links"><a href="/about.html">Meet the team ↗</a><a href="/roadmap.html">Explore the roadmap ↗</a></div></div></section>
 <section class="o-wrap library" id="guides"><p class="stamp">See the detail</p><h2>Take a closer look.</h2>
-<details id="recruitment"><summary>From application to staff file</summary><div class="split"><div><p>Follow references and checks through the recruitment portal, included in your plan.</p><a href="/features-recruitment.html">See recruitment ↗</a></div><video controls playsinline preload="none" poster="/video/recruitment-portal/recruitment-portal-hero-poster-960.webp" aria-label="Recruitment portal demonstration" src="/video/recruitment-portal/homecareos-recruitment-portal-hero-muted-loop.mp4"><a href="/video/recruitment-portal/homecareos-recruitment-portal-hero-muted-loop.mp4">Open film</a></video></div></details>
-<details id="cover-finder"><summary>How a coordinator finds cover</summary><div class="split"><div><p>Compare availability, travel, qualifications and continuity before choosing who takes the visit.</p><a href="/features-scheduling.html">Explore scheduling ↗</a></div><video controls playsinline preload="none" poster="/images/photos/tablet-rota-poster.webp" aria-label="Finding cover in the rota" src="/video/tablet-rota.mp4"><a href="/video/tablet-rota.mp4">Open film</a></video></div></details>
-<details id="services"><summary>Optional business services</summary><div class="split"><div><p>Need a website, phone service, IT support or help with a tender? We quote for these separately from your software. The seven days in the film is a target. We confirm timing after reviewing your data.</p><a href="/services.html">Explore services ↗</a></div><div><video controls playsinline preload="none" poster="/video/homecareos-difference-poster-960.webp" aria-label="The HomecareOS difference" src="/assets/video/social/homecareos-difference-16x9.mp4"><a href="/assets/video/social/homecareos-difference-16x9.mp4">Open film</a></video><details class="hero-film-transcript">
+<details id="recruitment"><summary>From application to staff file</summary><div class="split"><div><p>Follow references and checks through the recruitment portal, included in your plan.</p><a href="/features-recruitment.html">See recruitment ↗</a></div><video controls playsinline preload="none" loading="lazy" data-poster="/video/recruitment-portal/recruitment-portal-hero-poster-960.webp" aria-label="Recruitment portal demonstration" src="/video/recruitment-portal/homecareos-recruitment-portal-hero-muted-loop.mp4"><a href="/video/recruitment-portal/homecareos-recruitment-portal-hero-muted-loop.mp4">Open film</a></video></div></details>
+<details id="cover-finder"><summary>How a coordinator finds cover</summary><div class="split"><div><p>Compare availability, travel, qualifications and continuity before choosing who takes the visit.</p><a href="/features-scheduling.html">Explore scheduling ↗</a></div><video controls playsinline preload="none" loading="lazy" data-poster="/images/photos/tablet-rota-poster.webp" aria-label="Finding cover in the rota" src="/video/tablet-rota.mp4"><a href="/video/tablet-rota.mp4">Open film</a></video></div></details>
+<details id="services"><summary>Optional business services</summary><div class="split"><div><p>Need a website, phone service, IT support or help with a tender? We quote for these separately from your software. The seven days in the film is a target. We confirm timing after reviewing your data.</p><a href="/services.html">Explore services ↗</a></div><div><video controls playsinline preload="none" loading="lazy" data-poster="/video/homecareos-difference-poster-960.webp" aria-label="The HomecareOS difference" src="/assets/video/social/homecareos-difference-16x9.mp4"><a href="/assets/video/social/homecareos-difference-16x9.mp4">Open film</a></video><details class="hero-film-transcript">
                   <summary>Transcript</summary>
                   <div class="hero-film-transcript-body">
                     <p>Captions are already in the picture. The words from the voiceover are below.</p>
@@ -1793,7 +1793,15 @@ body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02
    one('.move-art figcaption').textContent='0'+(i+1)+' / 03 · '+shots[i][1];
  });
  document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO')document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
- document.querySelectorAll('.library details').forEach(d=>d.addEventListener('toggle',()=>{if(!d.open)d.querySelectorAll('video').forEach(v=>v.pause())}));
+ document.querySelectorAll('details video[data-poster]').forEach(video=>{
+   const panel=video.closest('details');
+   function updatePoster(){
+     if(panel.open && !video.hasAttribute('poster')) video.poster=video.dataset.poster;
+     if(!panel.open) video.pause();
+   }
+   panel.addEventListener('toggle',updatePoster);
+   updatePoster();
+ });
  function expandHash(){
    const target=document.getElementById(location.hash.slice(1));
    if(target&&target.tagName==='DETAILS')target.open=true;

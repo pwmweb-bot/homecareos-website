@@ -2743,3 +2743,41 @@ body.look-heroes .nav:has(.pillars) .nav-dropdown-toggle[aria-expanded=true]{bac
 #nav-platform.pillars .pillar i{font-style:normal}
 
 #service-users{scroll-margin-top:88px}
+
+/* Contrast and keyboard access across the shared page templates. */
+body.look-heroes .footer-brand .nav-logo span,
+body.look-heroes .footer-address { color:#dcf7ed !important }
+body.look-heroes :is(.mobile-cta-bar,.mobile-cta-bar a,.btn-primary,.soon-tag,.jr-nav,.rh-watch,.jr-go) { background:#254c40 !important; color:white !important }
+body.look-heroes .mobile-cta-bar a span,
+body.look-heroes .jr-nav a { color:white !important }
+body.look-heroes #main-content .cta-section .contact-strip a span,
+body.look-heroes :is(.film-summary,.film-playbar-len,.film-links a:not(.btn),.compare-pill) { color:#203f36 !important }
+body.look-heroes .compare-pill:hover { background:#e4ede8 !important }
+body.look-heroes :focus-visible { outline:3px solid white !important; box-shadow:0 0 0 6px #10263c !important; outline-offset:0 !important; scroll-margin-block:100px }
+@media(prefers-reduced-motion:reduce){
+ html { scroll-behavior:auto !important }
+ body.look-heroes [data-reveal] { opacity:1 !important; transform:none !important; transition:none !important }
+}
+
+body.look-heroes main :is(p,li,.cell-note) a:not(.btn,.compare-pill,.nav-link) { text-decoration:underline; text-underline-offset:.16em }
+body.look-heroes :is(.loss-stat.gain .number,.compare-table .status-yes,.compare-table .status-advantage,.advantage-card .advantage-badge) { color:#104936 !important }
+body.look-heroes .compare-table .status-no { color:#872928 }
+body.look-heroes .compare-table .status-partial { color:#574100 }
+body.look-heroes :is(.compare-vs,.help-role-tag) { background:#234537; color:#fff }
+body.look-heroes .compare-brand-icon span { color:white !important }
+body.look-heroes .jr :is(.jr-card .jr-top,.jr-label,.jr-links a) { color:#264636 }
+
+body.look-heroes main span[style*="background:#10b981;color:#fff"] { background-color:#254c40 !important }
+body.look-heroes .compare-table :is(td,th) { border-color:#c5c1ba }
+body.look-heroes .compare-table td:not([class]) { color:#34302c }
+body.look-heroes .compare-table :is(td.status-yes,td.status-advantage) {color:#063c29 !important}
+
+/* Stronger contrast for small labels on light backgrounds. */
+body.look-heroes .blog-card :is(.blog-category,.read-more),
+body.look-heroes .audience-callout :is(a,strong),
+body.look-heroes .feature-hero-content p a,
+body.look-heroes .section:not(.section-dark) p a:not(.btn),
+body.look-heroes .jr-card :is(small,.jr-line,.jr-note) {color:#214437}
+body.look-heroes .blog-card .blog-category { background-color:#e4ede8 }
+body.look-heroes .owner :is(.agency-answer,.o-grid figure figcaption,.value-links a,.nation-links a,.o-steps details a,.o-tour .o-label) {color:#214437}
+body.look-heroes .owner .st-offer .o-button {background:#254c40;color:white}

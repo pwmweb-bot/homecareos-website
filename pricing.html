@@ -36,14 +36,11 @@
   <meta name="twitter:image" content="https://www.homecareos.co.uk/images/photos/rota-og.png">
 
   <!-- Google Fonts -->
-  <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
-
   <!-- AOS CSS -->
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="styles-heroes.css?v=20261121p3">
+  <link rel="stylesheet" href="styles-heroes.css?v=20261218access">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -452,7 +449,7 @@
 
           <div class="calculator-staff-input">
             <label for="staff-number">Carers who deliver visits</label>
-            <input type="range" id="staff-slider" class="calculator-slider" min="1" max="200" value="10" aria-valuemin="1" aria-valuemax="200" aria-valuenow="10" aria-describedby="staff-hint">
+            <input type="range" id="staff-slider" aria-label="Number of carers" class="calculator-slider" min="1" max="200" value="10" aria-valuemin="1" aria-valuemax="200" aria-valuenow="10" aria-describedby="staff-hint">
             <input type="number" id="staff-number" value="10" inputmode="numeric" aria-describedby="staff-hint">
             <p class="calculator-hint" id="staff-hint">Count carers who deliver visits. The fields below do not change the software price.</p>
             <label for="office-number">Office staff who do not deliver visits</label>
