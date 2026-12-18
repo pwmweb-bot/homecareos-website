@@ -121,7 +121,7 @@
 </script>
 <script src="/js/book-demo.js?v=20261020" defer></script>
   <script src="/js/reveal.js?v=20260507" defer></script>
-</head>
+<link rel="stylesheet" href="/journeys.css?v=20261217people"><style>.visitDemo .jr-card{font-size:16px}.visitDemo details{border-bottom:1px solid #ddd5ca;padding:14px 0}.visitDemo summary{color:#345e50}.visitDemo details[open] summary{margin-bottom:8px}.visitDemo summary:focus-visible{outline:3px solid #536b98}.visitDemo .entry{padding:15px;background:#e4ede8;border-radius:12px;margin:18px 0 4px}.visitDemo .entry b{display:block;color:#305947}.visitDemo .med{background:#f5edd6}.visitDemo .med b{color:#76581b}.visitDemo .jr-card a{display:block;margin-top:21px;color:#345e50}.visitDemo .gap{color:#982e27}.visitDemo{scroll-margin-top:74px}</style></head>
 <body class="look-heroes">
 
   <!-- Skip Link -->
@@ -248,19 +248,18 @@
   <main id="main-content" tabindex="-1">
 
     <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="features.html">Features</a>
-          <span aria-hidden="true">/</span>
-          <span class="current" aria-current="page">Digital Care Records</span>
-        </nav>
-        <h1>Digital Care Records Where Every Change Leaves a Trail</h1>
-        <p>Care planning software for UK domiciliary agencies, with person-centred digital care records and complete audit trails. Dynamic care plans, electronic MAR, body maps, observations and outcome-focused goals, all linked to every visit, accessible from anywhere.</p>
-      </div>
-    </header>
+    <div class="jr visitDemo" id="story-care-records"><nav aria-label="Product journeys" class="jr-nav"><div class="jr-wrap"><a href="/features.html">All features ↗</a><a href="/features-compliance.html" data-tab="0" aria-current="true">Compliance</a><a href="/features-recruitment.html" data-tab="1" >People</a><a href="/features-finance.html" data-tab="2" >Profit</a><a href="/features-scheduling.html" data-tab="3" >Scheduling</a></div></nav><header class="jr-hero"><div class="jr-wrap jr-grid"><div>
+<h1>Digital care records for UK home care agencies</h1>
+<h2>The note changed.<br><em>Can you show why?</em></h2>
+<p>Priya spots a mistake in Joan’s visit note. HomecareOS keeps the original alongside the correction, so your team can show an inspector who changed what, when and why.</p>
+<div class="jr-buttons"><a href="/booking.html">Book a 15-minute demo →</a><a href="/features-mobile-app.html">See the carer app →</a></div></div>
+<div class="jr-card"><div class="jr-top"><span>Joan M. · Morning visit</span>Example</div>
+<div class="jr-title">Visit note history</div>
+<div class="entry"><b>10:12 · Corrected by Priya</b>“Joan made her own breakfast. I put the tea things within reach.”</div>
+<details><summary>Read the original note</summary><b>10:08 · Priya</b><br>“I made Joan’s breakfast and put the tea things within reach.”</details>
+<details><summary>Why did Priya correct it?</summary>“I only helped with the tea things. My first note understated what Joan did for herself.”</details>
+<a href="/features-emar.html#story-emar">See Joan’s medication record →</a>
+</div></div></header></div>
 
     <!-- Audience disambiguation: home care vs care homes -->
     <div class="audience-callout-wrap">
@@ -371,7 +370,7 @@
               <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
             </div>
             <h4>Electronic MAR (eMAR)</h4>
-            <p>Nine outcome codes, not three. Refused and withheld are recorded as different events, because the person declining a dose and the carer deciding not to give it are clinically different things, and most systems collapse them into one. Controlled drugs and high-risk medicines carry their own flags and a witness field.</p>
+            <p>Nine outcome codes, not three. Refused and withheld are recorded as different events, because the person declining a dose and the carer deciding not to give it are clinically different things. Controlled drugs and high-risk medicines carry their own flags and a witness field.</p>
           </div>
 
           <div class="benefit-card" data-reveal data-reveal-delay="100">
@@ -956,3 +955,4 @@
   </script>
 </body>
 </html>
+
