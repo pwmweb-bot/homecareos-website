@@ -36,14 +36,11 @@
   <meta name="twitter:image" content="https://www.homecareos.co.uk/images/photos/og-rota.jpg">
 
   <!-- Google Fonts -->
-  <link rel="preload" href="/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/fonts/dmsans.css?v=20260521">
-
   <!-- AOS CSS -->
   <!-- Stylesheet -->
   <link rel="stylesheet" href="styles.css?v=20261202svc">
-  <link rel="stylesheet" href="/styles-heroes.css?v=20261121p3"><noscript></noscript><!-- hcos:gtag -->
+  <link rel="stylesheet" href="/styles-heroes.css?v=20261218access"><noscript></noscript><!-- hcos:gtag -->
 <script>
   // Consent Mode v2. Defaults stay denied until cookie-consent.js updates them.
   window.dataLayer = window.dataLayer || [];
@@ -122,7 +119,7 @@
 {"@type":"Question","name":"How does GPS visit verification work in home care?","acceptedAnswer":{"@type":"Answer","text":"Carers check in and out of each visit with one tap on the mobile app, and their GPS location is recorded and compared with the service user's registered address. Anything more than 150m out is flagged for the office to review rather than blocking the carer, so you get an accurate arrival and departure record for compliance, billing and safeguarding, and nobody is locked out where the signal is poor. NFC tags and QR codes work the same way."}},
 {"@type":"Question","name":"Can I plan carer runs geographically with HomecareOS?","acceptedAnswer":{"@type":"Answer","text":"Yes. Group a round's recurring calls into a run and every week's visits carry it, then assign a carer to the whole round in one go. The rota factors actual travel times between visits, and HomecareOS can suggest runs from a day's ungrouped visits by chaining each next stop to the nearest call that can still be reached in time, so each carer's day stays in one area rather than criss-crossing town."}},
 {"@type":"Question","name":"How does HomecareOS cut travel time between visits?","acceptedAnswer":{"@type":"Answer","text":"The rota factors real travel times between consecutive visits so carers are not rushed, the Visit Flow Map makes travel patterns across your patch visible, and the cover finder weighs drive time when ranking carers for a vacant visit, alongside continuity and hours headroom."}},
-{"@type":"Question","name":"How much does domiciliary care mapping software cost in the UK?","acceptedAnswer":{"@type":"Answer","text":"The Visit Flow Map, travel-time awareness and GPS check-in are part of the HomecareOS platform, from £49 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. See pricing."}}
+{"@type":"Question","name":"How much does domiciliary care mapping software cost in the UK?","acceptedAnswer":{"@type":"Answer","text":"The Visit Flow Map, travel-time awareness and GPS check-in are part of the HomecareOS platform, from £99 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. See pricing."}}
 ]}
 </script>
 
@@ -152,7 +149,7 @@
       "@type": "Offer",
       "name": "HomecareOS",
       "availability": "https://schema.org/InStock",
-      "description": "The full core platform is from £49 a month, including 5 carers, then £10 a month for each additional carer. Office team and service users unmetered.",
+      "description": "The full core platform is from £99 a month, including 5 carers, then £10 a month for each additional carer. Office team and service users unmetered.",
       "category": "Subscription"
     },
     {
@@ -175,8 +172,9 @@
   <style>
     .lottie-cap{margin:16px auto 0;max-width:560px}
   </style>
+<link rel="stylesheet" href="/journeys.css?v=20261217people"><style>#joan-route button{display:block;width:100%;background:#f7f4ef;text-align:left;padding:14px;border:2px solid transparent;border-radius:14px;margin:15px 0;font-size:15px}#joan-route button[aria-pressed=true],#joan-route button:hover{border-color:#3e6b5c;background:#e4ede8}#joan-route button:focus-visible{outline:3px solid #526895}#rounds{scroll-margin-top:90px}</style><link rel="stylesheet" href="/feature-pages.css?v=20261218a">
 </head>
-<body class="look-heroes">
+<body class="look-heroes feature-page">
 
   <!-- Skip Link -->
   <a href="#main-content" class="skip-link" id="skip-link">Skip to main content</a>
@@ -302,19 +300,15 @@
   <main id="main-content" tabindex="-1">
 
     <!-- Page Header -->
-    <header class="page-header">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <a href="features.html">Features</a>
-          <span aria-hidden="true">/</span>
-          <span class="current" aria-current="page">Route Planning & Mapping</span>
-        </nav>
-        <h1>Route planning and mapping software for domiciliary care</h1>
-        <p>Your rota is a map whether you look at it that way or not. See every visit and every carer on one map, plan runs that keep each carer's day in one area, and have check-in and check-out recorded with GPS on the carer app.</p>
-      </div>
-    </header>
+    <div class="jr"><nav aria-label="Product journeys" class="jr-nav"><div class="jr-wrap"><a href="/features.html">All features ↗</a><a href="/features-compliance.html" data-tab="0" >Compliance</a><a href="/features-recruitment.html" data-tab="1" >People</a><a href="/features-finance.html" data-tab="2" >Profit</a><a href="/features-scheduling.html" data-tab="3" aria-current="true">Scheduling</a></div></nav><header class="jr-hero"><div class="jr-wrap jr-grid"><div>
+<h1>Route planning software for domiciliary care</h1>
+<h2>Keep the visit on time.<br><em>Check the drive first.</em></h2>
+<p>Joan’s usual carer is off sick. See who can reach her by 09:35.</p>
+<div class="jr-buttons"><a href="#rounds">See how runs work ↓</a><a href="/booking.html">Book a 15-minute demo →</a></div></div>
+<div class="jr-card" id="joan-route"><div class="jr-top"><span>Cover needed · 09:35</span>Example</div><div class="jr-title">Who would you send?</div>
+<button type="button" aria-pressed="false"><b>Sam · 25 min drive</b><span style="display:block;height:9px;border-radius:8px;margin:10px 0;background:linear-gradient(to right,#b76540 100%,#e9e5dc 0)"></span>Arrives 09:40</button><button type="button" aria-pressed="false"><b>Priya · 10 min drive</b><span style="display:block;height:9px;border-radius:8px;margin:10px 0;background:linear-gradient(to right,#407662 40%,#e9e5dc 0)"></span>Arrives 09:25</button>
+<div class="jr-note" role="status">Choose a carer to check the timing. The coordinator makes the decision.</div></div></div></header></div>
+<script>(()=>{const card=document.querySelector('#joan-route'),options=card.querySelectorAll('button');options.forEach((btn,i)=>btn.onclick=()=>{options.forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));card.querySelector('[role=status]').textContent=i?'Priya drives 15 minutes less and has 10 minutes to spare before Joan’s 09:35 visit.':'Sam would be five minutes late. Check Priya’s journey before changing Joan’s time.'})})()</script>
 
     <!-- Audience disambiguation: home care vs care homes -->
     <div class="audience-callout-wrap">
@@ -329,9 +323,8 @@
       <div class="container">
         <div class="feature-hero" data-reveal>
           <div class="feature-hero-content">
-            <span class="label">ROUTE PLANNING & MAPPING</span>
-            <h2>Every Carer, Every Visit, One Map</h2>
-            <p>The Visit Flow Map plots every visit on an interactive map at its real address, with each visit's status driven by the actual check-in and check-out times. Play the day through and each carer's dot travels along real roads between their calls, drawn from their visits and clock times rather than from tracking anyone's phone. Late and missed calls stand out, travel patterns across your whole patch become obvious, and you can scrub back through the timeline to see how any day actually unfolded, all from one screen in the office.</p>
+            <h2>Spot tight gaps on the map</h2>
+            <p>Check travel times between calls before you assign the round.</p>
           </div>
           <div class="feature-hero-visual has-screenshot">
             <img src="images/photos/app-visit-flow-map.webp" alt="HomecareOS Visit Flow Map showing carers and their routes across Worcester with visit status markers" width="1400" height="840" loading="lazy" decoding="async">
@@ -341,7 +334,7 @@
     </section>
 
     <!-- GEO citable answer block -->
-    <section class="section motion-band" aria-label="From scattered visits to a protected run">
+    <section id="rounds" class="section motion-band" aria-label="From scattered visits to a protected run">
       <div class="container" style="max-width:720px;text-align:center">
         <h2 data-reveal style="margin-bottom:10px">From scattered visits to a protected run</h2>
         <div class="lottie-stage" style="max-width:560px"><div id="run-anim" data-lottie="/lottie/homecareos-run.json" style="aspect-ratio:48/34" role="img" aria-label="Six scattered visits are gathered into one suggested run, each next stop the nearest call that can still be reached in time"></div></div>
@@ -367,53 +360,17 @@
       <div class="container">
         <div class="section-header" data-reveal>
           <span class="label">Geography Built In</span>
-          <h2>Why Coordinators Plan on the Map</h2>
+          <h2>Planning a round</h2>
           <p>Travel is the hidden line on every domiciliary care rota. These tools make it visible, plannable and provable. Still drawing up a shortlist? Our <a href="/blog/home-care-software-uk-guide.html">guide to UK home care software</a> compares 16 platforms on price and regulator fit.</p>
         </div>
 
-        <div class="benefit-grid" data-reveal>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="1 6 8 3 16 6 23 3 23 18 16 21 8 18 1 21"/><line x1="8" y1="3" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="21"/></svg>
-            </div>
-            <h3>Visit Flow Map</h3>
-            <p>Follow the whole day on a real map. Every visit plotted at its address, status driven by real check-in and check-out times, and a timeline you can scrub through.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <h3>Travel Time Between Visits</h3>
-            <p>The rota factors actual travel times between calls, so carers aren't rushed and service users aren't kept waiting.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4-4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
-            </div>
-            <h3>Geographic Run Planning</h3>
-            <p>Run templates group visits into recurring rounds, so each carer's day stays in one area instead of criss-crossing town.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <h3>GPS Check-In and Check-Out</h3>
-            <p>Carers confirm arrival and departure with one tap on the mobile app, with GPS recorded, giving you evidence for compliance, billing and safeguarding.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-            </div>
-            <h3>Spot Late Arrivals Instantly</h3>
-            <p>Late and missed visits stand out on the rota and raise an alert at the thresholds you set, so you act before the family calls.</p>
-          </div>
-          <div class="benefit-card">
-            <div class="benefit-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v6m0 10v6m11-11h-6M7 12H1"/></svg>
-            </div>
-            <h3>Distance-Aware Cover</h3>
-            <p>The cover finder weighs drive time alongside continuity and hours headroom, so distance counts in the ranking rather than being an afterthought.</p>
-          </div>
+        <div class="feature-list">
+          <details><summary>See the route</summary><p>Follow the whole day on a real map. Every visit plotted at its address, status driven by real check-in and check-out times, and a timeline you can scrub through.</p></details>
+          <details><summary>Check travel time</summary><p>The rota factors actual travel times between calls, so carers aren't rushed and service users aren't kept waiting.</p></details>
+          <details><summary>Group nearby visits</summary><p>Run templates group visits into recurring rounds, so each carer's day stays in one area instead of criss-crossing town.</p></details>
+          <details><summary>Review GPS check-ins</summary><p>Carers confirm arrival and departure with one tap on the mobile app, with GPS recorded, giving you evidence for compliance, billing and safeguarding.</p></details>
+          <details><summary>Spot late arrivals</summary><p>Late and missed visits stand out on the rota and raise an alert at the thresholds you set, so you act before the family calls.</p></details>
+          <details><summary>Find nearby cover</summary><p>The cover finder weighs drive time alongside continuity and hours headroom, so distance counts in the ranking rather than being an afterthought.</p></details>
         </div>
       </div>
     </section>
@@ -623,7 +580,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
             </button>
             <div class="faq-answer" id="mfaq-5" role="region">
-              <div class="faq-answer-inner">The Visit Flow Map, travel-time awareness and GPS check-in are part of the HomecareOS platform, from £49 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. <a href="pricing.html">See pricing</a>.</div>
+              <div class="faq-answer-inner">The Visit Flow Map, travel-time awareness and GPS check-in are part of the HomecareOS platform, from £99 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. <a href="pricing.html">See pricing</a>.</div>
             </div>
           </div>
 

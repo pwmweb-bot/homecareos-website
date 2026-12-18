@@ -25,13 +25,13 @@ feature_category: Feature
 feature_summary: Rota, care records, eMAR, invoicing and payroll in one HomecareOS system.
 faqs:
   - q: Is there one best domiciliary care software package in the UK?
-    a: No. Suppliers publish different price units, so the lower bill for one agency can be a different system from the lower bill for another. From £49 a month, including 5 carers, then £10 a month for each additional carer. Compare the unit, what sits outside the headline figure, and the record of care, then ask for a written quote.
+    a: No. Suppliers publish different price units, so the lower bill for one agency can be a different system from the lower bill for another. From £99 a month, including 5 carers, then £10 a month for each additional carer. Compare the unit, what sits outside the headline figure, and the record of care, then ask for a written quote.
   - q: Why do starting prices differ so much?
-    a: Suppliers publish different units. From £49 a month, including 5 carers, then £10 a month for each additional carer. Birdie publishes a starting monthly price based on scheduled care hours. CareLineLive publishes a price per carer with a monthly minimum. everyLIFE publishes a monthly price for a smaller service, then a price per service user. Others ask you to request a quote.
+    a: Suppliers publish different units. From £99 a month, including 5 carers, then £10 a month for each additional carer. Birdie publishes a starting monthly price based on scheduled care hours. CareLineLive publishes a price per carer with a monthly minimum. everyLIFE publishes a monthly price for a smaller service, then a price per service user. Others ask you to request a quote.
   - q: Should I only buy from the NHS assured solutions list?
     a: The Department of Health and Social Care says every solution on the list offers essential features such as care planning, recording, reporting and audit trails, meets national standards for quality and security, and can connect with GP records. Check the current list for the product you are buying. Membership can change. The list is not a ranking of rota or payroll tools, and the same guidance says these care records do not normally include rostering or eMAR.
 cta_title: Compare the shortlist against your own rota
-cta_text: Bring a week of visits to a 15-minute demo. From £49 a month, including 5 carers, then £10 a month for each additional carer.
+cta_text: Bring a week of visits to a 15-minute demo. From £99 a month, including 5 carers, then £10 a month for each additional carer.
 cta_secondary: See HomecareOS pricing
 cta_secondary_href: /pricing.html
 ---
@@ -59,7 +59,7 @@ Ask for the quote in writing, with the price unit, any minimum, the contract len
 
 | Supplier | Public price, checked 8 December 2026 | What the bill follows |
 |---|---|---|
-| [HomecareOS](/pricing.html) | From £49 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. | Carers who deliver visits. Office users are not counted, and there is no cap on service users. |
+| [HomecareOS](/pricing.html) | From £99 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. | Carers who deliver visits. Office users are not counted, and there is no cap on service users. |
 | [Birdie](https://www.birdie.care/pricing) | From £200 a month. | Scheduled care hours. Birdie says each plan has a monthly cost based on the hours you schedule, and that you need a quote for the final figure. |
 | [CareLineLive](https://carelinelive.com/pricing/) | £8.10, £19.70 or £45.00 per carer a month, depending on the plan. Minimum £120 a month. | Carers. The page says the £120 minimum pays for 7 carers, and that admin users are not charged. Ask which plan that example uses, because those two lines do not describe the same sum at every rate. Onboarding and on-site training are separate charges on the same page. |
 | [Careberry](https://www.careberry.com/pricing-care-management-software) | Starter from £110 a month. | The starter price is for a small team. The growth plan is per client, with no public unit price. Enterprise is a custom quote. Careberry says there is no setup fee, and that you can cancel with three months' notice. |
@@ -102,7 +102,7 @@ Skills for Care's [summary of domiciliary care services for 2025/26](https://www
 
 ## Where HomecareOS sits
 
-The [pricing page](/pricing.html) is the source for our price. From £49 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. Office users are not counted. There is no cap on service users.
+The [pricing page](/pricing.html) is the source for our price. From £99 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. Office users are not counted. There is no cap on service users.
 
 The [features](/features.html) cover the rota, digital care plans, eMAR, the carer app, invoicing and payroll. [Book a 15-minute demo](https://www.homecareos.co.uk/booking.html) and bring a week of visits if you want to see that against your own rota. The [comparison hub](/compare.html) holds the supplier notes linked above.
 
@@ -110,7 +110,7 @@ The [features](/features.html) cover the rota, digital care plans, eMAR, the car
 
 Prices and product facts below were read on 8 December 2026.
 
-- [HomecareOS pricing](/pricing.html). From £49 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. Office users are not counted, and there is no cap on service users.
+- [HomecareOS pricing](/pricing.html). From £99 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. Office users are not counted, and there is no cap on service users.
 - [Birdie pricing](https://www.birdie.care/pricing), for the £200 starting price and hourly billing.
 - [CareLineLive pricing](https://carelinelive.com/pricing/), for the per-carer rates, the £120 minimum, the 7-carer example, and separate onboarding and training charges.
 - [Careberry pricing](https://www.careberry.com/pricing-care-management-software), for the £110 starter price, the other two plans, the lack of a setup fee, and three months' notice.

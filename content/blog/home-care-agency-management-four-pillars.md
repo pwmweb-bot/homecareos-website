@@ -33,7 +33,7 @@ faqs:
   - q: Does HomecareOS cover all four UK nations?
     a: HomecareOS has compliance frameworks for CQC in England, Care Inspectorate Wales, the Care Inspectorate in Scotland and RQIA in Northern Ireland. The Provider Information Return is a CQC instrument, so that part applies to England only.
   - q: How much does HomecareOS cost?
-    a: From £49 a month, including 5 carers, then £10 a month for each additional carer.
+    a: From £99 a month, including 5 carers, then £10 a month for each additional carer.
 cta_title: See all four pillars working together
 cta_text: Book a 15-minute demo and we will show you HomecareOS on a rota like yours. Or call Phil on 01905 674704.
 cta_secondary: See pricing
@@ -258,7 +258,7 @@ Taken together, the outcomes look like this:
 
 The point of putting these in one system is that each completed visit does four jobs at once. It goes on the care record, into the invoice, into the carer's pay and into the evidence file. Nobody types it twice. If you run more than one branch, the same measures are counted the same way across all of them on the [group dashboard](/features-multi-branch.html).
 
-HomecareOS is built for domiciliary care agencies, not care homes. If you would like to see how it handles your rota, your payers and your regulator, book a 15-minute demo, or call Phil on 01905 674704. From £49 a month, including 5 carers, then £10 a month for each additional carer. You can read more on the [pricing page](/pricing.html) and see every module on the [features page](/features.html).
+HomecareOS is built for domiciliary care agencies, not care homes. If you would like to see how it handles your rota, your payers and your regulator, book a 15-minute demo, or call Phil on 01905 674704. From £99 a month, including 5 carers, then £10 a month for each additional carer. You can read more on the [pricing page](/pricing.html) and see every module on the [features page](/features.html).
 
 ## Sources
 

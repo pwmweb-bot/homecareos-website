@@ -3,7 +3,7 @@
 
    Monthly software price for an active subscription with at least one
    carer who delivers visits:
-     £49 + £10 × max(0, carers − 5)
+     £99 + £10 × max(0, carers − 5)
 
    Office staff who do not deliver visits, and service users, do not
    change this figure. Telephone support, call minutes, text messages
@@ -18,10 +18,10 @@
   if (typeof module === "object" && module.exports) module.exports = api;
   root.HomecareOSPricing = api;
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
-  var BASE = 49;
+  var BASE = 99;
   var INCLUDED = 5;
   var EXTRA = 10;
-  var PRICE_LINE = "From £49 a month, including 5 carers, then £10 a month for each additional carer.";
+  var PRICE_LINE = "From £" + BASE + " a month, including 5 carers, then £10 a month for each additional carer.";
   var OFFICE_LINE = "Office staff who do not deliver visits and service users are included at no extra charge.";
 
   function parseCarerCount(value) {
@@ -83,8 +83,8 @@
     var monthly = monthlySoftwarePrice(parsed.carers);
     var extra = parsed.carers > INCLUDED ? parsed.carers - INCLUDED : 0;
     var breakdown = extra
-      ? "£49 for the first 5 carers, plus " + extra + " additional carer" + (extra === 1 ? "" : "s") + " at £10 each."
-      : "£49 a month includes up to 5 carers.";
+      ? "£" + BASE + " for the first 5 carers, plus " + extra + " additional carer" + (extra === 1 ? "" : "s") + " at £10 each."
+      : "£" + BASE + " a month includes up to 5 carers.";
     return {
       ok: true,
       carers: parsed.carers,

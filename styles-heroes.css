@@ -4,7 +4,7 @@
 /* Hanken Grotesk is self-hosted (latin variable, weights 400-700).
    SIL Open Font Licence: fonts/OFL-hanken-grotesk.txt.
    A metric-matched Arial/Liberation fallback avoids layout shift if the
-   woff2 is not ready in time for font-display: optional. */
+   woff2 is not ready in time for font-display: swap. */
 @font-face {
   font-family: "Hanken Grotesk Fallback";
   src: local("Arial"), local("Liberation Sans"), local("Nimbus Sans");
@@ -17,7 +17,7 @@
   font-family: "Hanken Grotesk";
   font-style: normal;
   font-weight: 400 700;
-  font-display: optional;
+  font-display: swap;
   src: url("/fonts/hanken-grotesk-latin.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
@@ -29,33 +29,33 @@ body.look-heroes {
   --bg: #f4f0ea;
   --bg-deep: #e9e3d9;
   --surface: #fffdfa;
-  --ink: #292620;
-  --ink-2: #625b51;
-  --ink-3: #8f867b;
+  --ink: #2b2723;
+  --ink-2: #4f4841;
+  --ink-3: #6c645c;
   --line: #e7e1d8;
   --line-strong: #c9c0b3;
   --accent: #3e6b5c;
-  --accent-hover: #315749;
+  --accent-hover: #2c5044;
   --accent-soft: #e4ede8;
   --green: #3e6b5c;
   --amber: #a68123;
   --amber-bg: #f5ecd5;
   --red: #b0413a;
   --primary: #3e6b5c;
-  --primary-light: #315749;
-  --primary-dark: #292620;
-  --secondary: #292620;
+  --primary-light: #2c5044;
+  --primary-dark: #2b2723;
+  --secondary: #2b2723;
   --white: #fffdfa;
   --gray-50: #f4f0ea;
   --gray-100: #ede8df;
   --gray-200: #e7e1d8;
   --gray-300: #c9c0b3;
-  --gray-400: #8f867b;
-  --gray-500: #625b51;
-  --gray-600: #625b51;
-  --gray-700: #292620;
-  --gray-800: #292620;
-  --gray-900: #292620;
+  --gray-400: #6c645c;
+  --gray-500: #4f4841;
+  --gray-600: #4f4841;
+  --gray-700: #2b2723;
+  --gray-800: #2b2723;
+  --gray-900: #2b2723;
   --font-heading: "Hanken Grotesk", "Hanken Grotesk Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-body: "Hanken Grotesk", "Hanken Grotesk Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
   --radius-sm: 7px;
@@ -2626,3 +2626,158 @@ body.look-heroes .trustpilot-card-author {
   body.look-heroes .nav-dropdown-toggle { padding-left: 8px; padding-right: 8px; }
   body.look-heroes .nav-cta.btn { margin-left: 6px; padding: 8px 10px; min-height: 40px; }
 }
+
+/* Shared with careos design/colour-and-icons, icon-list.ts and mobile icon-paths.ts.
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+*/
+body.look-heroes :is(.jr,.owner,#visit-example),body.look-heroes :is(.jr,.owner,#visit-example) *{font-family:"Hanken Grotesk","Hanken Grotesk Fallback",sans-serif!important}
+body.look-heroes :is(.owner,.jr) em{font-style:normal;font-weight:600}
+body.look-heroes .owner :is(.st-track,.o-steps) small.hc-symbol{display:inline-grid;place-items:center;flex:none;width:34px;height:34px;border-radius:10px;background:var(--tint);color:var(--glyph)}
+@media(max-width:700px){body.look-heroes .owner .st-track small.hc-symbol{width:24px;height:24px;border-radius:7px}.st-track small.hc-symbol svg{width:17px}}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-compliance.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#dfeef3 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%232f6f86%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M20%2013c0%205-3.5%207.5-7.66%208.95a1%201%200%200%201-.67-.01C7.5%2020.5%204%2018%204%2013V6a1%201%200%200%201%201-1c2%200%204.5-1.2%206.24-2.72a1.17%201.17%200%200%201%201.52%200C14.51%203.81%2017%205%2019%205a1%201%200%200%201%201%201z%22/%3E%3Cpath%20d%3D%22m9%2012%202%202%204-4%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-recruitment.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#ece8f5 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%236a5797%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%227%22%20r%3D%224%22/%3E%3Cpath%20d%3D%22M10.3%2015H7a4%204%200%200%200-4%204v2%22/%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2217%22%20r%3D%223%22/%3E%3Cpath%20d%3D%22m21%2021-1.9-1.9%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-finance.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#e5efe9 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%233f7563%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M4%202v20l2-1%202%201%202-1%202%201%202-1%202%201%202-1%202%201V2l-2%201-2-1-2%201-2-1-2%201-2-1-2%201Z%22/%3E%3Cpath%20d%3D%22M8%2013h5%22/%3E%3Cpath%20d%3D%22M10%2017V9.5a2.5%202.5%200%200%201%205%200%22/%3E%3Cpath%20d%3D%22M8%2017h7%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-scheduling.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#dfeef3 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%232f6f86%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M8%202v4%22/%3E%3Cpath%20d%3D%22M16%202v4%22/%3E%3Crect%20width%3D%2218%22%20height%3D%2218%22%20x%3D%223%22%20y%3D%224%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M3%2010h18%22/%3E%3Cpath%20d%3D%22M8%2014h.01%22/%3E%3Cpath%20d%3D%22M12%2014h.01%22/%3E%3Cpath%20d%3D%22M16%2014h.01%22/%3E%3Cpath%20d%3D%22M8%2018h.01%22/%3E%3Cpath%20d%3D%22M12%2018h.01%22/%3E%3Cpath%20d%3D%22M16%2018h.01%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-mobile-app.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#e5efe9 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%233f7563%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%2210%22/%3E%3Cpolyline%20points%3D%2212%206%2012%2012%2016%2014%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-care-records.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#e5efe9 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%233f7563%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Crect%20width%3D%228%22%20height%3D%224%22%20x%3D%228%22%20y%3D%222%22%20rx%3D%221%22%20ry%3D%221%22/%3E%3Cpath%20d%3D%22M16%204h2a2%202%200%200%201%202%202v14a2%202%200%200%201-2%202H6a2%202%200%200%201-2-2V6a2%202%200%200%201%202-2h2%22/%3E%3Cpath%20d%3D%22M12%2011h4%22/%3E%3Cpath%20d%3D%22M12%2016h4%22/%3E%3Cpath%20d%3D%22M8%2011h.01%22/%3E%3Cpath%20d%3D%22M8%2016h.01%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-carer-payroll.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#dfeef3 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%232f6f86%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Crect%20width%3D%2220%22%20height%3D%2212%22%20x%3D%222%22%20y%3D%226%22%20rx%3D%222%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%222%22/%3E%3Cpath%20d%3D%22M6%2012h.01M18%2012h.01%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-policies.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#ece8f5 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%236a5797%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M12%207v14%22/%3E%3Cpath%20d%3D%22M3%2018a1%201%200%200%201-1-1V4a1%201%200%200%201%201-1h5a4%204%200%200%201%204%204%204%204%200%200%201%204-4h5a1%201%200%200%201%201%201v13a1%201%200%200%201-1%201h-6a3%203%200%200%200-3%203%203%203%200%200%200-3-3z%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-document-management.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#efe9e0 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%234f4841%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M20%2020a2%202%200%200%200%202-2V8a2%202%200%200%200-2-2h-7.9a2%202%200%200%201-1.69-.9L9.6%203.9A2%202%200%200%200%207.93%203H4a2%202%200%200%200-2%202v13a2%202%200%200%200%202%202Z%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-staff-management.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#e7ebf4 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%234f6690%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M18%2021a8%208%200%200%200-16%200%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%228%22%20r%3D%225%22/%3E%3Cpath%20d%3D%22M22%2020c0-3.37-2-6.5-4-8a5%205%200%200%200-.45-8.3%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-family-portal.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#e5efe9 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%233f7563%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M7.9%2020A9%209%200%201%200%204%2016.1L2%2022Z%22/%3E%3Cpath%20d%3D%22M15.8%209.2a2.5%202.5%200%200%200-3.5%200l-.3.4-.35-.3a2.42%202.42%200%201%200-3.2%203.6l3.6%203.5%203.6-3.5c1.2-1.2%201.1-2.7.2-3.7%22/%3E%3C/svg%3E") center/18px no-repeat}
+body.look-heroes :is(.nav-dropdown-menu,.jr-nav) a[href$="features-route-planning.html"]::before{content:"";display:inline-block;vertical-align:middle;width:26px;height:26px;border-radius:7px;margin-right:7px;flex:none;background:#e5efe9 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%233f7563%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpolygon%20points%3D%223%2011%2022%202%2013%2021%2011%2013%203%2011%22/%3E%3C/svg%3E") center/18px no-repeat}
+@media(max-width:860px){body.look-heroes .jr .jr-nav a[data-tab]::before{display:block;margin:0 auto 4px}}
+
+/* Four owner journeys and feature directory */
+body.look-heroes .nav:has(.pillars) .nav-dropdown:not(.open) .nav-dropdown-menu{visibility:hidden;opacity:0;pointer-events:none;transition:none}
+body.look-heroes .nav:has(.pillars) :focus-visible{outline:3px solid #4f6690;outline-offset:1px}
+body.look-heroes .nav:has(.pillars) .nav-dropdown-toggle[aria-expanded=true]{background:#e4ede8;color:#2f5b4c;border-radius:10px}
+#nav-platform.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;padding:20px;border-radius:22px;background:#fffdfa}
+#nav-platform.pillars a{padding:9px 10px;display:flex;align-items:center;gap:8px;line-height:1.35;font-size:14px;white-space:normal;border-radius:10px}
+#nav-platform.pillars a:before{margin:0}
+#nav-platform.pillars a:hover{background:#f4f0ea;color:#2f5b4c}
+#nav-platform.pillars .pillar{padding:16px;background:var(--wash);color:#2b2723;display:grid;grid-template-columns:auto 1fr auto;gap:9px;text-decoration:none;border-radius:14px}
+#nav-platform.pillars .pillar:before{width:30px;height:30px;border:1px solid #2b272322;background-color:#fffdfa}
+#nav-platform.pillars .pillar b{font-size:18px;letter-spacing:-.035em}
+#nav-platform.pillars .pillar span{grid-column:1/-1;font-weight:500;font-size:14px}
+#nav-platform.pillars .pillar:hover{box-shadow:inset 0 0 0 1px #3e6b5c}
+#nav-platform.pillars .directory{padding:2px 0}
+#nav-platform.pillars .directory strong{display:none}
+#nav-platform.pillars .nav-mega-footer{margin:0;gap:6px;border-color:#e7e1d8}
+#nav-platform.pillars .nav-mega-footer a{color:#2f5b4c;font-weight:700}
+@media(min-width:1241px){
+ .nav-dropdown-mega:has(.pillars){position:static}
+ #nav-platform.pillars{left:50%;transform:translateX(-50%);top:100%;width:min(1080px,94vw);max-height:calc(100dvh - 90px);overflow:auto;box-shadow:0 22px 65px #102e2930}
+}
+@media(max-width:1240px){
+ body.look-heroes .nav:has(.pillars){backdrop-filter:none;-webkit-backdrop-filter:none}
+ .nav:has(.pillars) #nav-links{background:#fffdfa;padding:12px 14px 110px;overscroll-behavior:contain}
+ .nav:has(.pillars) .nav-dropdown:not(.open) .nav-dropdown-menu{display:none}
+ .nav:has(.pillars) .nav-dropdown.open .nav-dropdown-menu{border:none;box-shadow:none}
+ #nav-platform.pillars{grid-template-columns:repeat(2,minmax(0,1fr));padding:8px 4px;gap:8px}
+ #nav-platform.pillars .pillar{padding:12px;gap:5px}
+ #nav-platform.pillars .pillar b{font-size:16px}
+ #nav-platform.pillars .pillar span{font-size:13px}
+ #nav-platform.pillars .directory strong{display:block;font-size:13px;padding:12px 10px 4px;color:#6c645c}
+ #nav-platform.pillars .directory a{min-height:44px}
+}
+@media(max-width:560px){#nav-platform.pillars .directory{grid-column:1/-1}#nav-platform.pillars .pillar i{display:none}}
+@media(max-width:369px){#nav-platform.pillars .pillar{padding:8px;grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){
+ #nav-platform.pillars .pillar{transition:transform .2s,box-shadow .2s}
+ #nav-platform.pillars .pillar:hover{transform:translateY(-2px)}
+ .nav:has(.pillars) .nav-dropdown.open .nav-dropdown-menu{animation:nav-in .18s ease-out}
+ @keyframes nav-in{from{opacity:0;translate:0 -5px}}
+}
+@media(prefers-reduced-motion:reduce){.nav:has(.pillars) *{transition:none!important}}
+.nav:has(.pillars) .nav-dropdown.open .nav-dropdown-menu{transition:none}
+#nav-platform.pillars a[href$="care-planning.html#service-users"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#f5e6ee url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%238a4a6f%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M11%2014h2a2%202%200%201%200%200-4h-3c-.6%200-1.1.2-1.4.6L3%2016%22/%3E%3Cpath%20d%3D%22m7%2020%201.6-1.4c.3-.4.8-.6%201.4-.6h4c1.1%200%202.1-.4%202.8-1.2l4.6-4.4a2%202%200%200%200-2.75-2.91l-4.2%203.9%22/%3E%3Cpath%20d%3D%22m2%2015%206%206%22/%3E%3Cpath%20d%3D%22M19.5%208.5c.7-.7%201.5-1.6%201.5-2.7A2.73%202.73%200%200%200%2016%204a2.78%202.78%200%200%200-5%201.8c0%201.2.8%202%201.5%202.8L16%2012Z%22/%3E%3C/svg%3E") center/18px no-repeat}
+#nav-platform.pillars a[href$="reporting.html"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#dfeef3 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%232f6f86%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M3%203v16a2%202%200%200%200%202%202h16%22/%3E%3Cpath%20d%3D%22M18%2017V9%22/%3E%3Cpath%20d%3D%22M13%2017V5%22/%3E%3Cpath%20d%3D%22M8%2017v-3%22/%3E%3C/svg%3E") center/18px no-repeat}
+#nav-platform.pillars a[href$="commissioner-portal.html"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#e5efe9 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%233f7563%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M6%2022V4a2%202%200%200%201%202-2h8a2%202%200%200%201%202%202v18Z%22/%3E%3Cpath%20d%3D%22M6%2012H4a2%202%200%200%200-2%202v6a2%202%200%200%200%202%202h2%22/%3E%3Cpath%20d%3D%22M18%209h2a2%202%200%200%201%202%202v9a2%202%200%200%201-2%202h-2%22/%3E%3Cpath%20d%3D%22M10%206h4%22/%3E%3Cpath%20d%3D%22M10%2010h4%22/%3E%3Cpath%20d%3D%22M10%2014h4%22/%3E%3Cpath%20d%3D%22M10%2018h4%22/%3E%3C/svg%3E") center/18px no-repeat}
+#nav-platform.pillars a[href$="ai-rota.html"]::before{content:"";width:26px;height:26px;flex:none;border-radius:7px;background:#f5edd6 url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20aria-hidden%3D%22true%22%20viewBox%3D%220%200%2024%2024%22%20width%3D%2222%22%20height%3D%2222%22%20fill%3D%22none%22%20stroke%3D%22%237a5d14%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M2%2021a8%208%200%200%201%2013.292-6%22/%3E%3Ccircle%20cx%3D%2210%22%20cy%3D%228%22%20r%3D%225%22/%3E%3Cpath%20d%3D%22M19%2016v6%22/%3E%3Cpath%20d%3D%22M22%2019h-6%22/%3E%3C/svg%3E") center/18px no-repeat}
+
+@media(min-width:1241px){.nav:has(.pillars) #nav-links{position:static}.nav:has(.pillars) .nav-inner{position:relative}}
+#nav-platform.pillars .pillar i{font-style:normal}
+
+#service-users{scroll-margin-top:88px}
+
+/* Contrast and keyboard access across the shared page templates. */
+body.look-heroes .footer-brand .nav-logo span,
+body.look-heroes .footer-address { color:#dcf7ed !important }
+body.look-heroes :is(.mobile-cta-bar,.mobile-cta-bar a,.btn-primary,.soon-tag,.jr-nav,.rh-watch,.jr-go) { background:#254c40 !important; color:white !important }
+body.look-heroes .mobile-cta-bar a span,
+body.look-heroes .jr-nav a { color:white !important }
+body.look-heroes #main-content .cta-section .contact-strip a span,
+body.look-heroes :is(.film-summary,.film-playbar-len,.film-links a:not(.btn),.compare-pill) { color:#203f36 !important }
+body.look-heroes .compare-pill:hover { background:#e4ede8 !important }
+body.look-heroes :focus-visible { outline:3px solid white !important; box-shadow:0 0 0 6px #10263c !important; outline-offset:0 !important; scroll-margin-block:100px }
+@media(prefers-reduced-motion:reduce){
+ html { scroll-behavior:auto !important }
+ body.look-heroes [data-reveal] { opacity:1 !important; transform:none !important; transition:none !important }
+}
+
+body.look-heroes main :is(p,li,.cell-note) a:not(.btn,.compare-pill,.nav-link) { text-decoration:underline; text-underline-offset:.16em }
+body.look-heroes :is(.loss-stat.gain .number,.compare-table .status-yes,.compare-table .status-advantage,.advantage-card .advantage-badge) { color:#104936 !important }
+body.look-heroes .compare-table .status-no { color:#872928 }
+body.look-heroes .compare-table .status-partial { color:#574100 }
+body.look-heroes :is(.compare-vs,.help-role-tag) { background:#234537; color:#fff }
+body.look-heroes .compare-brand-icon span { color:white !important }
+body.look-heroes .jr :is(.jr-card .jr-top,.jr-label,.jr-links a) { color:#264636 }
+
+body.look-heroes main span[style*="background:#10b981;color:#fff"] { background-color:#254c40 !important }
+body.look-heroes .compare-table :is(td,th) { border-color:#c5c1ba }
+body.look-heroes .compare-table td:not([class]) { color:#34302c }
+body.look-heroes .compare-table :is(td.status-yes,td.status-advantage) {color:#063c29 !important}
+
+/* Stronger contrast for small labels on light backgrounds. */
+body.look-heroes .blog-card :is(.blog-category,.read-more),
+body.look-heroes .audience-callout :is(a,strong),
+body.look-heroes .feature-hero-content p a,
+body.look-heroes .section:not(.section-dark) p a:not(.btn),
+body.look-heroes .jr-card :is(small,.jr-line,.jr-note) {color:#214437}
+body.look-heroes .blog-card .blog-category { background-color:#e4ede8 }
+body.look-heroes .owner :is(.agency-answer,.o-grid figure figcaption,.value-links a,.nation-links a,.o-steps details a,.o-tour .o-label) {color:#214437}
+body.look-heroes .owner .st-offer .o-button {background:#254c40;color:white}

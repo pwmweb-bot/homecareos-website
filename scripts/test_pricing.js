@@ -15,15 +15,15 @@ function assert(cond, message) {
 }
 
 var expected = {
-  1: 49,
-  5: 49,
-  6: 59,
-  10: 99,
-  20: 199,
-  30: 299,
-  50: 499,
-  100: 999,
-  200: 1999
+  1: 99,
+  5: 99,
+  6: 109,
+  10: 149,
+  20: 249,
+  30: 349,
+  50: 549,
+  100: 1049,
+  200: 2049
 };
 
 Object.keys(expected).forEach(function (carers) {
@@ -49,8 +49,8 @@ Object.keys(expected).forEach(function (carers) {
   assert(!result.ok && result.monthly === null, "rejected input must not produce a price: " + value + " -> " + result.monthly);
 });
 
-assert(pricing.PRICE_LINE.indexOf("£49") === 5, "public price sentence must start with the price");
-assert(pricing.PRICE_LINE === "From £49 a month, including 5 carers, then £10 a month for each additional carer.",
+assert(pricing.PRICE_LINE.indexOf("£99") === 5, "public price sentence must start with the price");
+assert(pricing.PRICE_LINE === "From £99 a month, including 5 carers, then £10 a month for each additional carer.",
   "canonical price sentence drifted");
 assert(!/free/i.test(pricing.PRICE_LINE + pricing.OFFICE_LINE), "pricing copy must not use the word free");
 
@@ -65,8 +65,10 @@ assert(support.separate.some(function (line) {
   return line.id === "bespoke" && /quote required/i.test(line.status);
 }), "bespoke work must stay a quote");
 
+assert(pricing.formatPounds(pricing.monthlySoftwarePrice(5) * 12 * 0.8) === "£950.40", "annual five-carer example");
 var root = path.join(__dirname, "..");
 var legacy = [
+  [/(?:£|&pound;|&#163;)49\b|"price"\s*:\s*"?49\b/i, "outdated public base price"],
   [/5 free carers/i, "old five-carer offer"],
   [/five free carers/i, "old five-carer offer"],
   [/free for your first five/i, "old five-carer offer"],

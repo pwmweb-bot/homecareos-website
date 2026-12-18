@@ -35,7 +35,7 @@ faqs:
   - q: What changes to flexible working are coming in 2027?
     a: The Employment Rights Act 2025 adds a reasonableness test and a set process to follow before rejecting a request. The government's timeline says these changes will take effect in October 2027, subject to Parliament. After that, a refusal will need to be reasonable, and you will have to explain why.
 cta_title: Recruit carers who fit the hours you need
-cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £49 a month. Or book a short demo, or call Phil on 01905 674704.
+cta_text: The HomecareOS recruitment portal is part of the HomecareOS plan, from £99 a month. Or book a short demo, or call Phil on 01905 674704.
 cta_secondary: Recruitment features
 cta_secondary_href: /features-recruitment.html
 ---
@@ -215,7 +215,7 @@ Flexible working gets easier when you can recruit for the hours you are short of
 
 You then track each applicant through seven stages: application, documents, references, DBS, interview, offer and onboarding. When you hire them, the applicant becomes a carer record that is ready for you to add to the rota.
 
-The HomecareOS recruitment portal is **part of the HomecareOS plan, from £49 a month**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
+The HomecareOS recruitment portal is **part of the HomecareOS plan, from £99 a month**. Start on the [recruitment portal page](https://heroes.homecareos.co.uk/recruitment?utm_source=blog&utm_medium=organic&utm_campaign=recruitment-portal-free), read the [recruitment feature page](/features-recruitment.html), [book a demo](/booking.html), or call Phil on 01905 674704.
 
 For more on keeping carers, see our guides to [care worker retention ideas](/blog/care-worker-retention-ideas.html), [care worker wellbeing](/blog/care-worker-wellbeing-home-care.html), [sickness absence](/blog/care-worker-sickness-absence.html) and [exit interviews](/blog/exit-interviews-care-workers.html). For hiring, see [how to recruit care workers in the UK](/blog/how-to-recruit-care-workers-uk.html) and [values-based recruitment](/blog/values-based-recruitment-social-care.html).
 
