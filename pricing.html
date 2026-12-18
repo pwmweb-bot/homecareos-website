@@ -113,7 +113,7 @@
       "name": "What is included in HomecareOS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "HomecareOS gives you the full core platform: scheduling, digital care plans, the carer mobile app with GPS check-in/out, MAR records, invoicing, payroll, the family portal, four-nation compliance, stock control and the full reporting suite. HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with your office team and service users unmetered. Telephone support and training is an optional add-on. The recruitment portal is included in the plan."
+        "text": "HomecareOS gives you the full core platform: scheduling, digital care plans, the carer mobile app with GPS check-in/out, MAR records, invoicing, payroll, the family portal, four-nation compliance, stock control and the full reporting suite. HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with your office team and service users unmetered. Telephone support and training are optional extras. The recruitment portal is included in the plan."
       }
     },
     {
@@ -153,7 +153,7 @@
       "name": "What does telephone support and training cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. Telephone support and training is an optional add-on. Your data is fully preserved, and your office team and service users stay unmetered."
+        "text": "HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. Telephone support and training are optional extras. Your data is fully preserved, and your office team and service users stay unmetered."
       }
     },
     {
@@ -169,7 +169,7 @@
       "name": "Is training included?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Support by email and chat is included on every plan. Telephone support and live training is an optional add-on. It is available again when you take on new coordinators or change how you work. Onsite training, delivered at your office, sits outside the licence and is quoted before anything is booked."
+        "text": "Email and chat support are included. We quote separately for telephone support, live training and onsite training."
       }
     }
   ]
@@ -252,6 +252,41 @@
 <style id="bolt-on-available-css">
   .bolt-on-badge--talk{background:#e4ede8;color:#2f5548}
   .bolt-on-link{display:inline-block;margin-left:8px;font-size:.8125rem;font-weight:600;color:var(--accent,#3e6b5c);text-decoration:underline;text-underline-offset:3px}
+</style>
+<style>
+.plan-intro,.plan-includes{color:#292923;background:#f4f0ea;padding:clamp(36px,5vw,78px) 0}
+.plan-wrap{width:min(1120px,90%);margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}
+body.look-heroes .plan-copy h1{font-size:clamp(42px,5.3vw,76px);line-height:1.03;letter-spacing:-.055em;margin:16px 0 24px;color:#292923}
+.plan-copy h1 span,.plan-wrap a{color:#285849}
+.plan-copy p{max-width:425px;font-size:20px;line-height:1.45;margin:0 0 15px}
+.plan-copy .plan-label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#37614f}
+.plan-copy .plan-note{font-size:17px;color:#504e48}
+.plan-links{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin:28px 0 16px}
+.plan-wrap a{font-weight:650;text-underline-offset:4px;text-decoration:underline}
+.plan-links a:first-child{padding:13px 22px;border-radius:30px;background:#254c40;color:white;text-decoration:none}
+.plan-copy small{color:#5f5c53;font-size:14px}
+.plan-box{min-width:0;background:white;border-radius:20px;padding:clamp(20px,3vw,38px);border:1px solid #dce2da;box-shadow:0 10px 36px #254c400a}
+body.look-heroes .plan-wrap h2{font-size:clamp(23px,2.2vw,30px);line-height:1.2;letter-spacing:-.03em;margin:0 0 21px;text-align:left;color:#292923}
+.plan-period{display:flex;gap:4px;border-radius:12px;background:#eff3ef;padding:4px;margin-bottom:22px}
+.plan-period button{flex:1;border:0;color:#285849;font:inherit;font-size:15px;font-weight:650;min-height:44px;background:transparent;border-radius:9px;cursor:pointer}
+.plan-period button.active{background:white;box-shadow:0 1px 5px #254c4020,inset 0 0 0 1px #aac4b6}
+.plan-row{display:flex;align-items:center;justify-content:space-between;font-weight:650;gap:14px}
+.plan-box #staff-number{width:90px;font:inherit;text-align:center;padding:8px;border:1px solid #adbeb4;border-radius:9px;background:white;color:#254c40}
+.plan-box #staff-slider{width:100%;margin:4px 0 10px;height:36px;accent-color:#316352;cursor:pointer}
+.plan-total{border-block:1px solid #dce2da;padding:17px 0;color:#4b544e;font-size:15px;line-height:1.5}
+.plan-total strong{font-size:clamp(36px,3.7vw,50px);letter-spacing:-.045em;line-height:1.2;color:#254c40;overflow-wrap:anywhere}
+.plan-total div{margin-top:6px}
+.plan-box summary{padding:16px 0 0;color:#285849;cursor:pointer;font-weight:650}
+.plan-box table{width:100%;text-align:left;margin-top:12px}
+.plan-box :is(td,th):last-child{text-align:right}
+.plan-wrap :focus-visible{outline:3px solid #456d9a;outline-offset:3px}
+.plan-includes{background:#fffdfa}
+.plan-includes .plan-wrap{align-items:start}
+.plan-includes ul{margin:0;padding:0;list-style:none}
+.plan-includes li{padding:9px 0;border-top:1px solid #e2e6df;line-height:1.45}
+.plan-includes ul+a{display:inline-block;margin-top:10px}
+#addon-recruitment{scroll-margin-top:100px}
+@media(max-width:820px){.plan-wrap{grid-template-columns:minmax(0,1fr);gap:28px;max-width:570px}.plan-links{gap:12px;font-size:14px;margin-top:20px}.plan-copy p{font-size:17px}.plan-copy .plan-label{font-size:11px}.plan-period button{font-size:14px}}
 </style>
 </head>
 <body class="look-heroes">
@@ -384,306 +419,72 @@
        ============================================ -->
   <main id="main-content" tabindex="-1">
 
-    <!-- Page Header -->
-    <section class="page-header">
-      <div class="container">
-        <nav class="breadcrumbs" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <span class="current" aria-current="page">Pricing</span>
-        </nav>
-        <h1 data-reveal>UK home care software pricing, from <span class="accent-text">£99 a month</span>, including 5 carers</h1>
-        <p>For new agencies. Existing customers keep their agreed price.</p>
-        <p data-reveal data-reveal-delay="100">HomecareOS is <strong>from £99 a month, including 5 carers, then £10 a month for each additional carer</strong>. Telephone support and training is an <strong>optional add-on</strong>. The <a href="features-recruitment.html">recruitment portal</a> is part of the plan. Your coordinators, managers and back-office team are always unmetered, and there is no cap on service users.</p>
-        <p data-reveal data-reveal-delay="150">From £99 a month, including 5 carers, then £10 a month for each additional carer. Office staff who do not deliver visits and service users do not increase that price. Other suppliers price differently. CareLineLive also publishes office users as unmetered. The software includes records for CQC, CIW, the Care Inspectorate and RQIA. That is product support, not a claim that HomecareOS is deployed in every nation, and it is not an NHS England Assured Solutions listing.</p>
+    <section class="plan-intro" aria-labelledby="pricing-heading">
+  <div class="plan-wrap">
+    <div class="plan-copy">
+      <p class="plan-label">UK home care software pricing</p>
+      <h1 id="pricing-heading">One plan.<br><span>£99 a month.</span></h1>
+      <p>Includes up to 5 carers. Each additional carer costs £10 a month.</p>
+      <p class="plan-note">Only people who deliver visits count. Add office staff and service users at no extra cost.</p>
+      <div class="plan-links"><a href="https://app.homecareos.co.uk/onboard">Request access</a><a href="/booking.html">Book a 15-minute demo →</a></div>
+      <small>Existing customers keep their agreed price.</small>
+    </div>
+    <div class="plan-box" aria-labelledby="quote-heading">
+      <h2 id="quote-heading">Your agency’s price</h2>
+      <div class="plan-period">
+        <button type="button" id="label-monthly" class="active" data-billing="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" id="label-annual" data-billing="annual" aria-pressed="false">Annual · save 20%</button>
       </div>
-    </section>
-
-    <!-- ============================================
-         HOW IT WORKS STRIP
-         ============================================ -->
-    <section class="section" style="padding-bottom: 0;">
-      <div class="container">
-        <div class="pricing-journey" data-reveal>
-          <div class="journey-step">
-            <div class="journey-icon" style="background: var(--accent); color: #fff;">1</div>
-            <h4>Sign up</h4>
-            <p><a href="https://app.homecareos.co.uk/onboard">Request access</a> is a reviewed form, separate from the <a href="/booking.html">15-minute demo</a>.</p>
-          </div>
-          <div class="journey-arrow" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-          </div>
-          <div class="journey-step">
-            <div class="journey-icon" style="background: var(--accent); color: #fff;">2</div>
-            <h4>Get started</h4>
-            <p>The full platform starts at <strong>£99 a month, including 5 carers</strong>. Office team and service users unmetered. Telephone support and training is an optional add-on.</p>
-          </div>
-          <div class="journey-arrow" aria-hidden="true">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-          </div>
-          <div class="journey-step">
-            <div class="journey-icon" style="background: var(--accent); color: #fff;">3</div>
-            <h4>Grow</h4>
-            <p>Each additional carer is £10 a month, so 6 carers is £109 a month and 10 carers is £149 a month. Add or remove carers as your team changes.</p>
-          </div>
-        </div>
+      <div class="plan-row"><label for="staff-number">Carers who deliver visits</label><input type="number" id="staff-number" min="1" step="1" value="5" inputmode="numeric" aria-describedby="calc-error"></div>
+      <input type="range" id="staff-slider" min="1" max="200" value="5" aria-label="Adjust number of carers">
+      <p id="calc-error" role="alert" hidden></p>
+      <div class="plan-total" aria-live="polite" aria-atomic="true">
+        <strong id="calc-price">£99</strong> <span id="calc-unit">/ month</span>
+        <div id="calc-equivalent"></div>
+        <div id="calc-breakdown">Up to 5 carers included.</div>
       </div>
-    </section>
-
-    <!-- ============================================
-         BILLING TOGGLE + PRICING CALCULATOR
-         ============================================ -->
-    <section class="section" aria-labelledby="pricing-heading">
-      <div class="container">
-
-        <!-- Billing Toggle -->
-        <div class="billing-toggle" data-reveal>
-          <span class="toggle-label active" id="label-monthly" data-billing="monthly" role="button" tabindex="0">Monthly</span>
-          <div class="toggle-switch" id="billing-switch" role="switch" aria-checked="false" aria-label="Toggle annual billing" tabindex="0">
-            <div class="toggle-knob"></div>
-          </div>
-          <span class="toggle-label" id="label-annual" data-billing="annual" role="button" tabindex="0">Annual</span>
-          <span class="toggle-badge" id="billing-badge" style="display:none" style="display:none"></span>
-        </div>
-
-        <!-- Interactive Calculator -->
-        <div class="pricing-calculator growth-calculator" data-reveal data-reveal-delay="100">
-          <h3>Your price as you grow</h3>
-          <p class="calculator-subtitle" id="calc-subtitle">£99 a month includes 5 carers. Each additional carer is £10 a month.</p>
-
-          <div class="calculator-staff-input">
-            <label for="staff-number">Carers who deliver visits</label>
-            <input type="range" id="staff-slider" class="calculator-slider" min="1" max="200" value="10" aria-valuemin="1" aria-valuemax="200" aria-valuenow="10" aria-describedby="staff-hint">
-            <input type="number" id="staff-number" value="10" inputmode="numeric" aria-describedby="staff-hint">
-            <p class="calculator-hint" id="staff-hint">Count carers who deliver visits. The fields below do not change the software price.</p>
-            <label for="office-number">Office staff who do not deliver visits</label>
-            <input type="number" id="office-number" value="0" inputmode="numeric" aria-describedby="staff-hint">
-            <label for="service-users-number">Service users</label>
-            <input type="number" id="service-users-number" value="0" inputmode="numeric" aria-describedby="staff-hint">
-          </div>
-
-          <div class="calculator-addons">
-            <label class="addon-option" id="support-addon-label" for="support-addon">
-              <input type="checkbox" id="support-addon">
-              <span>
-                Telephone support &amp; training (optional add-on)
-                <span class="addon-state" id="support-addon-state"></span>
-              </span>
-            </label>
-          </div>
-
-          <div id="calc-separate" class="calculator-hint"></div>
-          <p id="calc-error" role="alert" hidden></p>
-          <div class="growth-results">
-            <div class="calculator-display" id="calc-paid" aria-live="polite">
-              <div class="calculator-display-card highlight">
-                <div class="tier-name" id="calc-plan-name">HomecareOS</div>
-                <div class="tier-price" id="calc-price">£149</div>
-                <div class="tier-unit" id="calc-unit">/ month</div>
-                <div class="tier-equivalent" id="calc-equivalent"></div>
-                <div class="tier-saving" id="calc-saving" style="display:none"></div>
-                <p class="calc-breakdown" id="calc-breakdown">£99 for your first 5 carers, plus 5 additional carers at £10 each.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="growth-examples">
-            <h4>How the bill changes</h4>
-            <p>Software only. Telephone support and training is an optional add-on.</p>
-            <div class="feature-table-wrapper">
-              <table class="feature-table">
-                <thead>
-                  <tr>
-                    <th>Carers</th>
-                    <th>Monthly</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td>Up to 5</td><td>£99</td></tr>
-                  <tr><td>6</td><td>£109</td></tr>
-                  <tr><td>10</td><td>£149</td></tr>
-                  <tr><td>15</td><td>£199</td></tr>
-                  <tr><td>20</td><td>£249</td></tr>
-                  <tr><td>30</td><td>£349</td></tr>
-                  <tr><td>50</td><td>£549</td></tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-
-        <!-- ============================================
-             PRICING CARDS
-             ============================================ -->
-        <div class="pricing-grid" data-reveal data-reveal-delay="150">
-
-          <!-- HomecareOS -->
-          <div class="pricing-card featured">
-            <div class="pricing-badge">One plan</div>
-            <h3>HomecareOS</h3>
-            <div class="price">£99<span> / month</span></div>
-            <p class="price-note">Includes 5 carers, then £10 a month for each additional carer. Office team and service users unmetered.</p>
-            <ul class="pricing-features">
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Drag-and-drop rota scheduling
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Digital care plans
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Carer mobile app (check-in/out, GPS)
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Care notes &amp; visit logging
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Medication (MAR) records
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Incident &amp; safeguarding management
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Training &amp; DBS expiry tracking
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Invoicing, billing &amp; payroll exports
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Family portal &amp; Cover Finder
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Full reporting suite
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Unlimited office team &amp; service users
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Support by email and chat
-              </li>
-            </ul>
-            <a href="https://app.homecareos.co.uk/onboard" class="btn btn-primary">Get started</a>
-          </div>
-
-          <!-- Support add-on -->
-          <div class="pricing-card">
-            <div class="pricing-badge pricing-badge-extra">Optional add-on</div>
-            <h3>Telephone support &amp; training</h3>
-            <div class="price">Optional<span> add-on</span></div>
-            <p class="price-note">Optional add-on, on top of HomecareOS, on any plan.</p>
-            <ul class="pricing-features">
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Telephone support
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Live training for your office team and carers
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Available again when you take on new coordinators or change how you work
-              </li>
-            </ul>
-            <a href="https://app.homecareos.co.uk/onboard" class="btn btn-outline">Get started</a>
-          </div>
-
-          <!-- Recruitment portal: part of the plan (Philip, 4 Dec 2026). -->
-          <div class="pricing-card" id="addon-recruitment">
-            <div class="pricing-badge pricing-badge-extra">Included</div>
-            <h3>Recruitment portal</h3>
-            <div class="price">Included</div>
-            <p class="price-note">Part of the HomecareOS plan, from £99 a month, including 5 carers.</p>
-            <ul class="pricing-features">
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Applicant tracking from invite to hire
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Documents, references and DBS on one file
-              </li>
-              <li>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                Onboarding into the carer record
-              </li>
-            </ul>
-            <a href="https://heroes.homecareos.co.uk/recruitment" class="btn btn-outline">See the recruitment portal</a>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ============================================
-         SUPPORT AND TRAINING
-         ============================================ -->
-    <section class="section" aria-labelledby="support-heading">
-      <div class="container">
-        <div class="section-header" data-reveal>
-          <span class="label">Getting Going</span>
-          <h2 id="support-heading">Support and training, and what costs extra</h2>
-          <p>Software you cannot get started with is not cheap at any price. Here is what comes with each plan, and what sits outside the licence so there are no surprises later.</p>
-        </div>
-        <div class="feature-grid extras-grid">
-          <div class="feature-content" data-reveal>
-            <span class="label">Included</span>
-            <h3 style="margin-top:8px">Support by email and chat, included</h3>
-            <p>Every agency gets support by email and chat, to help you get your carers and service users in, build your first week of rota, and put the app on a carer's phone.</p>
-          </div>
-          <div class="feature-content" data-reveal data-reveal-delay="100">
-            <span class="label">Optional add-on</span>
-            <h3 style="margin-top:8px">Telephone support and training is an optional add-on</h3>
-            <p>Telephone support and live training for your office team and carers is an optional add-on. It is available again when you take on new coordinators or change how you work.</p>
-          </div>
-          <div class="feature-content" data-reveal data-reveal-delay="200">
-            <span class="label">Optional extra</span>
-            <h3 style="margin-top:8px">Recruitment portal</h3>
-            <p>The recruitment portal is included in the plan: applicant tracking from invite to hire, with documents, checks and onboarding on one pipeline. <a href="#addon-recruitment">See what it includes</a>.</p>
-          </div>
-        </div>
-        <div class="card-grid" style="margin-top:48px">
-          <div class="card" data-reveal>
-            <h3>Onsite training</h3>
-            <p>Training delivered at your office, for agencies that would rather get everyone in a room. This sits outside the licence and is quoted before anything is booked, because the cost depends on where you are and how many people are being trained.</p>
-          </div>
-          <div class="card" data-reveal data-reveal-delay="100">
-            <h3>Bringing your live data across</h3>
-            <p>Your current carers, service users, care plans and the running rota are included, and we do the work rather than handing you an importer and wishing you well.</p>
-            <p>That is deliberate. Getting in should not have a toll on it, and a charge on the way in sits uncomfortably close to a charge on the way out.</p>
-            <p style="margin-top:14px"><a href="/migration.html">How a migration runs</a></p>
-          </div>
-          <div class="card" data-reveal data-reveal-delay="200">
-            <h3>Bringing your history across</h3>
-            <p>Past service users, former staff and old visit records are a separate job, and this one is quoted rather than fixed, because the price is set by what your current provider will actually hand over.</p>
-            <p>A clean export of historic records is quick work. A provider who will only give you PDFs, or who makes you open records one at a time on screen, is not. We look at a sample first at no charge and quote from what is really there.</p>
-            <p>It is also optional. Your statutory retention duty can be met by keeping the old system's export, so it is worth deciding on rather than assuming.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================
-         PLATFORM SCREENSHOT
-         ============================================ -->
-    <section class="section motion-band" aria-label="What a licence counts">
+      <details><summary>See monthly price examples</summary>
+        <table><thead><tr><th>Carers</th><th>Monthly</th></tr></thead><tbody>
+          <tr><td>Up to 5</td><td>£99</td></tr>
+          <tr><td>6</td><td>£109</td></tr>
+          <tr><td>10</td><td>£149</td></tr>
+          <tr><td>15</td><td>£199</td></tr>
+          <tr><td>20</td><td>£249</td></tr>
+          <tr><td>30</td><td>£349</td></tr>
+          <tr><td>50</td><td>£549</td></tr>
+        </tbody></table>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="plan-includes" aria-labelledby="support-heading">
+  <div class="plan-wrap">
+    <div>
+      <h2 id="support-heading">Included in your plan</h2>
+      <ul>
+        <li>Rotas, care plans, visit records and eMAR</li>
+        <li>Carer app, family portal, invoicing and payroll exports</li>
+        <li id="addon-recruitment"><a href="/features-recruitment.html">Recruitment</a> from application to onboarding</li>
+        <li><a href="/migration.html">Transfer of live records</a> and your current rota</li>
+        <li>Email and chat support</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What costs extra</h2>
+      <ul>
+        <li>Telephone support and live or onsite training</li>
+        <li>Importing historical records</li>
+        <li>Call minutes and text bundles</li>
+      </ul>
+      <a href="/contact.html">Ask for a quote →</a>
+    </div>
+  </div>
+</section>
+<section class="section motion-band" aria-label="What a licence counts">
       <div class="container" style="max-width:900px;text-align:center">
-        <h2 data-reveal style="margin-bottom:12px">You pay for carers, not logins</h2>
-        <p class="lottie-cap">HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. Coordinators, managers and owners who do not deliver visits are never counted, and there is no cap on service users.</p>
-        <p class="lottie-cap" style="margin-top:12px">The <a href="features-recruitment.html" style="text-decoration:underline;text-underline-offset:2px">recruitment portal</a> is part of the plan. <a href="#addon-recruitment" style="text-decoration:underline;text-underline-offset:2px">See what it includes</a>.</p>
+        <h2 data-reveal style="margin-bottom:12px">Who counts as a carer?</h2>
+        
+        
         <div class="anim-wrap" data-reveal>
           <div class="lottie-stage"><div data-lottie="/lottie/homecareos-pricing.json" data-rest="285" style="aspect-ratio:640/190" role="img" aria-label="Twelve filled dots for billed carers, beside five hollow dots for office staff who are never counted."></div></div>
           <ul class="anim-legend legend-2">
@@ -709,8 +510,7 @@
       <div class="container">
         <div class="section-header" data-reveal>
           <span class="label">Compare</span>
-          <h2 id="comparison-heading">Full Feature Comparison</h2>
-          <p>The full platform is from £99 a month, including 5 carers, then £10 a month for each additional carer. Telephone support and training is an optional add-on. The recruitment portal is included in the plan.</p>
+          <h2 id="comparison-heading">Plan features</h2>
         </div>
 
         <div class="feature-table-wrapper" data-reveal data-reveal-delay="100">
@@ -869,7 +669,7 @@
               </tr>
               <tr>
                 <td>Phone &amp; chat support</td>
-                <td class="cell-note">Chat is included. Telephone support and training is an optional add-on, on every plan</td>
+                <td class="cell-note">Chat is included. Telephone support costs extra.</td>
               </tr>
               <tr>
                 <td>Dedicated account manager</td>
@@ -907,8 +707,8 @@
       <div class="container">
         <div class="section-header" data-reveal>
           <span class="label">Add-Ons</span>
-          <h2 id="bolt-on-heading">Bolt-On Services</h2>
-          <p>Additional services to help your agency thrive. The VoIP phone system is part of the platform; call minutes and text messages are bought in bundles. Websites, hosting, SEO and GEO are available now and priced to your agency. Call recording, earned wage access, SIM cards and mobile phones, and the training marketplace are <span class="coming-soon-badge">Coming soon</span>.</p>
+          <h2 id="bolt-on-heading">Optional services</h2>
+          <p>The phone system is included. Calls and texts are billed separately.</p>
         </div>
 
         <div class="bolt-on-grid" data-reveal data-reveal-delay="100">
@@ -978,7 +778,7 @@
         <div class="section-header" data-reveal>
           <span class="label">FAQ</span>
           <h2 id="faq-heading">Frequently Asked Questions</h2>
-          <p>Everything you need to know about our plans and billing. Still weighing up your options? Read our <a href="blog/home-care-software-uk-guide.html">guide to choosing home care software in the UK</a>.</p>
+          <p>Comparing providers? Read our <a href="blog/home-care-software-uk-guide.html">guide to choosing home care software in the UK</a>.</p>
         </div>
 
         <div class="faq-list">
@@ -990,7 +790,7 @@
             </button>
             <div class="faq-answer" id="faq-answer-1" role="region">
               <div class="faq-answer-inner">
-                HomecareOS gives you the full core platform: scheduling, digital care plans, the carer mobile app with GPS check-in/out, MAR records, invoicing, payroll, the family portal, four-nation compliance, stock control and the full reporting suite. HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with your office team and service users unmetered. Telephone support and training is an optional add-on. The recruitment portal is included in the plan.
+                HomecareOS gives you the full core platform: scheduling, digital care plans, the carer mobile app with GPS check-in/out, MAR records, invoicing, payroll, the family portal, four-nation compliance, stock control and the full reporting suite. HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with your office team and service users unmetered. Telephone support and training are optional extras. The recruitment portal is included in the plan.
               </div>
             </div>
           </div>
@@ -1050,7 +850,7 @@
             </button>
             <div class="faq-answer" id="faq-answer-6" role="region">
               <div class="faq-answer-inner">
-                HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. Telephone support and training is an optional add-on. Your data is fully preserved, and your office team and service users stay unmetered.
+                HomecareOS is from £99 a month, including 5 carers, then £10 a month for each additional carer, with the office team unmetered. Telephone support and training are optional extras. Your data is fully preserved, and your office team and service users stay unmetered.
               </div>
             </div>
           </div>
@@ -1074,7 +874,7 @@
             </button>
             <div class="faq-answer" id="faq-answer-8" role="region">
               <div class="faq-answer-inner">
-                Support by email and chat is included on every plan. Telephone support and live training is an optional add-on. It is available again when you take on new coordinators or change how you work. Onsite training, delivered at your office, sits outside the licence and is quoted before anything is booked.
+                Email and chat support are included. We quote separately for telephone support, live training and onsite training.
               </div>
             </div>
           </div>
@@ -1089,8 +889,8 @@
          ============================================ -->
     <section class="cta-section" aria-labelledby="pricing-cta-heading">
       <div class="container">
-        <h2 id="pricing-cta-heading" data-reveal>Ready to Get Started?</h2>
-        <p data-reveal data-reveal-delay="100">Book a 15-minute walkthrough, or book a 15-minute demo. Set up in minutes.</p>
+        <h2 id="pricing-cta-heading" data-reveal>See how it works</h2>
+        <p data-reveal data-reveal-delay="100">Book a 15-minute demo or request access for your agency.</p>
         <div class="cta-actions" data-reveal data-reveal-delay="200">
           <a href="/booking.html" class="btn btn-primary btn-lg">Book a 15-minute demo</a>
           <a href="https://app.homecareos.co.uk/onboard" class="btn btn-lg btn-ghost">Get started</a>
@@ -1281,98 +1081,49 @@
   </script>
   <script src="/js/pricing.js?v=20261218a"></script>
   <script>
-    /* Pricing calculator and billing toggle.
-       Plain JS on purpose: the site sends a Content-Security-Policy without
-       'unsafe-eval', which blocks Alpine's expression evaluation entirely. */
+    /* Pricing calculator and billing toggle. */
     (function () {
-      /* From £99 a month, including 5 carers, then £10 a month for each
-         additional carer (Philip, 4 Dec 2026). Annual is 20% off, the same as
-         the app (packages/utils platform-pricing.ts). */
-      function t(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; }
-      function show(id, on) { var el = document.getElementById(id); if (el) el.style.display = on ? '' : 'none'; }
-      /* Annual 20% matches the app today. It is not part of the verified monthly formula. */
-      var ANNUAL_OFF = 0.2;
       var priceApi = window.HomecareOSPricing;
       var slider = document.getElementById('staff-slider');
       var num = document.getElementById('staff-number');
-      var sw = document.getElementById('billing-switch');
-      var support = document.getElementById('support-addon');
+      var periods = document.querySelectorAll('.plan-period button');
       var annual = false;
-      function money(v) { return priceApi.formatPounds(v); }
+      function t(id, value) { document.getElementById(id).textContent = value; }
       function render() {
-        var result = priceApi.quote({
-          carers: num ? num.value : '',
-          officeStaff: (document.getElementById('office-number') || {}).value,
-          serviceUsers: (document.getElementById('service-users-number') || {}).value,
-          support: !!(support && support.checked)
-        });
+        var result = priceApi.quote({carers: num.value});
         var err = document.getElementById('calc-error');
-        var separate = document.getElementById('calc-separate');
-        if (separate) {
-          separate.textContent = result.separate.map(function (line) {
-            return line.label + ': ' + line.status;
-          }).join(' ');
-        }
+        err.hidden = result.ok;
+        err.textContent = result.ok ? '' : result.message;
+        num.setAttribute('aria-invalid', String(!result.ok));
+        t('calc-equivalent', '');
         if (!result.ok) {
-          if (err) { err.hidden = false; err.textContent = result.message; }
           t('calc-price', '—');
           t('calc-unit', '');
-          t('calc-breakdown', result.priceLine);
-          show('calc-equivalent', false);
-          show('calc-saving', false);
-          if (num) num.setAttribute('aria-invalid', 'true');
+          t('calc-breakdown', '');
           return;
         }
-        if (err) { err.hidden = true; err.textContent = ''; }
-        if (num) num.removeAttribute('aria-invalid');
-        var n = result.carers;
+        slider.max = String(Math.max(200, result.carers));
+        slider.value = String(result.carers);
         var monthly = result.monthly;
-        if (slider && n <= 200) { slider.value = String(n); slider.setAttribute('aria-valuenow', String(n)); }
-        if (annual) {
-          t('calc-price', money(monthly * 12 * (1 - ANNUAL_OFF)));
-          t('calc-unit', '/ year');
-          t('calc-equivalent', money(monthly * (1 - ANNUAL_OFF)) + ' a month, paid annually. Annual billing is 20% off the monthly software price in the app. VAT and pro-rating are not included.');
-          show('calc-equivalent', true);
-        } else {
-          t('calc-price', money(monthly));
-          t('calc-unit', '/ month');
-          show('calc-equivalent', false);
-        }
-        t('calc-breakdown', result.message + ' ' + result.officeLine);
+        t('calc-price', priceApi.formatPounds(annual ? monthly * 12 * 0.8 : monthly));
+        t('calc-unit', annual ? '/ year' : '/ month');
+        if (annual) t('calc-equivalent', priceApi.formatPounds(monthly * 0.8) + ' per month, billed annually. Excludes VAT and pro-rating.');
+        var extra = result.carers - priceApi.INCLUDED;
+        t('calc-breakdown', extra > 0 ? (annual ? 'Includes 5 carers plus ' + extra + ' extra at £96 each per year.' : result.message) : 'Up to 5 carers included.');
       }
-      function setAnnual(on) {
-        annual = on;
-        if (sw) sw.setAttribute('aria-checked', String(on));
-        var m = document.getElementById('label-monthly'), a = document.getElementById('label-annual');
-        if (m) m.classList.toggle('active', !on);
-        if (a) a.classList.toggle('active', on);
-        if (sw) sw.classList.toggle('active', on);
-        t('billing-badge', 'Save 20%');
-        show('billing-badge', on);
-        render();
-      }
-      if (slider && num) {
-        slider.addEventListener('input', function () { num.value = slider.value; render(); });
-        num.addEventListener('input', render);
-      }
-      ['office-number', 'service-users-number'].forEach(function (id) {
-        var field = document.getElementById(id);
-        if (field) field.addEventListener('input', render);
+      slider.addEventListener('input', function () { num.value = slider.value; render(); });
+      num.addEventListener('input', render);
+      periods.forEach(function (button) {
+        button.addEventListener('click', function () {
+          annual = button.dataset.billing === 'annual';
+          periods.forEach(function (item) {
+            item.classList.toggle('active', item === button);
+            item.setAttribute('aria-pressed', String(item === button));
+          });
+          render();
+        });
       });
-      if (support) support.addEventListener('change', render);
-      if (sw) {
-        sw.addEventListener('click', function () { setAnnual(!annual); });
-        sw.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setAnnual(!annual); } });
-      }
-      document.querySelectorAll('.toggle-label[data-billing]').forEach(function (l) {
-        function pick() { setAnnual(l.getAttribute('data-billing') === 'annual'); }
-        l.addEventListener('click', pick);
-        l.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
-      });
-      t('calc-plan-name', 'HomecareOS');
-      t('support-addon-state', 'Optional add-on, priced on request.');
-      show('calc-saving', false);
-      setAnnual(false);
+      render();
     })();
 
     /* FAQ accordion, the same vanilla pattern used across the site. */
