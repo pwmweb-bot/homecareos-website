@@ -17,6 +17,8 @@ Telephone support and training is an optional add-on. The recruitment portal is 
 Full detail: https://www.homecareos.co.uk/pricing.html
 In WebMCP-capable browsers, the homepage and pricing page expose quote_homecareos. Supply only the number of carers delivering visits (carers, positive integer) for a read-only monthly and annual estimate for new agencies, excluding VAT.
 
+Both pages also offer three read-only WebMCP lookups. Use find_homecareos_feature (topic) for a capability and guide, homecareos_compliance (nation) for UK framework coverage, and compare_homecareos (provider) for a HomecareOS comparison or alternatives guide. Use the listed schema values only. No personal or care information is needed.
+
 ## What HomecareOS includes
 
 - **Scheduling and rota:** drag-and-drop visit rota, travel time awareness between calls, colour-coded visit blocks, GPS-verified check-in and check-out
