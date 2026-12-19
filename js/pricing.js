@@ -9,7 +9,7 @@
    change this figure. Telephone support, call minutes, text messages
    and bespoke work are not part of it.
 
-   Annual billing, VAT, pro-rating, inactive accounts and a zero-carer
+   VAT, pro-rating, inactive accounts and a zero-carer
    subscription are not encoded here. Confirm those with billing before
    publishing an exception.
 */
@@ -21,6 +21,10 @@
   var BASE = 99;
   var INCLUDED = 5;
   var EXTRA = 10;
+  var ANNUAL_DISCOUNT = 20;
+  function annualPrice(monthly) {
+    return monthly * 12 * (100 - ANNUAL_DISCOUNT) / 100;
+  }
   var PRICE_LINE = "From £" + BASE + " a month, including 5 carers, then £10 a month for each additional carer.";
   var OFFICE_LINE = "Office staff who do not deliver visits and service users are included at no extra charge.";
 
@@ -108,6 +112,8 @@
     BASE: BASE,
     INCLUDED: INCLUDED,
     EXTRA: EXTRA,
+    ANNUAL_DISCOUNT: ANNUAL_DISCOUNT,
+    annualPrice: annualPrice,
     PRICE_LINE: PRICE_LINE,
     OFFICE_LINE: OFFICE_LINE,
     parseCarerCount: parseCarerCount,

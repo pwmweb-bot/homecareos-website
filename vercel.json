@@ -70,6 +70,13 @@
       ]
     },
     {
+      "source": "/(.*)\\.(css|js)",
+      "has": [{ "type": "query", "key": "v", "value": "[0-9]{8}[a-zA-Z0-9_-]*" }],
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=2592000, must-revalidate" }
+      ]
+    },
+    {
       "source": "/(.*)\\.html",
       "headers": [
         {

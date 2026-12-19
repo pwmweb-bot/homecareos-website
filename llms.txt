@@ -15,6 +15,7 @@ For new agencies, HomecareOS costs £99 a month for up to five carers, then £10
 Telephone support and training is an optional add-on. The recruitment portal is part of the plan. The VoIP phone system is part of the platform; call minutes and text messages are bought in bundles. 
 
 Full detail: https://www.homecareos.co.uk/pricing.html
+In WebMCP-capable browsers, the homepage and pricing page expose quote_homecareos. Supply only the number of carers delivering visits (carers, positive integer) for a read-only monthly and annual estimate for new agencies, excluding VAT.
 
 ## What HomecareOS includes
 
