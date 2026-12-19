@@ -94,7 +94,7 @@
       '.hcos-cookie-banner.show{transform:translateY(0);}' +
       '.hcos-cookie-banner-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap;}' +
       '.hcos-cookie-text{flex:1;min-width:280px;}' +
-      '.hcos-cookie-text a{color:#f59e0b;text-decoration:underline;}' +
+      '.hcos-cookie-banner .hcos-cookie-text a:any-link{color:#fff;text-decoration:underline;}' +
       '.hcos-cookie-buttons{display:flex;gap:10px;flex-shrink:0;}' +
       '.hcos-cookie-btn{padding:10px 22px;border-radius:8px;font-weight:600;font-size:0.9rem;' +
         'cursor:pointer;border:2px solid transparent;font-family:inherit;transition:all 0.2s ease;}' +
