@@ -13,6 +13,12 @@ async function page(doc, nav) {
 (async () => {
   for (const file of ['index.html','pricing.html']) {
     const html = read(file);
+    const entities = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+      .flatMap(match => { const item = JSON.parse(match[1]); return item['@graph'] || item; });
+    const offer = entities.find(item => item['@type'] === 'SoftwareApplication').offers[0];
+    assert.equal(offer.priceSpecification.billingDuration, 'P1M');
+    assert.equal(offer.priceSpecification.price, offer.price);
+    assert.equal(offer.priceSpecification.valueAddedTaxIncluded, false);
     assert.match(html, /src="\/js\/pricing\.js[^"]+"[^>]*><\/script>\s*<script defer src="\/js\/quote-webmcp\.js/);
   }
   const fallback = await page({}, {});
@@ -21,11 +27,26 @@ async function page(doc, nav) {
     const tools = [];
     const api = {modelContext: {registerTool(t){ tools.push(t); }}};
     const pricing = await page(legacy ? {} : api, api);
-    assert.equal(tools.length, 4);
+    assert.equal(tools.length, 7);
     const byName = Object.fromEntries(tools.map(t => [t.name, t]));
+    const estimate = byName.estimate_homecareos_return.execute;
+    const inputs = {carers:35, currentMonthlyGBP:499, switchingGBP:300};
+    const result = estimate(inputs);
+    assert.equal(result.monthlyGBP,399);
+    assert.equal(result.firstYearNetGBP,900);
+    assert.equal(result.returnOnSwitchingCostPercent,300);
+    assert.equal(result.paybackMonths,3);
+    const higher = estimate({...inputs,currentMonthlyGBP:300,switchingGBP:0});
+    assert.equal(higher.firstYearNetGBP,-1188);
+    assert.equal(higher.returnOnSwitchingCostPercent,null);
+    assert.equal(higher.paybackMonths,null);
+    for (const invalid of [null, {}, {carers:0}, {switchingGBP:-1}, {currentMonthlyGBP:1.2}, {extra:1}]) {
+      assert.throws(() => estimate(invalid && Object.keys(invalid).length ? {...inputs,...invalid} : invalid), /positive carer/);
+    }
     const tool = byName.quote_homecareos;
     const docs = read('llms.txt');
     for (const [name, key] of Object.entries({
+      assess_homecareos_fit: 'setting', plan_homecareos_migration: 'stage',
       find_homecareos_feature: 'topic', homecareos_compliance: 'nation', compare_homecareos: 'provider'
     })) {
       const lookup = byName[name];
@@ -60,7 +81,7 @@ async function page(doc, nav) {
     if (tool.name === 'homecareos_compliance') throw new Error('Unavailable');
     surviving.push(tool.name);
   }}}, {});
-  assert.equal(surviving.length, 3);
+  assert.equal(surviving.length, 6);
   assert.ok(surviving.includes('quote_homecareos'));
   console.log('WebMCP pricing and discovery checks passed');
 })().catch(error=>{console.error(error);process.exitCode=1;});

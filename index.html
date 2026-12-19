@@ -252,6 +252,13 @@
           "availability": "https://schema.org/InStock",
           "description": "The full core platform is from £99 a month, including 5 carers, then £10 a month for each additional carer. Office team and service users unmetered.",
           "price": "99.00",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "99.00",
+            "priceCurrency": "GBP",
+            "billingDuration": "P1M",
+            "valueAddedTaxIncluded": false
+          },
           "priceCurrency": "GBP",
           "category": "Subscription"
         },
@@ -1229,7 +1236,7 @@ body.look-heroes #overview h1{font-size:clamp(40px,3.99vw,94px);line-height:1.02
 <p id="bill-example" role="status">An office-only coordinator adds £0 to your monthly software bill.</p></fieldset>
 </div></div></section>
 </div><script src="/js/pricing.js?v=20261219a" data-plan="new-agency"></script>
-  <script defer src="/js/quote-webmcp.js?v=20261219b"></script>
+  <script defer src="/js/quote-webmcp.js?v=20261219c"></script>
 <script>
 (function(){
  const el = id => document.getElementById('o-'+id);

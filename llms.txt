@@ -19,6 +19,13 @@ In WebMCP-capable browsers, the homepage and pricing page expose quote_homecareo
 
 Both pages also offer three read-only WebMCP lookups. Use find_homecareos_feature (topic) for a capability and guide, homecareos_compliance (nation) for UK framework coverage, and compare_homecareos (provider) for a HomecareOS comparison or alternatives guide. Use the listed schema values only. No personal or care information is needed.
 
+Three further read-only tools support buying decisions. Use assess_homecareos_fit (setting) for service scope and plan_homecareos_migration (stage) for a switching checklist. For estimate_homecareos_return, supply carers, currentMonthlyGBP and switchingGBP. Use comparable whole-pound costs before VAT. The result compares 12 monthly payments and includes the one-off cost. It excludes optional services and productivity gains.
+
+- [Migration scope and sign-off](https://www.homecareos.co.uk/migration.html)
+- [Switching home care software](https://www.homecareos.co.uk/switch-home-care-software.html)
+- [Moving from Birdie](https://www.homecareos.co.uk/blog/migrating-from-birdie-to-homecareos.html)
+- [Birdie alternatives for UK agencies](https://www.homecareos.co.uk/blog/birdie-alternatives-uk-home-care-software.html)
+
 ## What HomecareOS includes
 
 - **Scheduling and rota:** drag-and-drop visit rota, travel time awareness between calls, colour-coded visit blocks, GPS-verified check-in and check-out
