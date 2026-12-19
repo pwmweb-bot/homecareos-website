@@ -32,6 +32,14 @@
     if (typeof window.__loadGTM === 'function') window.__loadGTM();
     if (typeof window.gtag !== 'function') return;
     window.gtag('event', 'conversion', { 'send_to': DEMO_SEND_TO });
+    // Use GA4 session source for attribution. No enquiry fields or new storage.
+    try {
+      if (window.localStorage.getItem('hcos_cookie_consent') !== 'granted') return;
+    } catch (error) { return; }
+    window.gtag('event', 'generate_lead', {
+      send_to: 'G-6GD4NJK9LZ',
+      method: /\/booking(?:\.html)?$/.test(pagePath()) ? 'booking' : 'contact'
+    });
   }
   window.hcosTrackDemoRequest = trackDemoRequest;
 

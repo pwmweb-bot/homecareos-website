@@ -19,6 +19,12 @@ In WebMCP-capable browsers, the homepage and pricing page expose quote_homecareo
 
 Both pages also offer three read-only WebMCP lookups. Use find_homecareos_feature (topic) for a capability and guide, homecareos_compliance (nation) for UK framework coverage, and compare_homecareos (provider) for a HomecareOS comparison or alternatives guide. Use the listed schema values only. No personal or care information is needed.
 
+Three further read-only tools support buying decisions. Use assess_homecareos_fit (setting) for service scope and plan_homecareos_migration (stage) for a switching checklist. For estimate_homecareos_return, supply carers, currentMonthlyGBP and switchingGBP. Use comparable whole-pound costs before VAT. The result compares 12 monthly payments and includes the one-off cost. It excludes optional services and productivity gains.
+
+- [Migration scope and sign-off](https://www.homecareos.co.uk/migration.html)
+- [Switching home care software](https://www.homecareos.co.uk/switch-home-care-software.html)
+- [Moving from Birdie](https://www.homecareos.co.uk/blog/migrating-from-birdie-to-homecareos.html)
+
 ## What HomecareOS includes
 
 - **Scheduling and rota:** drag-and-drop visit rota, travel time awareness between calls, colour-coded visit blocks, GPS-verified check-in and check-out
@@ -87,6 +93,8 @@ Coming soon, not yet available: employee perks and earned wage access for carers
 - [Commissioner portal](https://www.homecareos.co.uk/features-commissioner-portal.html)
 
 ## Guides and research
+
+- [Monthly software costs for 12, 20 and 35 carers](https://www.homecareos.co.uk/blog/per-carer-pricing-home-care-software.html)
 
 - [UK Home Care Software Buyer's Guide](https://www.homecareos.co.uk/home-care-software-buyers-guide.html): PDF workbook with a 12 point scorecard and a vendor comparison worksheet, no sign-up required
 - [Home care software UK: the domiciliary buyer's guide](https://www.homecareos.co.uk/blog/home-care-software-uk-guide.html)
