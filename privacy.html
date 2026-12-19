@@ -247,7 +247,7 @@
           <span class="current" aria-current="page">Privacy Policy</span>
         </nav>
         <h1 id="page-heading">Privacy Policy</h1>
-        <p>Last updated: 29 October 2026</p>
+        <p>Last updated: 19 December 2026</p>
       </div>
     </section>
 
@@ -295,8 +295,11 @@
           <p>The HomecareOS Carer app (iOS and Android) is provided to care workers by their employing agency for use in the course of their employment. When you use the app, we collect:</p>
           <ul>
             <li><strong>Identity &amp; contact data</strong>:name, email address, phone number, employment role (linked to your agency's staff record)</li>
-            <li><strong>Precise location</strong>:GPS coordinates captured only at the moment of visit check-in and check-out, and when the app is used for mileage tracking between visits. Location is used solely to verify visit attendance and to calculate mileage reimbursement. It is not tracked continuously, sold, shared with advertisers, or used for any advertising or profiling purpose.</li>
-            <li><strong>Camera &amp; photo library</strong>:photos you choose to capture or attach to care notes, body maps, and incident reports. Photos are stored within your agency's tenant only and are never used for facial recognition, advertising, or shared with third parties.</li>
+            <li><strong>Precise location at check-in and check-out</strong>: your location when you check in and out of a visit, and when the app is used for mileage between visits. It is used to confirm visit attendance and to work out mileage.</li>
+            <li><strong>Lone worker safety location (only if your agency turns it on)</strong>: your agency can switch on lone worker safety. When it is on, the app shares your location with your agency at the interval your agency chooses (every 5 to 60 minutes), from your first clock-in of the day until your last clock-out. It stops at your last clock-out, at midnight and when you sign out, and it never runs on a day when you have not clocked in. While it runs, your phone shows that location is in use (the blue indicator on iPhone, a notification on Android), and your Profile in the app says when it is on. The app only uses "While using the app" location permission and never asks for "Always". Only your agency's office staff can see these locations, to check that you are safe. We delete each location after 30 days. Your agency is the data controller for this information and decides whether to use it: ask your agency how it uses it.</li>
+            <li><strong>What we never do with location</strong>: location is not sold, shared with advertisers, or used for advertising or profiling, and it is not collected on days you are not working.</li>
+            <li><strong>Camera &amp; photo library</strong>: photos you choose to capture or attach to care notes, body maps and incident reports, and the camera to scan QR codes at a client's home to check in and out. Body map photos, such as photos of skin or wounds, are health records. Photos are stored in your agency's records only, are not saved to your phone's photo library, and are never used for facial recognition or advertising, or shared with anyone outside your agency except the service providers in Section 5.</li>
+            <li><strong>Photos of the people you visit</strong>: if your agency has added a photo of a person receiving care, the app shows it on that person's visits so you can recognise them. Your agency decides whether to add a photo and is responsible for asking the person.</li>
             <li><strong>Biometric authentication (Face ID / Touch ID)</strong>:used only to unlock the app on your device. Biometric data never leaves your device and is never transmitted to our servers. We only receive a yes/no signal that authentication succeeded.</li>
             <li><strong>Push notification tokens</strong>:to deliver shift reminders, messages from coordinators, and urgent visit updates. Tokens are tied to your app install and are removed when you uninstall or log out.</li>
             <li><strong>Care records you enter</strong>:check-in/out times, care notes, medication administration records, observations, goals, and tasks. This data is held on behalf of your employing agency as the Data Controller.</li>
@@ -306,6 +309,7 @@
 
           <h3>2.5 Controller / Processor Relationship (Mobile App)</h3>
           <p>When a care worker uses the HomecareOS Carer mobile app in the course of their employment, the employing care agency is the <strong>Data Controller</strong> for all care records, service user data, and visit information. PsycheMeta Ltd acts as the <strong>Data Processor</strong> under a written Data Processing Agreement with each agency, processing data strictly in accordance with the agency's documented instructions. For questions about how your agency uses the data you enter in the app, contact your agency's Data Protection Lead.</p>
+          <p>The same applies to everything an agency keeps in HomecareOS: care records, staff files, applications, family portal messages and lone worker locations. The agency decides what is collected and why, and we process it on its behalf under the Data Processing Agreement in Schedule 1 of our <a href="/terms.html">terms of service</a>. If you are a person receiving care, a family member, a carer or a job applicant, the agency's own privacy notice tells you how it uses your information, and requests about that information (for example to see a copy of it) should go to the agency. If you send one to us, we will pass it to the agency.</p>
 
           <!-- 3. How We Use Your Information -->
           <h2 id="how-we-use">3. How We Use Your Information</h2>
@@ -340,7 +344,7 @@
             <li><strong>With your consent</strong>:we may share your data with other third parties where you have given us explicit consent to do so</li>
           </ul>
           <h3>Where your data is held</h3>
-          <p>The HomecareOS database and uploaded files are stored in Ireland, on Amazon Web Services, through our database provider Supabase. The HomecareOS application's server functions run in Dublin, provided by Vercel. Some features rely on specialist service providers: Anthropic and OpenAI for AI features, including transcribing voicemails and recorded care-planning conversations (we keep the written transcript, not the audio); Twilio for phone calls, voicemail recordings and text messages; Resend for email delivery; Mapbox for maps and address lookup; Stripe for payments; Sentry for error monitoring; and Expo, Apple and Google for delivering notifications to phones and browsers, which can include a client's name and address in a visit reminder. Some of these providers process data outside the UK and the EU, including in the United States.</p>
+          <p>The HomecareOS database and uploaded files are stored in Ireland, on Amazon Web Services, through our database provider Supabase. The HomecareOS application's server functions run in Dublin, provided by Vercel. Some features rely on specialist service providers: Anthropic and OpenAI for AI features, including transcribing voicemails and recorded care-planning conversations (we keep the written transcript, not the audio); Twilio for phone calls, voicemail recordings and text messages; Resend for email delivery; Mapbox for maps and address lookup; Stripe for payments; Sentry for error monitoring; and Expo, Apple and Google for delivering notifications to phones and browsers, which can include a client's name and address in a visit reminder. We also use postcodes.io to look up postcodes (only the postcode is sent). Some of these providers process data outside the UK and the EU, including in the United States. Where they do, we rely on UK adequacy regulations (including the UK Extension to the EU–US Data Privacy Framework for certified US companies) or the ICO's International Data Transfer Agreement or UK Addendum to the EU Standard Contractual Clauses. Our AI providers process data only to provide the feature and do not use it to train their models. The full list of service providers, what each does and where, is in Schedule 2 of our <a href="/terms.html">terms of service</a>, and we give agencies 30 days' notice before adding a new one.</p>
           <p>The HomecareOS web app and carer app do not use Google Analytics, so the pages you use and the records you open there are not reported to Google Analytics. Google Analytics and Google Ads conversion tracking run on this marketing website, as described in Section 8. Creating an account happens in the application. This website does not send the sign-up conversion. It only passes the advert click identifier through to the sign-up page so the application can match a completed registration to the advert.</p>
 
           <!-- 6. Data Retention -->
@@ -351,6 +355,8 @@
             <li><strong>Transaction data</strong>:retained for up to 7 years to comply with financial and tax regulations</li>
             <li><strong>Marketing data</strong>:retained until you unsubscribe or withdraw consent</li>
             <li><strong>Usage data</strong>:typically retained for up to 26 months</li>
+            <li><strong>Lone worker locations</strong>: deleted 30 days after they are recorded</li>
+            <li><strong>An agency's records after it cancels</strong>: kept for 90 days so the agency can export them, then deleted from the live system, and from backups as they expire within a further 35 days, unless the law requires us to keep them. Agencies set their own retention for care records while they use HomecareOS, in line with their regulator's rules.</li>
           </ul>
           <p>When your data is no longer required, we will securely delete or anonymise it in accordance with our data retention policies.</p>
 
@@ -367,6 +373,7 @@
             <li><strong>Right to withdraw consent</strong>:where we rely on consent, you can withdraw it at any time without affecting the lawfulness of prior processing</li>
           </ul>
           <p>To exercise any of these rights, please contact our Data Protection Officer using the details in Section 13 below. We will respond to your request within one month, as required by law.</p>
+          <p><strong>Complaints to us.</strong> If you are unhappy with how we have handled your personal data, email privacy@homecareos.co.uk. We will acknowledge your complaint within 30 days, look into it, and tell you the outcome without undue delay. You can also complain to the ICO at any time (Section 13).</p>
 
           <!-- 8. Cookies -->
           <h2 id="cookies">8. Cookies</h2>
@@ -453,7 +460,7 @@
           <p>UK law (Health and Social Care Act 2008, CQC fundamental standards, and equivalent regulations in Wales, Scotland, and Northern Ireland) requires care records to be retained for up to <strong>8 years</strong> (or until a child service user's 25th birthday, whichever is longer). This includes:</p>
           <ul>
             <li>Care notes, medication administration records, and body map entries you authored</li>
-            <li>Visit check-in/out timestamps and GPS verification events</li>
+            <li>Visit check-in/out timestamps and GPS verification events (lone worker locations are not care records and are deleted after 30 days)</li>
             <li>Incident reports and safeguarding records</li>
             <li>Financial and employment records retained for HMRC purposes (up to 7 years)</li>
           </ul>
